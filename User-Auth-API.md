@@ -36,7 +36,7 @@
   {
       "status": 200,
       "success": true,
-      "message": {{String}}
+      "message": "회원 가입 성공"
   }
   ```
 
