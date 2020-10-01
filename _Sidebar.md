@@ -1,6 +1,6 @@
 * API Documents
   * [User Auth](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API)
-  * 게시판 
+  * [게시판](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API) 
   * 채팅
   * 마이페이지
 * DB 구조
