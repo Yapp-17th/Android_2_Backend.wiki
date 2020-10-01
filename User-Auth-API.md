@@ -5,7 +5,7 @@
 
 * url
 
-  `/sign`
+  `/sign-in`
 
 * method
 
@@ -47,21 +47,6 @@
   |message|String|회원가입 성공 메세지||O|
 
 * fail response
-  * 이미 회원 가입 되어있는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "이미 회원가입이 되어있습니다."
-  }
-  ```
-
-  |Field|Type|Description|Example|Required|
-  |-----|----|-----------|-------|--------|
-  |status|integer|HTTP STATUS CODE|400|O|
-  |success|boolean|성공 여부|false|O|
-  |message|String|회원가입 실패 메세지||O|
 
   * 서버 내부 오류
 
@@ -143,6 +128,14 @@
 ## 로그 아웃
 ### Request
 
+* url
+
+  `/logout`
+
+* method
+
+* 
+
 ```json
 {
 
@@ -179,6 +172,14 @@
 
 ## 회원 탈퇴
 ### Reqeust
+
+* url
+
+  `/sign-out`
+
+* method
+
+  ``
 
 ```json
 {
