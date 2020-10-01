@@ -1,4 +1,4 @@
-# User Auth
+# User Auth API
 ## 회원 가입
 
 ### Request
@@ -112,80 +112,7 @@
 |Field|Type|Description|Example|Required|
 |-----|----|-----------|-------|--------|
 
-- - -
 
-# 게시판
-* 글 쓰기
-
-```json
-{
-
-}
-```
-
-|Field|Type|Description|Example|Required|
-|-----|----|-----------|-------|--------|
-
-* 글 목록 불러오기
-
-```json
-{
-
-}
-```
-
-|Field|Type|Description|Example|Required|
-|-----|----|-----------|-------|--------|
-
-* 글 내용 읽기
-
-```json
-{
-
-}
-```
-
-|Field|Type|Description|Example|Required|
-|-----|----|-----------|-------|--------|
-
-* 글 삭제
-
-```json
-{
-
-}
-```
-
-|Field|Type|Description|Example|Required|
-|-----|----|-----------|-------|--------|
-
-* 글 수정
-
-```json
-{
-
-}
-```
-
-|Field|Type|Description|Example|Required|
-|-----|----|-----------|-------|--------|
-
-
-- - -
-
-# 채팅
-* 활동 승인
-
-```json
-{
-
-}
-```
-
-|Field|Type|Description|Example|Required|
-|-----|----|-----------|-------|--------|
-
-- - -
 
 # 마이페이지
 * 프로필 작성
