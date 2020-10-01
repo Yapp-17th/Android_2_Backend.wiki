@@ -138,7 +138,7 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|로그인 실패 메세지||O|
+  |message|String|서버 내부 오류 실패 메세지||O|
 
 ## 로그 아웃
 ### Request
@@ -157,6 +157,26 @@
 
 ### Response
 
+* success response
+
+* fail response
+
+  * 서버 내부 오류 
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
 ## 회원 탈퇴
 ### Reqeust
 
@@ -170,3 +190,23 @@
 |-----|----|-----------|-------|--------|
 
 ### Response
+
+* success response
+
+* fail response
+
+  * 서버 내부 오류 
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
