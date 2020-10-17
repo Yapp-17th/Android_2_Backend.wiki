@@ -1,5 +1,6 @@
 * Home
 * API Documents
+  * [기본 API](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API)
   * [User Auth](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API)
   * [게시판](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API) 
   * [채팅](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API)
