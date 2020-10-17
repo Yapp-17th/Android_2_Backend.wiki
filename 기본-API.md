@@ -4,7 +4,7 @@
 
 * url
 
-  `/list/city`
+  `/v1/address/city`
 
 * method
 
@@ -19,7 +19,7 @@
       "type": "city",
       "status": 200,
       "message": "거주 지역 리스트 조회 성공",
-      "items": [ ]
+      "data": [ ]
   }
   ```
 
@@ -28,7 +28,7 @@
   |type|String|list type|"city"|O|
   |status|Integer|HTTP status code|200|O|
   |message|String|||O|
-  |items|list||["종로구", "중구", ...]|O|
+  |data|list||["종로구", "중구", ...]|O|
 
 * fail response
 
@@ -54,7 +54,7 @@
 
 * url
 
-  `/list/exercise`
+  `/v1/exercise`
 
 * method
 
@@ -69,7 +69,7 @@
       "type": "exercise",
       "status": 200,
       "message": "운동 목록 리스트 조회 성공",
-      "items": [ ]
+      "data": [ ]
   }
   ```
 
@@ -78,7 +78,7 @@
   |type|String|list type|"exercise"|O|
   |status|Integer|HTTP status code|200|O|
   |message|String|||O|
-  |items|list||["축구", "야구", ...]|O|
+  |data|list||["축구", "야구", ...]|O|
 
 * fail response
 
