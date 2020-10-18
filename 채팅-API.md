@@ -1,5 +1,3 @@
-## 채팅 API
-
 ## Run Docker Containers
 
 **Chatting API Server**
