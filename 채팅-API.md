@@ -32,3 +32,65 @@ docker run -d \
 
 ### WebSocket Connection
 
+```
+ws://{your-ip-address}:8081/ws/chat
+```
+
+### Subscribe Topic Path
+
+```
+/sub/chat/room/{chatRoomId}
+```
+
+### Sending Messages - WebSocket
+
+```
+/pub/v1/chat/message
+```
+
+### Sending Messages - HTTP
+
+- HTTP Method: ```POST```
+- Path
+```
+http://{your-ip-address}/8080/v1/chat/message
+```
+
+### Creating new chat room
+
+- HTTP Method: ```POST```
+- Path
+```
+http://{your-ip-address}/8080/v1/chat/room
+```
+- Request Body
+```
+{
+  "hostId": 1,
+  "guestId": 2,
+  "boardId": 1
+}
+```
+
+### Receiving every message from chat room
+- HTTP Method: ```GET```
+- Path
+```
+http://{your-ip-address}/8080/v1/chat/room/message/{chatRoomId}
+```
+- Response Body
+```
+[
+  {
+    "id": 1,
+    "content": "test message",
+    "type": "TALK",
+    "is_read": false,
+    "sender": {
+      ...
+    }
+    "chat_room": {
+      ...
+    }
+]
+```
