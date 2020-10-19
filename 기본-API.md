@@ -16,19 +16,22 @@
 
   ```
   {
-      "type": "city",
-      "status": 200,
-      "message": "거주 지역 리스트 조회 성공",
-      "data": [ ]
+      "result": {
+          "type": "city",
+          "status": 200,
+          "message": "거주 지역 리스트 조회 성공",
+          "data": [ ]
+      },
+      "error": null
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |type|String|list type|"city"|O|
-  |status|Integer|HTTP status code|200|O|
-  |message|String|||O|
-  |data|list||["종로구", "중구", ...]|O|
+  |result.type|String|list type|"city"|O|
+  |result.status|Integer|HTTP status code|200|O|
+  |result.message|String|||O|
+  |result.data|list||["종로구", "중구", ...]|O|
 
 * fail response
 
@@ -36,17 +39,20 @@
 
   ```
   {
-      "type": "city",
-      "status": 500,
-      "message": "거주 지역 리스트 조회 실패, 서버 내부 오류"
+      "result": null,
+      "error":{
+          "type": "city",
+          "status": 500,
+          "message": "거주 지역 리스트 조회 실패, 서버 내부 오류"
+      }
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |type|String|list type|"city"|O|
-  |status|Integer|HTTP status code|500|O|
-  |message|String|에러 메세지||O|
+  |error.type|String|list type|"city"|O|
+  |error.status|Integer|HTTP status code|500|O|
+  |error.message|String|에러 메세지||O|
 
 
 ## 운동 목록 리스트
@@ -66,32 +72,38 @@
 
   ```
   {
-      "type": "exercise",
-      "status": 200,
-      "message": "운동 목록 리스트 조회 성공",
-      "data": [ ]
+      "result": {
+          "type": "exercise",
+          "status": 200,
+          "message": "운동 목록 리스트 조회 성공",
+          "data": [ ]
+      },
+      "error": null
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |type|String|list type|"exercise"|O|
-  |status|Integer|HTTP status code|200|O|
-  |message|String|||O|
-  |data|list||["축구", "야구", ...]|O|
+  |result.type|String|list type|"exercise"|O|
+  |result.status|Integer|HTTP status code|200|O|
+  |result.message|String|||O|
+  |result.data|list||["축구", "야구", ...]|O|
 
 * fail response
 
   ```
   {
-      "type": "exercise",
-      "status": 500,
-      "message": "운동 목록 리스트 조회 실패, 서버 내부 오류"
+      "result": null,
+      "error": {
+          "type": "exercise",
+          "status": 500,
+          "message": "운동 목록 리스트 조회 실패, 서버 내부 오류"
+      }
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |type|String|list type|"exercise"|O|
-  |status|Integer|HTTP status code|500|O|
-  |message|String|에러 메세지||O|
+  |error.type|String|list type|"exercise"|O|
+  |error.status|Integer|HTTP status code|500|O|
+  |error.message|String|에러 메세지||O|
