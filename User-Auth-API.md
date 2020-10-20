@@ -5,7 +5,7 @@
 
 * url
 
-  `/sign-in`
+  `/v1/sign-in`
 
 * method
 
