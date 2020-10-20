@@ -5,11 +5,17 @@
 
 * url
 
-  `/v1/sign-in`
+  `/v1/user/sign-up`
 
 * method
 
   `POST`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Content-Type|application/json|||	
 
 * request body
   ```
@@ -99,7 +105,7 @@
 
 * url
 
-  `/login`
+  `/user/sign-in`
 
 * method
 
