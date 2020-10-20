@@ -33,19 +33,32 @@ docker run -d \
 ### WebSocket Connection
 
 ```
-ws://{your-ip-address}:8081/ws/chat
+ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8081/ws/chat
 ```
 
 ### Subscribe Topic Path
 
+- Path 
 ```
 /sub/chat/room/{chatRoomId}
 ```
 
 ### Sending Messages - WebSocket
 
+- Path
 ```
 /pub/v1/chat/message
+```
+
+- Request Body
+
+```
+{
+  "content": "bla bla",
+  "type": "TALK",
+  "senderId": 1,
+  "chatRoomId": 1,
+}
 ```
 
 ### Sending Messages - HTTP
@@ -53,7 +66,7 @@ ws://{your-ip-address}:8081/ws/chat
 - HTTP Method: ```POST```
 - Path
 ```
-http://{your-ip-address}/8080/v1/chat/message
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/message
 ```
 
 ### Creating new chat room
@@ -61,7 +74,7 @@ http://{your-ip-address}/8080/v1/chat/message
 - HTTP Method: ```POST```
 - Path
 ```
-http://{your-ip-address}/8080/v1/chat/room
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room
 ```
 - Request Body
 ```
@@ -76,7 +89,7 @@ http://{your-ip-address}/8080/v1/chat/room
 - HTTP Method: ```GET```
 - Path
 ```
-http://{your-ip-address}/8080/v1/chat/room/message/{chatRoomId}
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room/message/{chatRoomId}
 ```
 - Response Body
 ```
