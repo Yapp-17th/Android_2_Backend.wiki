@@ -153,7 +153,7 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |message|String|실패 메세지||O|
 
 ## 로그 아웃
 ### Request
