@@ -48,6 +48,36 @@
 
 * fail response
 
+  * request body 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * 이미 가입 된 사용자일 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "이미 가입한 사용자입니다"
+  }
+  ```
+
+  * 닉네임 중복일 경우
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "중복된 닉네임입니다"
+  }
+  ```
+
   * 서버 내부 오류
 
   ```
