@@ -111,14 +111,18 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room
     }
   }
 ]
+```
 
 ### Receiving every message from chat room
 - HTTP Method: ```GET```
 - Path
+
 ```
 http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room/message/{chatRoomId}
 ```
+
 - Response Body
+
 ```
 [
   {
