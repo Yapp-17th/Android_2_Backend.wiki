@@ -66,7 +66,7 @@ ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8081/ws/chat
 - HTTP Method: ```POST```
 - Path
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/message
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/message
 ```
 
 ### Creating new chat room
@@ -74,7 +74,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/messa
 - HTTP Method: ```POST```
 - Path
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 ```
 - Request Body
 ```
@@ -89,7 +89,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room
 - HTTP Method: ```GET```
 - Path
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 ```
 - Response Body
 ```
@@ -118,7 +118,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room
 - Path
 
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com/8080/v1/chat/room/message/{chatRoomId}
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/message/{chatRoomId}
 ```
 
 - Response Body
