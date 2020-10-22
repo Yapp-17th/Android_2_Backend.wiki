@@ -1,17 +1,5 @@
 ## Run Docker Containers
 
-**Chatting API Server**
-
-```
-docker run -d --name chatting-api -p 8080:8080 dnjscksdn98/yapp-17-chatting-api:1.0.0-beta
-```
-
-**Chatting Consumer Server**
-
-```
-docker run -d --name chatting-consumer -p 8081:8081 dnjscksdn98/yapp-17-chatting-consumer:1.0.0-beta
-```
-
 **ZooKeeper**
 
 ```
@@ -30,10 +18,28 @@ docker run -d \
   wurstmeister/kafka
 ```
 
+**MySQL**
+
+```
+docker run -d \
+-e MYSQL_ROOT_PASSWORD=password \
+-e MYSQL_DATABASE=explanet_dev \
+-e MYSQL_USER=tester \
+-e MYSQL_PASSWORD=password \
+--name mysql \
+mysql:5.7
+```
+
+**Chatting API Server**
+
+```
+docker run -d --name chatting-api -p 8080:8080 dnjscksdn98/yapp-17-chatting-api:1.0.0-beta
+```
+
 ### WebSocket Connection
 
 ```
-ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8081/ws/chat
+ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/ws/chat
 ```
 
 ### Subscribe Topic Path
