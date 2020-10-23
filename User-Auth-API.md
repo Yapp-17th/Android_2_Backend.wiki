@@ -111,11 +111,18 @@
 
   `POST`
 
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Content-Type|application/json|||
+  |token|{token}||O|
+
 * request body
   
   ```
   {
-
+  
   }
   ```
 
