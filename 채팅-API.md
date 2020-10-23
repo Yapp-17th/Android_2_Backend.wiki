@@ -67,6 +67,20 @@ ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/ws/chat
 }
 ```
 
+- Response Body
+
+```
+{
+  "id": 1,
+  "content": "bla bla",
+  "type": "TALK",
+  "read": false,
+  "senderId" 1,
+  "senderNickname": "tester",
+  "createdAt": "2020-10-22T15:14:34.302583"
+}
+```
+
 ### Sending Messages - HTTP
 
 - HTTP Method: ```POST```
