@@ -137,7 +137,6 @@
   ```
   {
       "userId": {{String}},
-      "userName": {{String}},
       "email": {{String}},
       "accessToken": {{String}},
       "nickName": {{String}}
@@ -147,7 +146,6 @@
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |userId|String|카카오톡에서 받아오는 유저 oauthId||O|
-  |userName|String|카카오톡에서 받아오는 유저 이름||O|
   |email|String|카카오톡에서 받아오는 유저 이메일||O|
   |accessToken|String|로그인 토큰||O|
   |nickName|String|유저 닉네임(중복X)||O|
@@ -179,6 +177,16 @@
       "status": 400,
       "success": false,
       "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * 회원 가입이 필요한 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "회원 가입이 필요합니다"
   }
   ```
 
