@@ -45,20 +45,27 @@
 ### Response
 
 * success response
+  
+  * header
 
-  ```
-  {
-      "status": 200,
-      "success": true,
-      "message": "회원 가입 성공"
-  }
-  ```
+      |method|parameter|Description|Required|
+      |-----|----------|-----------|--------|
+      |Authorization|{{token}}|access token|O|	
 
-  |Field|Type|Description|Example|Required|
-  |-----|----|-----------|-------|--------|
-  |status|integer|HTTP STATUS CODE|200|O|
-  |success|boolean|성공 여부|true|O|
-  |message|String|회원가입 성공 메세지||O|
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "회원가입을 축하드립니다!\n운동플래닛과 건강한 운동생활을\n시작해보세요!"
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|회원가입 성공 메세지||O|
 
 * fail response
 
