@@ -146,9 +146,9 @@
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |userId|String|카카오톡에서 받아오는 유저 oauthId||O|
-  |email|String|카카오톡에서 받아오는 유저 이메일||O|
+  |email|String|카카오톡에서 받아오는 유저 이메일|||
   |accessToken|String|로그인 토큰||O|
-  |nickName|String|유저 닉네임(중복X)||O|
+  |nickName|String|유저 닉네임(중복X)|||
 
 ### Response
 
@@ -169,16 +169,6 @@
   |message|String|회원가입 성공 메세지||O|
 
 * fail response
-
-  * request body 값이 비어있는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
 
   * 회원 가입이 필요한 경우
 
