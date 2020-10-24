@@ -112,25 +112,49 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 ```
 - Response Body
+
+**Chat room without any messages**
 ```
-[
-  {
-    "id": 1,
-    "status": "ACTIVE",
-    "host": {
-      ...
-    },
-    "guest": {
-      ...
-    }
-    "board": {
-      ...
-    },
-    "messages": {
-      ...
-    }
-  }
-]
+{
+    "transactionTime": "2020-10-24T06:33:44.760194",
+    "data": [
+        {
+            "id": 1,
+            "hostId": 1,
+            "guestId": 2,
+            "boardId": 1,
+            "status": "ACTIVE",
+            "createdAt": "2020-10-24T06:31:50",
+            "lastMessage": null
+        }
+    ]
+}
+```
+
+**Chat room with messages**
+```
+{
+    "transactionTime": "2020-10-24T06:35:07.828776",
+    "data": [
+        {
+            "id": 1,
+            "hostId": 1,
+            "guestId": 2,
+            "boardId": 1,
+            "status": "ACTIVE",
+            "createdAt": "2020-10-24T06:31:50",
+            "lastMessage": {
+                "id": 1,
+                "content": "hello",
+                "type": "TALK",
+                "senderId": 2,
+                "senderNickname": "tester-2",
+                "createdAt": "2020-10-24T06:34:56",
+                "read": false
+            }
+        }
+    ]
+}
 ```
 
 ### Receiving every message from chat room
@@ -143,21 +167,30 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
 
 - Response Body
 
+**No messages existing**
 ```
-[
-  {
-    "id": 1,
-    "content": "test message",
-    "type": "TALK",
-    "is_read": false,
-    "sender": {
-      ...
-    }
-    "chat_room": {
-      ...
-    },
-    {
-      ...
-    }
-]
+{
+    "transactionTime": "2020-10-24T06:32:16.959663",
+    "firstUnreadMessageId": -1,
+    "data": []
+}
+```
+
+**Messages existing**
+```
+{
+    "transactionTime": "2020-10-24T06:35:44.859027",
+    "firstUnreadMessageId": 1,
+    "data": [
+        {
+            "id": 1,
+            "content": "hello",
+            "type": "TALK",
+            "senderId": 2,
+            "senderNickname": "tester-2",
+            "createdAt": "2020-10-24T06:34:56",
+            "read": true
+        }
+    ]
+}
 ```
