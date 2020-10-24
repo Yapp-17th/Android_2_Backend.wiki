@@ -20,6 +20,7 @@
 * request body
   ```
   {
+      "userId": {{String}},
       "userName": {{String}},
       "email": {{String}},
       "accessToken": {{String}},
@@ -29,6 +30,7 @@
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
+  |userId|String|카카오톡에서 받아오는 유저 oauthId||O|
   |userName|String|카카오톡에서 받아오는 유저 이름||O|
   |email|String|카카오톡에서 받아오는 유저 이메일||O|
   |accessToken|String|로그인 토큰||O|
@@ -119,18 +121,23 @@
   |token|{token}||O|
 
 * request body
-  
   ```
   {
-  
+      "userId": {{String}},
+      "userName": {{String}},
+      "email": {{String}},
+      "accessToken": {{String}},
+      "nickName": {{String}}
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
+  |userId|String|카카오톡에서 받아오는 유저 oauthId||O|
   |userName|String|카카오톡에서 받아오는 유저 이름||O|
   |email|String|카카오톡에서 받아오는 유저 이메일||O|
   |accessToken|String|로그인 토큰||O|
+  |nickName|String|유저 닉네임(중복X)||O|
 
 ### Response
 
@@ -140,7 +147,7 @@
   {
       "status": 200,
       "success": true,
-      "message": {{String}}
+      "message": "로그인 성공"
   }
   ```
 
@@ -148,11 +155,21 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|200|O|
   |success|boolean|성공 여부|true|O|
-  |message|String|로그인 성공 메세지||O|
+  |message|String|회원가입 성공 메세지||O|
 
 * fail response
 
-  * 서버 내부 오류 
+  * request body 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * 서버 내부 오류
 
   ```
   {
@@ -166,7 +183,8 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|실패 메세지||O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
 
 ## 로그 아웃
 ### Request
