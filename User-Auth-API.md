@@ -26,7 +26,7 @@
       "accessToken": {{String}},
       "nickName": {{String}},
       "address": {{Integer}},
-      "category": {{List}},
+      "category": [],
       "intro": {{String}}
   }
   ```
