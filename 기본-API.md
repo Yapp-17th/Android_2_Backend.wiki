@@ -89,7 +89,17 @@
           "type": "exercise",
           "status": 200,
           "message": "운동 목록 리스트 조회 성공",
-          "data": [ ]
+          "data": [ 
+              {
+                  "id": 1,
+                  "name": "축구" 
+              },
+              {
+                  "id": 2,
+                  "name": "농구"
+              },
+              ... 
+          ]
       },
       "error": null
   }
