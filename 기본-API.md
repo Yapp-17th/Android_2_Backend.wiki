@@ -20,7 +20,17 @@
           "type": "city",
           "status": 200,
           "message": "거주 지역 리스트 조회 성공",
-          "data": [ ]
+          "data": [
+              {
+                  "id": 1,
+                  "name": "강남구" 
+              },
+              {
+                  "id": 2,
+                  "name": "강동구"
+              },
+              ...   
+          ]
       },
       "error": null
   }
@@ -31,7 +41,10 @@
   |result.type|String|list type|"city"|O|
   |result.status|Integer|HTTP status code|200|O|
   |result.message|String|||O|
-  |result.data|list||["종로구", "중구", ...]|O|
+  |result.data|list||[{"id": 1,"name": "강남구"},{"id": 2,"name": "강동구"}, ...]|O|
+  |result.data.id|Integer||1|O|
+  |result.data.name|String||"강남구"|O|
+
 
 * fail response
 
