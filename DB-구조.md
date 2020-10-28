@@ -28,3 +28,23 @@ insert into address(id, city, created_at, updated_at) values(23, '강남구', no
 insert into address(id, city, created_at, updated_at) values(24, '송파구', now(), null);
 insert into address(id, city, created_at, updated_at) values(25, '강동구', now(), null);
 ```
+
+* category
+```sql
+insert into category(id, name, created_at, updated_at) values(1, '축구', now(), null);
+insert into category(id, name, created_at, updated_at) values(2, '농구', now(), null);
+insert into category(id, name, created_at, updated_at) values(3, '테니스', now(), null);
+insert into category(id, name, created_at, updated_at) values(4, '러닝', now(), null);
+insert into category(id, name, created_at, updated_at) values(5, '등산', now(), null);
+insert into category(id, name, created_at, updated_at) values(6, '자전거', now(), null);
+insert into category(id, name, created_at, updated_at) values(7, '클라이밍', now(), null);
+insert into category(id, name, created_at, updated_at) values(8, '배구', now(), null);
+insert into category(id, name, created_at, updated_at) values(9, '야구', now(), null);
+insert into category(id, name, created_at, updated_at) values(10, '풋살', now(), null);
+insert into category(id, name, created_at, updated_at) values(11, '배드민턴', now(), null);
+insert into category(id, name, created_at, updated_at) values(12, '럭비', now(), null);
+insert into category(id, name, created_at, updated_at) values(13, '복싱', now(), null);
+insert into category(id, name, created_at, updated_at) values(14, '아이스하키', now(), null);
+insert into category(id, name, created_at, updated_at) values(15, '골프', now(), null);
+insert into category(id, name, created_at, updated_at) values(16, '기타', now(), null);
+```
