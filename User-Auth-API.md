@@ -25,9 +25,9 @@
       "email": {{String}},
       "accessToken": {{String}},
       "nickName": {{String}},
-      "address": {{Integer}},
+      "address": {{Long}},
       "category": [],
-      "intro": {{String}}
+      "intro": {{Long}}
   }
   ```
 
@@ -38,8 +38,8 @@
   |email|String|카카오톡에서 받아오는 유저 이메일||O|
   |accessToken|String|로그인 토큰||O|
   |nickName|String|유저 닉네임(중복X)||O|
-  |address|Integer|위치||O|
-  |category|Integer List|관심 종목||O|
+  |address|Long|위치||O|
+  |category|List<Long>|관심 종목||O|
   |intro|String|자기소개||O|
 
 ### Response
