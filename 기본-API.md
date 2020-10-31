@@ -8,8 +8,6 @@
   * [Request](#request-2)
   * [Response](#response-2)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 ## Address City List
 
