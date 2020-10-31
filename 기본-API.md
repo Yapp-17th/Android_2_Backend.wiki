@@ -42,8 +42,8 @@
   |result.status|Integer|HTTP status code|200|O|
   |result.message|String|||O|
   |result.data|list||[{"id": 1,"name": "강남구"},{"id": 2,"name": "강동구"}, ...]|O|
-  |result.data.id|Integer||1|O|
-  |result.data.name|String||"강남구"|O|
+  |result.data.id|Integer|위치 타입 아이디|1|O|
+  |result.data.name|String|위치 타입 이름|"강남구"|O|
 
 
 * fail response
@@ -110,9 +110,9 @@
   |result.type|String|list type|"exercise"|O|
   |result.status|Integer|HTTP status code|200|O|
   |result.message|String|||O|
-  |result.data|list||[{"id": 1,"name": "강남구"},{"id": 2,"name": "강동구"}, ...]|O|
-  |result.data.id|Integer||1|O|
-  |result.data.name|String||"강남구"|O|
+  |result.data|list||[{"id": 1,"name": "축구"},{"id": 2,"name": "농구"}, ...]|O|
+  |result.data.id|Integer|운동 타입 아이디|1|O|
+  |result.data.name|String|운동 타입 이름|"농구"|O|
 
 * fail response
 
@@ -175,9 +175,9 @@
   |result.type|String|list type|"exercise"|O|
   |result.status|Integer|HTTP status code|200|O|
   |result.message|String|||O|
-  |result.data|list||[{"id": 1,"name": "강남구"},{"id": 2,"name": "강동구"}, ...]|O|
-  |result.data.id|Integer||1|O|
-  |result.data.name|String||"강남구"|O|
+  |result.data|list||[{"id": 1,"name": "빡겜러"},{"id": 2,"name": "즐겜러"}, ...]|O|
+  |result.data.id|Integer|유저 타입 아이디|1|O|
+  |result.data.name|String|유저 타입 이름|"빡겜러"|O|
 
 * fail response
 
@@ -185,15 +185,15 @@
   {
       "result": null,
       "error": {
-          "type": "exercise",
+          "type": "userTag",
           "status": 500,
-          "message": "운동 목록 리스트 조회 실패, 서버 내부 오류"
+          "message": "유저 태그 리스트 조회 실패, 서버 내부 오류"
       }
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |error.type|String|list type|"exercise"|O|
+  |error.type|String|list type|"userTag"|O|
   |error.status|Integer|HTTP status code|500|O|
   |error.message|String|에러 메세지||O|
