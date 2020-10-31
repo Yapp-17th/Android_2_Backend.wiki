@@ -127,8 +127,10 @@
 
   |variable|type|Description|Required|
   |-----|----------|-----------|--------|
-  |limit|Integer|조회할 글 수(없으면 전체)||
-  |offset|Integer|조회할 글 시작 번호(default:0)||	
+  |limit|Integer|조회할 글 수(default:전체 조회)||
+  |offset|Integer|조회할 글 시작 번호(default:0)||
+  |sorting|String|조회할 글 정렬 방법(default:latest), 종류: latest, remain, deadline||
+  |filtering|String|조회할 글 정렬 방법(default:latest), 종류: latest, remain, deadline||
 		
 ### Response
 
