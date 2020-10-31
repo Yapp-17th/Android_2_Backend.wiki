@@ -285,10 +285,58 @@
       |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
       |data.content|String|모집 글 내용|2|O|
       |data.host||호스트 정보||O|
-      |data.host.hostId|String|호스트 번호|2|O|
-      |data.host.hostName|String|호스트 닉네임|2|O|
+      |data.host.hostId|Long|호스트 번호|1|O|
+      |data.host.hostName|String|호스트 닉네임|"짹짹"|O|
       |data.host.likes|String|호스트 좋아요 수|2|O|
       |data.host.dislikes|String|호스트 싫어요 수|2|O| 
+
+* fail response
+
+  * request body 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
 
 
 ## 글 삭제
