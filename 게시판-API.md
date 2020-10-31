@@ -199,7 +199,31 @@
   }
   ```
 
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
 
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
 
 
 ## 글 내용 읽기
