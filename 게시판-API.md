@@ -43,19 +43,13 @@
 ### Response
 
 * success response
-  
-  * header
-
-      |method|parameter|Description|Required|
-      |-----|----------|-----------|--------|
-      |Authorization|{{token}}|access token|O|	
 
   * body
       ```
       {
           "status": 200,
           "success": true,
-          "message": "회원가입을 축하드립니다!\n운동플래닛과 건강한 운동생활을\n시작해보세요!"
+          "message": "글이 정상적으로 업로드 되었습니다."
       }
       ```
 
@@ -77,23 +71,23 @@
   }
   ```
 
-  * 이미 가입 된 사용자일 경우
+  * access token이 없는 경우
 
   ```
   {
       "status": 400,
       "success": false,
-      "message": "이미 가입한 사용자입니다"
+      "message": "토큰이 없습니다."
   }
   ```
 
-  * 닉네임 중복일 경우
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
 
   ```
   {
-      "status": 500,
+      "status": 401,
       "success": false,
-      "message": "중복된 닉네임입니다"
+      "message": "access token refresh가 필요합니다."
   }
   ```
 
