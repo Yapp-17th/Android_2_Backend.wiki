@@ -111,11 +111,11 @@
 ## 글 목록 불러오기
 * url
 
-  `/v1/board?`
+  `/v1/board/retrieve`
 
 * method
 
-  `GET`
+  `POST`
 
 * header
 
@@ -123,14 +123,26 @@
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|
 
-* query params
+* request body
 
-  |variable|type|Description|Required|
-  |-----|----------|-----------|--------|
-  |limit|Integer|조회할 글 수(default:전체 조회)||
-  |offset|Integer|조회할 글 시작 번호(default:0)||
-  |sorting|String|조회할 글 정렬 방법(default:latest), 종류: latest, remain, deadline||
-  |filtering|String|조회할 글 정렬 방법(default:latest), 종류: latest, remain, deadline||
+  ```
+  {
+      "limit": {{Integer}},
+      "offset": {{Integer}},
+      "sorting": {{String}},
+      "category": [ ],
+      "city": [ ]
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |limit|Integer|조회할 글 수(default:전체 조회)|20||
+  |offset|Integer|조회할 글 시작 번호(default:0)|20||
+  |sorting|String|조회할 글 정렬 방법(default:"latest")|"latest", "remain", "deadline"||
+  |category|List<Long>|운동 종목 필터링(default:전체 조회|[1, 2, 3]||
+  |city|List<Long>|모임 지역 조회(default:전체 조회)|[1, 2, 3]||
+
 		
 ### Response
 
