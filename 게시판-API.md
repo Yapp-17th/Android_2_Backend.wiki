@@ -516,7 +516,13 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|		
+  |Authorization|{{token}}|access token|O|	
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |boardId|Long|수정할 글 번호|O|		
 
 * request body
   ```
@@ -610,6 +616,234 @@
       "status": 400,
       "success": false,
       "message": "본인의 글이 아닙니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * 삭제된 글일 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "삭제된 글입니다."
+  }
+  ```
+
+  * 글 번호가 올바르지 않은 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "글 번호가 올바르지 않습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+## 북마크 - 설정
+### Request
+
+* url
+
+  `/v1/board/bookMark`
+
+* method
+
+  `POST`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|		
+
+* request body
+  ```
+  {
+      "boardId": {{Long}},
+      "userId": {{Long}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |boardId|Long|북마크 글 아이디||O|
+  |userId|Long|유저 아이디||O|
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "북마크가 정상적으로 추가 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|북마크 추가 성공 메세지||O|
+
+* fail response
+
+  * request body 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * 삭제된 글일 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "삭제된 글입니다."
+  }
+  ```
+
+  * 글 번호가 올바르지 않은 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "글 번호가 올바르지 않습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+## 북마크 - 해제
+### Request
+
+* url
+
+  `/v1/board/bookMark/user/{userId}/board/{boardId}`
+
+* method
+
+  `DELETE`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|		
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|	
+  |userId|Long|북마크 해제할 유저 아이디|O|
+  |boardId|Long|북마크 해제할 글 번호|O|
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "북마크가 정상적으로 삭제 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|북마크 삭제 성공 메세지||O|
+
+* fail response
+
+  * request body 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
   }
   ```
 
