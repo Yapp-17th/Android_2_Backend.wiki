@@ -298,13 +298,13 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
+  * 글 번호 param이 없는 경우
 
   ```
   {
       "status": 400,
       "success": false,
-      "message": "필요한 값이 없습니다"
+      "message": "조회할 글 번호가 필요합니다."
   }
   ```
 
@@ -366,5 +366,80 @@
   |-----|----------|-----------|--------|
   |boardId|Long|삭제할 글 번호|O|	
 
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "글 삭제 성공"
+      }
+      ```
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|200|O|
+  |success|boolean|성공 여부|true|O|
+  |message|String|글 삭제 성공 메세지||O|
+
+* fail response
+
+  * 글 번호 param이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "삭제할 글 번호가 필요합니다."
+  }
+  ```
+
+  * 글 호스트 아이디와 사용자 아이디가 다른 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "본인의 글이 아닙니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
 
 ## 글 수정
