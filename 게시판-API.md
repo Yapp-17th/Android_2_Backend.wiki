@@ -57,7 +57,7 @@
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
       |success|boolean|성공 여부|true|O|
-      |message|String|회원가입 성공 메세지||O|
+      |message|String|글 쓰기 성공 메세지||O|
 
 * fail response
 
@@ -165,17 +165,17 @@
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
       |success|boolean|성공 여부|true|O|
-      |message|String|회원가입 성공 메세지||O|
+      |message|String|게시판 조회 성공 메세지||O|
       |data|List|게시판 정보 리스트||O|
-      |data.boardId|Long|게시판 번호||O|
-      |data.hostId|Long|호스트 번호||O|
-      |data.hostName|String|호스트 닉네임||O|
-      |data.title|String|게시판 제목||O|
-      |data.groupStatus|String|게시판 state||O|
-      |data.exercise|String|모집 운동 카테고리||O|
-      |data.city|String|모집 위치||O|
-      |data.recruitNumber|Integer|총 모집 인원||O|
-      |data.recruitedNumber|Integer|현재 모집 인원||O| 
+      |data.boardId|Long|게시판 번호|1|O|
+      |data.hostId|Long|호스트 번호|1|O|
+      |data.hostName|String|호스트 닉네임|"짹짹"|O|
+      |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
+      |data.groupStatus|String|게시판 state|"모집중"|O|
+      |data.exercise|String|모집 운동 카테고리|"축구"|O|
+      |data.city|String|모집 위치|"강남구"|O|
+      |data.recruitNumber|Integer|총 모집 인원|3|O|
+      |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
 
 * fail response
 
