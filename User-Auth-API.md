@@ -1,5 +1,19 @@
+- [User Auth API](#user-auth-api)
+  * [Sign up API](#sign-up-api)
+    + [Request](#request)
+    + [Response](#response)
+  * [Login API](#login-api)
+    + [Request](#request-1)
+    + [Response](#response-1)
+  * [Logout API](#logout-api)
+    + [Request](#request-2)
+    + [Response](#response-2)
+  * [Sign out API](#sign-out-api)
+    + [Reqeust](#reqeust)
+    + [Response](#response-3)
+
 # User Auth API
-## 회원 가입
+## Sign up API
 
 ### Request
 
@@ -115,7 +129,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 로그인
+## Login API
 ### Request
 
 * url
@@ -197,7 +211,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## 로그 아웃
+## Logout API
 ### Request
 
 * url
@@ -242,7 +256,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 회원 탈퇴
+## Sign out API
 ### Reqeust
 
 * url
