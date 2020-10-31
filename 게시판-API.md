@@ -163,6 +163,7 @@
                   "groupStatus": {{String}},
                   "exercise": {{String}},
                   "city": {{String}},
+                  "isBookMark": {{Boolean}}
               },
               {
                   "boardId": {{Integer}},
@@ -172,6 +173,7 @@
                   "groupStatus": {{String}},
                   "exercise": {{String}},
                   "city": {{String}},
+                  "isBookMark": {{Boolean}}
               },
               ...
           ]
@@ -191,6 +193,7 @@
       |data.groupStatus|String|게시판 state|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
+      |data.isBookMark|Boolean|북마크 활성화 여부|true/false|O|
 
 * fail response
 
@@ -281,6 +284,7 @@
                   "recruitNumber": {{Integer}},
                   "recruitedNumber": {{Integer}},
                   "content": {{String}},
+                  "isBookMark": {{Boolean}},
                   "host":{
                       "hostId":{{Long}},
                       "hostName": {{String}},
@@ -305,6 +309,7 @@
       |data.recruitNumber|Integer|총 모집 인원|3|O|
       |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
       |data.content|String|모집 글 내용|2|O|
+      |data.isBookMark|Boolean|북마크 여부|true/false|O|
       |data.host||호스트 정보||O|
       |data.host.hostId|Long|호스트 번호|1|O|
       |data.host.hostName|String|호스트 닉네임|"짹짹"|O|
@@ -556,6 +561,7 @@
                   "recruitNumber": {{Integer}},
                   "recruitedNumber": {{Integer}},
                   "content": {{String}},
+                  "isBookMark": {{Boolean}},
                   "host":{
                       "hostId":{{Long}},
                       "hostName": {{String}},
@@ -578,6 +584,7 @@
   |data.recruitNumber|Integer|총 모집 인원|3|O|
   |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
   |data.content|String|모집 글 내용|2|O|
+  |data.isBookMark|Boolean|북마크 여부|true/false|O|
   |data.host||호스트 정보||O|
   |data.host.hostId|Long|호스트 번호|1|O|
   |data.host.hostName|String|호스트 닉네임|"짹짹"|O|
