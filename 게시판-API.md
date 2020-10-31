@@ -19,14 +19,26 @@
   ```
   {
       "title": {{String}},
-      "content": {{String}}
+      "content": {{String}},
+      "category": {{Long}},
+      "city": {{Long}},
+      "userTag": {{Long}},
+      "recruitNumber": {{Integer}},
+      "date": {{String}},
+      "place": {{String}}
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |title|String|글 제목||O|
-  |content|String|글 이름||O|
+  |content|String|글 내용||O|
+  |category|String|모집 운동 타입||O|
+  |city|String|모임 위치||O|
+  |userTag|String|유저 특징||O|
+  |recruitNumber|String|모집 인원 수||O|
+  |date|String|마감 시간||O|
+  |place|String|모임 상세 장소||O|
 
 ### Response
 
