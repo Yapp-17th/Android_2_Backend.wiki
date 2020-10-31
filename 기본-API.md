@@ -1,3 +1,16 @@
+- [거주 지역 리스트](#---------)
+  * [Request](#request)
+  * [Response](#response)
+- [운동 목록 리스트](#---------)
+  * [Request](#request-1)
+  * [Response](#response-1)
+- [사용자 성향 태그 리스트](#-------------)
+  * [Request](#request-2)
+  * [Response](#response-2)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## 거주 지역 리스트
 
 ### Request
