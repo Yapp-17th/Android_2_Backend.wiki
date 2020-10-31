@@ -600,3 +600,101 @@
 
 
 ## 평가하기 - 신고
+
+* url
+
+  `/v1/user/profile/report`
+
+* method
+
+  `POST`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
+* request body
+  ```
+  {
+      "reporterId": {{Long}},
+      "reportedId": {{Long}},
+      "reportType": {{Integer}},
+      "content": {{String}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |reporterId|Long|신고자 유저 번호||O|
+  |reportedId|Long|신고된 유저 번호||O|
+  |reportType|String|신고 타입(기타일 경우 content 필수)||O|
+  |content|String|신고 내용|||
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "신고가 정상적으로 접수 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|평가 저장 성공 메세지||O|
+
+* fail response
+
+  * params 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
