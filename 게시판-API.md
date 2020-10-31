@@ -163,8 +163,6 @@
                   "groupStatus": {{String}},
                   "exercise": {{String}},
                   "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}}
               },
               {
                   "boardId": {{Integer}},
@@ -174,8 +172,6 @@
                   "groupStatus": {{String}},
                   "exercise": {{String}},
                   "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}}
               },
               ...
           ]
@@ -195,8 +191,6 @@
       |data.groupStatus|String|게시판 state|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
-      |data.recruitNumber|Integer|총 모집 인원|3|O|
-      |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
 
 * fail response
 
@@ -278,7 +272,7 @@
           "status": 200,
           "success": true,
           "message": "글 내용 조회 성공"
-          "board": {
+          "data": {
                   "boardId": {{Integer}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -302,7 +296,7 @@
       |status|integer|HTTP STATUS CODE|200|O|
       |success|boolean|성공 여부|true|O|
       |message|String|게시판 조회 성공 메세지||O|
-      |data|List|게시판 정보 리스트||O|
+      |data|List|글 정보||O|
       |data.boardId|Long|게시판 번호|1|O|
       |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
       |data.groupStatus|String|게시판 state|"모집중"|O|
@@ -552,7 +546,22 @@
       {
           "status": 200,
           "success": true,
-          "message": "글 수정 성공"
+          "message": "글 수정 성공",
+          "data": {
+                  "boardId": {{Integer}},
+                  "title": {{String}},
+                  "groupStatus": {{String}},
+                  "exercise": {{String}},
+                  "city": {{String}},
+                  "recruitNumber": {{Integer}},
+                  "recruitedNumber": {{Integer}},
+                  "content": {{String}},
+                  "host":{
+                      "hostId":{{Long}},
+                      "hostName": {{String}},
+                      "likes": {{Integer}},
+                      "dislikes": {{Integer}}
+                  }
       }
       ```
   |Field|Type|Description|Example|Required|
@@ -560,6 +569,20 @@
   |status|integer|HTTP STATUS CODE|200|O|
   |success|boolean|성공 여부|true|O|
   |message|String|글 수정 성공 메세지||O|
+  |data|List|글 정보||O|
+  |data.boardId|Long|게시판 번호|1|O|
+  |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
+  |data.groupStatus|String|게시판 state|"모집중"|O|
+  |data.exercise|String|모집 운동 카테고리|"축구"|O|
+  |data.city|String|모집 위치|"강남구"|O|
+  |data.recruitNumber|Integer|총 모집 인원|3|O|
+  |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
+  |data.content|String|모집 글 내용|2|O|
+  |data.host||호스트 정보||O|
+  |data.host.hostId|Long|호스트 번호|1|O|
+  |data.host.hostName|String|호스트 닉네임|"짹짹"|O|
+  |data.host.likes|String|호스트 좋아요 수|2|O|
+  |data.host.dislikes|String|호스트 싫어요 수|2|O| 
 
 * fail response
 
