@@ -1,4 +1,22 @@
-## 글 쓰기
+- [Post Board](#post-board)
+  * [Request](#request)
+  * [Response](#response)
+- [Get Post List](#get-post-list)
+  * [Response](#response-1)
+- [Get Board Content](#get-board-content)
+  * [Response](#response-2)
+- [Delete Post](#delete-post)
+  * [Response](#response-3)
+- [Edit Post](#edit-post)
+  * [Response](#response-4)
+- [Create BookMark](#create-bookmark)
+  * [Request](#request-1)
+  * [Response](#response-5)
+- [Delete BookMark](#delete-bookmark)
+  * [Request](#request-2)
+  * [Response](#response-6)
+
+## Post Board
 ### Request
 
 * url
@@ -108,7 +126,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## 글 목록 불러오기
+## Get Post List
 * url
 
   `/v1/board/retrieve`
@@ -244,7 +262,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## 글 내용 조회
+## Get Board Content
 * url
 
   `/v1/board/{boardId}`
@@ -385,7 +403,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## 글 삭제
+## Delete Post
 * url
 
   `/v1/board/{boardId}`
@@ -502,7 +520,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 글 수정
+## Edit Post
 
 * url
 
@@ -675,7 +693,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 북마크 - 설정
+## Create BookMark
 ### Request
 
 * url
@@ -792,7 +810,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 북마크 - 해제
+## Delete BookMark
 ### Request
 
 * url
