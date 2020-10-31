@@ -109,6 +109,63 @@
 
 
 ## 글 목록 불러오기
+* url
+
+  `/v1/board`
+
+* method
+
+  `GET`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+		
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "글이 정상적으로 업로드 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|회원가입 성공 메세지||O|
+
+* fail response
+
+  * request body 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+
+
 
 ## 글 내용 읽기
 
