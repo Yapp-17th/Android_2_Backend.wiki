@@ -134,9 +134,7 @@
                   "title": {{String}},
                   "groupStatus": {{String}},
                   "exercise": {{String}},
-                  "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}}
+                  "city": {{String}}
               },
               {
                   "boardId": {{Integer}},
@@ -145,9 +143,7 @@
                   "title": {{String}},
                   "groupStatus": {{String}},
                   "exercise": {{String}},
-                  "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}}
+                  "city": {{String}}
               },
               ...
           ]
@@ -167,8 +163,6 @@
       |data.groupStatus|String|게시판 state|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
-      |data.recruitNumber|Integer|총 모집 인원|3|O|
-      |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
 
 * fail response
 
@@ -257,9 +251,7 @@
                   "title": {{String}},
                   "groupStatus": {{String}},
                   "exercise": {{String}},
-                  "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}}
+                  "city": {{String}}
               },
               {
                   "boardId": {{Integer}},
@@ -268,9 +260,7 @@
                   "title": {{String}},
                   "groupStatus": {{String}},
                   "exercise": {{String}},
-                  "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}}
+                  "city": {{String}}
               },
               ...
           ]
@@ -290,8 +280,6 @@
       |data.groupStatus|String|게시판 state|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
-      |data.recruitNumber|Integer|총 모집 인원|3|O|
-      |data.recruitedNumber|Integer|현재 모집 인원|2|O| 
 
 * fail response
 
@@ -342,6 +330,122 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## 스크랩 조회
+* url
+
+  `/v1/user/profile/bookMark/{userId}`
+
+* method
+
+  `GET`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |userId|Long|북마크 조회 유저 아이디|O|		
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "북마크 조회 성공"
+          "data": [
+              {
+                  "boardId": {{Integer}},
+                  "hostId": {{Integer}},
+                  "hostName": {{String}},
+                  "title": {{String}},
+                  "groupStatus": {{String}},
+                  "exercise": {{String}},
+                  "city": {{String}}
+              },
+              {
+                  "boardId": {{Integer}},
+                  "hostId": {{Integer}},
+                  "hostName": {{String}},
+                  "title": {{String}},
+                  "groupStatus": {{String}},
+                  "exercise": {{String}},
+                  "city": {{String}}
+              },
+              ...
+          ]
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|게시판 조회 성공 메세지||O|
+      |data|List|게시판 정보 리스트||O|
+      |data.boardId|Long|게시판 번호|1|O|
+      |data.hostId|Long|호스트 번호|1|O|
+      |data.hostName|String|호스트 닉네임|"짹짹"|O|
+      |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
+      |data.groupStatus|String|게시판 state|"모집중"|O|
+      |data.exercise|String|모집 운동 카테고리|"축구"|O|
+      |data.city|String|모집 위치|"강남구"|O|
+
+* fail response
+
+  * path param이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "유저 아이디가 없습니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
 ## 평가하기 - 조회
 ## 평가하기 - 좋아요
 ## 평가하기 - 싫어요
