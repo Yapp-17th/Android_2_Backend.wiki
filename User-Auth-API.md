@@ -1,18 +1,17 @@
-- [User Auth API](#user-auth-api)
-  * [Sign up API](#sign-up-api)
-    + [Request](#request)
-    + [Response](#response)
-  * [Login API](#login-api)
-    + [Request](#request-1)
-    + [Response](#response-1)
-  * [Logout API](#logout-api)
-    + [Request](#request-2)
-    + [Response](#response-2)
-  * [Sign out API](#sign-out-api)
-    + [Reqeust](#reqeust)
-    + [Response](#response-3)
+- [Sign up API](#sign-up-api)
+  * [Request](#request)
+  * [Response](#response)
+- [Login API](#login-api)
+  * [Request](#request-1)
+  * [Response](#response-1)
+- [Logout API](#logout-api)
+  * [Request](#request-2)
+  * [Response](#response-2)
+- [Sign out API](#sign-out-api)
+  * [Reqeust](#reqeust)
+  * [Response](#response-3)
 
-# User Auth API
+
 ## Sign up API
 
 ### Request
