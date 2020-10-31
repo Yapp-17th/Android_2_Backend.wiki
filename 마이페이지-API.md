@@ -503,7 +503,100 @@
       |data.userName|String|유저 닉네임|"짹짹"|O|
       |data.isHost|Boolean|호스트 여부|true|O|
 
+## 평가하기 - 좋아요/싫어요
 
-## 평가하기 - 좋아요
-## 평가하기 - 싫어요
+* url
+
+  `/v1/user/profile/evaluate/{userId}?isLike=true`
+
+* method
+
+  `PUT`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|	
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |userId|Long|평가할 유저 번호|O|	
+
+* query params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |isLike|Boolean|좋아요 여부(default:true), 종류: true, false||
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "평가가 정상적으로 저장 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|평가 저장 성공 메세지||O|
+
+* fail response
+
+  * params 값이 비어있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "필요한 값이 없습니다"
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+
 ## 평가하기 - 신고
