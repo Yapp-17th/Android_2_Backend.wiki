@@ -447,6 +447,61 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## 평가하기 - 조회
+* url
+
+  `/v1/user/profile/evaluate/{boardId}`
+
+* method
+
+  `GET`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |boardId|Long|글 번호|O|		
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "평가 리스트 조회 성공"
+          "data": [
+              {
+                  "userId": {{Long}},
+                  "userName": {{String}},
+                  "isHost": {{Boolean}}
+              },
+              {
+                  "userId": {{Long}},
+                  "userName": {{String}},
+                  "isHost": {{Boolean}}
+              },
+              ...
+          ]
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|게시판 조회 성공 메세지||O|
+      |data|List|유저 평가 정보 리스트||O|
+      |data.userId|Long|유저 번호|1|O|
+      |data.userName|String|유저 닉네임|"짹짹"|O|
+      |data.isHost|Boolean|호스트 여부|true|O|
 
 
 ## 평가하기 - 좋아요
