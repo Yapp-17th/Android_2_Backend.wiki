@@ -156,8 +156,8 @@
           "message": "글 목록 조회 성공"
           "data": [
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -166,8 +166,8 @@
                   "isBookMark": {{Boolean}}
               },
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -276,7 +276,7 @@
           "success": true,
           "message": "글 내용 조회 성공"
           "data": {
-                  "boardId": {{Integer}},
+                  "boardId": {{Long}},
                   "title": {{String}},
                   "groupStatus": {{String}},
                   "exercise": {{String}},
@@ -559,7 +559,7 @@
           "success": true,
           "message": "글 수정 성공",
           "data": {
-                  "boardId": {{Integer}},
+                  "boardId": {{Long}},
                   "title": {{String}},
                   "groupStatus": {{String}},
                   "exercise": {{String}},
