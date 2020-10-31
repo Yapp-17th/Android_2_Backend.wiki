@@ -132,7 +132,7 @@
       {
           "status": 200,
           "success": true,
-          "message": "글 조회 성공"
+          "message": "글 목록 조회 성공"
           "data": [
               {
                   "boardId": {{Integer}},
@@ -226,7 +226,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## 글 내용 읽기
+## 글 내용 조회
 * url
 
   `/v1/board/{boardId}`
@@ -240,7 +240,13 @@
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|
-		
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |boardId|Long|조회할 글 번호|O|	
+
 ### Response
 
 * success response
@@ -250,7 +256,7 @@
       {
           "status": 200,
           "success": true,
-          "message": "글 조회 성공"
+          "message": "글 내용 조회 성공"
           "board": {
                   "boardId": {{Integer}},
                   "title": {{String}},
@@ -340,5 +346,25 @@
 
 
 ## 글 삭제
+* url
+
+  `/v1/board/{boardId}`
+
+* method
+
+  `DELETE`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |boardId|Long|삭제할 글 번호|O|	
+
 
 ## 글 수정
