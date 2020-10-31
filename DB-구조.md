@@ -48,3 +48,9 @@ insert into category(id, exercise, created_at, updated_at) values(14, 'ICE_HOKEY
 insert into category(id, exercise, created_at, updated_at) values(15, 'GOLF', now(), null);
 insert into category(id, exercise, created_at, updated_at) values(16, 'OTHERS', now(), null);
 ```
+* tag
+```sql
+insert into tag(id, name, created_at, updated_at) values(1, 'TIGHT_USER', now(), null);
+insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), null);
+insert into tag(id, name, created_at, updated_at) values(3, 'NOTALK_USER', now(), null);
+```
