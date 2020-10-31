@@ -443,3 +443,117 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## 글 수정
+
+* url
+
+  `/v1/board/{{boardId}}`
+
+* method
+
+  `PUT`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|		
+
+* request body
+  ```
+  {
+      "title": {{String}},
+      "content": {{String}},
+      "category": {{Long}},
+      "city": {{Long}},
+      "userTag": {{Long}},
+      "recruitNumber": {{Integer}},
+      "date": {{String}},
+      "place": {{String}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |title|String|글 제목||O|
+  |content|String|글 내용||O|
+  |category|String|모집 운동 타입||O|
+  |city|String|모임 위치||O|
+  |userTag|String|유저 특징||O|
+  |recruitNumber|String|모집 인원 수||O|
+  |date|String|마감 시간||O|
+  |place|String|모임 상세 장소||O|
+
+### Response
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "글 수정 성공"
+      }
+      ```
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|200|O|
+  |success|boolean|성공 여부|true|O|
+  |message|String|글 수정 성공 메세지||O|
+
+* fail response
+
+  * 글 번호 param이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "수정할 글 번호가 필요합니다."
+  }
+  ```
+
+  * 글 호스트 아이디와 사용자 아이디가 다른 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "본인의 글이 아닙니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
