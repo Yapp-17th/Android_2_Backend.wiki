@@ -837,13 +837,13 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
+  * param이 비어 있는 경우
 
   ```
   {
       "status": 400,
       "success": false,
-      "message": "필요한 값이 없습니다"
+      "message": "조회할 글 번호와 유저 아이디가 필요합니다."
   }
   ```
 
