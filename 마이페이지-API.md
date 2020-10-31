@@ -215,7 +215,7 @@
 ## 다른 사람 히스토리 
 * url
 
-  `/v1/user/profile/other-history/{userId}`
+  `/v1/user/profile/others-history/{userId}`
 
 * method
 
