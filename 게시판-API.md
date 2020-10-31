@@ -111,7 +111,7 @@
 ## 글 목록 불러오기
 * url
 
-  `/v1/board`
+  `/v1/board?`
 
 * method
 
@@ -122,6 +122,13 @@
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|
+
+* query params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |limit|Integer|조회할 글 수(없으면 전체)||
+  |offset|Integer|조회할 글 시작 번호(default:0)||	
 		
 ### Response
 
