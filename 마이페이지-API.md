@@ -128,8 +128,8 @@
           "message": "히스토리 조회 성공"
           "data": [
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -137,8 +137,8 @@
                   "city": {{String}}
               },
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -245,8 +245,8 @@
           "message": "히스토리 조회 성공"
           "data": [
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -254,8 +254,8 @@
                   "city": {{String}}
               },
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -362,8 +362,8 @@
           "message": "북마크 조회 성공"
           "data": [
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
@@ -371,8 +371,8 @@
                   "city": {{String}}
               },
               {
-                  "boardId": {{Integer}},
-                  "hostId": {{Integer}},
+                  "boardId": {{Long}},
+                  "hostId": {{Long}},
                   "hostName": {{String}},
                   "title": {{String}},
                   "groupStatus": {{String}},
