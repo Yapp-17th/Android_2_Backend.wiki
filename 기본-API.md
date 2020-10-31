@@ -1,17 +1,17 @@
-- [거주 지역 리스트](#---------)
+- [Address City List](#address-city-list)
   * [Request](#request)
   * [Response](#response)
-- [운동 목록 리스트](#---------)
+- [Exercise List](#exercise-list)
   * [Request](#request-1)
   * [Response](#response-1)
-- [사용자 성향 태그 리스트](#-------------)
+- [User Type Tag List](#user-type-tag-list)
   * [Request](#request-2)
   * [Response](#response-2)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## 거주 지역 리스트
+## Address City List
 
 ### Request
 
@@ -81,7 +81,7 @@
   |error.message|String|에러 메세지||O|
 
 
-## 운동 목록 리스트
+## Exercise List
 ### Request
 
 * url
@@ -146,7 +146,7 @@
   |error.status|Integer|HTTP status code|500|O|
   |error.message|String|에러 메세지||O|
 
-## 사용자 성향 태그 리스트
+## User Type Tag List
 ### Request
 
 * url
