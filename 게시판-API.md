@@ -132,7 +132,30 @@
       {
           "status": 200,
           "success": true,
-          "message": "글이 정상적으로 업로드 되었습니다."
+          "message": "글 조회 성공"
+          "data": [
+              {
+                  "boardId": {{Integer}},
+                  "hostId": {{Integer}},
+                  "hostName": {{String}},
+                  "title": {{String}},
+                  "groupStatus": {{Integer}},
+                  "exercise": {{String}},
+                  "city": {{String}},
+                  "recruitNumber": {{Integer}}
+              },
+              {
+                  "boardId": {{Integer}},
+                  "hostId": {{Integer}},
+                  "hostName": {{String}},
+                  "title": {{String}},
+                  "groupStatus": {{Integer}},
+                  "exercise": {{String}},
+                  "city": {{String}},
+                  "recruitNumber": {{Integer}}
+              },
+              ...
+          ]
       }
       ```
 
