@@ -1,5 +1,20 @@
-# 마이페이지 API
-## 프로필 수정
+- [Edit Profile](#edit-profile)
+  * [Request](#request)
+  * [Response](#response)
+- [View My History](#view-my-history)
+  * [Response](#response-1)
+- [View Others History](#view-others-history)
+  * [Response](#response-2)
+- [View BookMarks](#view-bookmarks)
+  * [Response](#response-3)
+- [View Evaluate List](#view-evaluate-list)
+  * [Response](#response-4)
+- [Evaluate Like/DisLike](#evaluate-like-dislike)
+  * [Response](#response-5)
+- [Evaluate Report](#evaluate-report)
+  * [Response](#response-6)
+
+## Edit Profile
 ### Request
 
 * url
@@ -89,7 +104,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 내 히스토리
+## View My History
 * url
 
   `/v1/user/profile/my-history/{userId}?filter="continue"`
@@ -212,7 +227,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 다른 사람 히스토리 
+## View Others History
 * url
 
   `/v1/user/profile/others-history/{userId}`
@@ -329,7 +344,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 스크랩 조회
+## View BookMarks
 * url
 
   `/v1/user/profile/bookMark/{userId}`
@@ -446,7 +461,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## 평가하기 - 조회
+## View Evaluate List
 * url
 
   `/v1/user/profile/evaluate/{boardId}`
@@ -503,7 +518,7 @@
       |data.userName|String|유저 닉네임|"짹짹"|O|
       |data.isHost|Boolean|호스트 여부|true|O|
 
-## 평가하기 - 좋아요/싫어요
+## Evaluate Like/DisLike
 
 * url
 
@@ -599,7 +614,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## 평가하기 - 신고
+## Evaluate Report
 
 * url
 
