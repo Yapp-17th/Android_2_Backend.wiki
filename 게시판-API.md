@@ -51,9 +51,9 @@
   |-----|----|-----------|-------|--------|
   |title|String|글 제목||O|
   |content|String|글 내용||O|
-  |category|String|모집 운동 타입||O|
-  |city|String|모임 위치||O|
-  |userTag|String|유저 특징||O|
+  |category|Long|모집 운동 타입||O|
+  |city|Long|모임 위치||O|
+  |userTag|Long|유저 특징||O|
   |recruitNumber|String|모집 인원 수||O|
   |date|String|마감 시간||O|
   |place|String|모임 상세 장소||O|
@@ -560,9 +560,9 @@
   |-----|----|-----------|-------|--------|
   |title|String|글 제목||O|
   |content|String|글 내용||O|
-  |category|String|모집 운동 타입||O|
-  |city|String|모임 위치||O|
-  |userTag|String|유저 특징||O|
+  |category|Long|모집 운동 타입||O|
+  |city|Long|모임 위치||O|
+  |userTag|Long|유저 특징||O|
   |recruitNumber|String|모집 인원 수||O|
   |date|String|마감 시간||O|
   |place|String|모임 상세 장소||O|
