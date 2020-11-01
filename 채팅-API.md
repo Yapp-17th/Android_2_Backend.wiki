@@ -262,7 +262,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 **Path**
 
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/message/{chatRoomId}
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/{chatRoomId}/message
 ```
 
 **Request Header**
