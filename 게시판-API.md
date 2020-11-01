@@ -1,13 +1,13 @@
 - [Post Board](#post-board)
   * [Request](#request)
   * [Response](#response)
-- [Get Post List](#get-post-list)
+- [Get Board List](#get-post-list)
   * [Response](#response-1)
 - [Get Board Content](#get-board-content)
   * [Response](#response-2)
-- [Delete Post](#delete-post)
+- [Delete Board](#delete-post)
   * [Response](#response-3)
-- [Edit Post](#edit-post)
+- [Edit Board](#edit-post)
   * [Response](#response-4)
 - [Create BookMark](#create-bookmark)
   * [Request](#request-1)
@@ -126,7 +126,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## Get Post List
+## Get Board List
 * url
 
   `/v1/board/retrieve`
@@ -403,7 +403,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 
-## Delete Post
+## Delete Board
 * url
 
   `/v1/board/{boardId}`
@@ -520,7 +520,7 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## Edit Post
+## Edit Board
 
 * url
 
