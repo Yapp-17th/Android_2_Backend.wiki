@@ -133,6 +133,42 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
   |hostId|Long|게시글 호스트의 ID|1|
   |boardId|Long|게시글 ID|1|
 
+**Response Body**
+
+성공적으로 채팅방 생성한 경우
+
+```
+{
+    "transactionTime": "2020-11-01T14:50:57.470802",
+    "status": 201,
+    "data": {
+        "id": 1,
+        "hostId": 1,
+        "guestId": 2,
+        "boardId": 1,
+        "status": "ACTIVE",
+        "createdAt": "2020-11-01T14:50:57.364951"
+    }
+}
+```
+
+이미 채팅방이 존재할 경우
+
+```
+{
+    "transactionTime": "2020-11-01T14:51:59.391506",
+    "status": 200,
+    "data": {
+        "id": 1,
+        "hostId": 1,
+        "guestId": 2,
+        "boardId": 1,
+        "status": "ACTIVE",
+        "createdAt": "2020-11-01T14:50:57"
+    }
+}
+```
+
 ## 채팅방 가져오기
 
 **HTTP Method**
