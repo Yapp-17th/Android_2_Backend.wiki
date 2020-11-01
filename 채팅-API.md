@@ -199,7 +199,8 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
             "boardId": 1,
             "status": "ACTIVE",
             "createdAt": "2020-10-24T06:31:50",
-            "lastMessage": null
+            "lastMessage": null,
+            "unreadMessages": 0
         }
     ]
 }
@@ -226,7 +227,8 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
                 "createdAt": "2020-10-24T06:34:56",
                 "hostRead": false,
                 "guestRead": false
-            }
+            },
+            "unreadMessages": 1
         }
     ]
 }
@@ -241,6 +243,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
   |data.boardId|Long|게시글 ID|1|
   |data.status|String|채팅방 상태|"ACTIVE"|
   |data.createdAt|Date|채팅방 개설 시간|"2020-10-24T06:35:07.828776"|
+  |data.unreadMessages|Long|안읽은 메시지 개수|1|
   |data.lastMessage|Object|채팅방의 마지막 메시지|null/Object|
   |data.lastMessage.id|Long|채팅방의 마지막 메시지의 ID|1|
   |data.lastMessage.content|String|채팅방의 마지막 메시지 내용|"hello"|
