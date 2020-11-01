@@ -7,7 +7,12 @@
 - [User Type Tag List](#user-type-tag-list)
   * [Request](#request-2)
   * [Response](#response-2)
-
+- [Board Report Type List](#board-report-type-list)
+  * [Request](#request-3)
+  * [Response](#response-3)
+- [User Report Type List](#user-report-type-list)
+  * [Request](#request-4)
+  * [Response](#response-4)
 
 ## Address City List
 
