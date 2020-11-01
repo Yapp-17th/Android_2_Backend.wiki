@@ -259,7 +259,7 @@
 
 * url
 
-  `/v1/user/sign-out/{userId}`
+  `/v1/user/withdraw`
 
 * method
 
@@ -270,12 +270,6 @@
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|
-
-* path params
-
-  |variable|type|Description|Required|
-  |-----|----------|-----------|--------|
-  |boardId|Long|삭제할 유저 번호|O|	
 
 ### Response
 
