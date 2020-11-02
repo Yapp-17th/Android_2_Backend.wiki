@@ -36,14 +36,16 @@
 * request body
   ```
   {
-      "title": {{String}},
-      "content": {{String}},
-      "category": {{Long}},
-      "city": {{Long}},
-      "userTag": {{Long}},
-      "recruitNumber": {{Integer}},
-      "date": {{String}},
-      "place": {{String}}
+      "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
+      "content": "안녕하세요! 농구팀 ‘슬램덩크’ 입니다. 농구 좋아하는 친구들끼리 모여서하는 팀인데, 모든 인원이 다 모이는 게 쉽지가 않아서 13일에 열리는 번개 농구모임에 참여해주실 
+                  농구 용병 3분을 구합니다! (합치면 총 10명) 다들 열심히 하는 편이라 빡겜하실 분 모셔요!! * 대관료 n빵 합니다. (2시간 기준, 인당 약 4000원) * 뒷풀이 참여 안 
+                  하셔도 됩니다.",
+      "category": 1,
+      "city": 2,
+      "userTag": 1,
+      "recruitNumber": 3,
+      "date": "2013-09-29T18:46:19Z",
+      "place": "플래닛 체육관 1층"
   }
   ```
 
@@ -145,11 +147,11 @@
 
   ```
   {
-      "limit": {{Integer}},
-      "offset": {{Integer}},
-      "sorting": {{String}},
-      "category": [ ],
-      "city": [ ]
+      "limit": 0,
+      "offset": 20,
+      "sorting": "latest",
+      "category": [1, 2, 3],
+      "city": [1, 2]
   }
   ```
 
@@ -174,24 +176,24 @@
           "message": "글 목록 조회 성공"
           "data": [
               {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}},
-                  "isBookMark": {{Boolean}}
+                  "boardId": 1,
+                  "hostId": 3,
+                  "hostName": "짹짹",
+                  "title": "급하게 농구 용병 3명 구합니다!",
+                  "groupStatus": "모집중",
+                  "exercise": "농구",
+                  "city": "은평구",
+                  "isBookMark": true
               },
               {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}},
-                  "isBookMark": {{Boolean}}
+                  "boardId": 2,
+                  "hostId": 5,
+                  "hostName": "퐁퐁달퐁",
+                  "title": "같이 중랑천 달리실 분!",
+                  "groupStatus": "모집완료",
+                  "exercise": "달리기",
+                  "city": "중랑구",
+                  "isBookMark": false
               },
               ...
           ]
@@ -294,20 +296,22 @@
           "success": true,
           "message": "글 내용 조회 성공"
           "data": {
-                  "boardId": {{Long}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}},
-                  "content": {{String}},
-                  "isBookMark": {{Boolean}},
+                  "boardId": 1,
+                  "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
+                  "groupStatus": "모집중",
+                  "exercise": "농구",
+                  "city": "은평구",
+                  "recruitNumber": 3,
+                  "recruitedNumber": 2,
+                  "content": "안녕하세요! 농구팀 ‘슬램덩크’ 입니다. 농구 좋아하는 친구들끼리 모여서하는 팀인데, 모든 인원이 다 모이는 게 쉽지가 않아서 13일에 열리는 번개 농구 
+                              모임에 참여해주실 농구 용병 3분을 구합니다! (합치면 총 10명) 다들 열심히 하는 편이라 빡겜하실 분 모셔요!! * 대관료 n빵 합니다. (2시간 기준, 
+                              인당 약 4000원) * 뒷풀이 참여 안 하셔도 됩니다.",,
+                  "isBookMark": true,
                   "host":{
-                      "hostId":{{Long}},
-                      "hostName": {{String}},
-                      "likes": {{Integer}},
-                      "dislikes": {{Integer}}
+                      "hostId": 3,
+                      "hostName": "짹짹",
+                      "likes": 53,
+                      "dislikes": 3
                   }
           }
       }
@@ -545,14 +549,14 @@
 * request body
   ```
   {
-      "title": {{String}},
-      "content": {{String}},
-      "category": {{Long}},
-      "city": {{Long}},
-      "userTag": {{Long}},
-      "recruitNumber": {{Integer}},
-      "date": {{String}},
-      "place": {{String}}
+      "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
+      "content": "내용 무",
+      "category": 2,
+      "city": 1,
+      "userTag": 3,
+      "recruitNumber": 3,
+      "date": "2013-09-29T18:46:19Z",
+      "place": "플래닛 체육관 2층"
   }
   ```
 
@@ -577,21 +581,24 @@
           "success": true,
           "message": "글 수정 성공",
           "data": {
-                  "boardId": {{Long}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}},
-                  "recruitNumber": {{Integer}},
-                  "recruitedNumber": {{Integer}},
-                  "content": {{String}},
-                  "isBookMark": {{Boolean}},
+                  "boardId": 1,
+                  "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
+                  "groupStatus": "모집중",
+                  "exercise": "농구",
+                  "city": "은평구",
+                  "recruitNumber": 3,
+                  "recruitedNumber": 2,
+                  "content": "안녕하세요! 농구팀 ‘슬램덩크’ 입니다. 농구 좋아하는 친구들끼리 모여서하는 팀인데, 모든 인원이 다 모이는 게 쉽지가 않아서 13일에 열리는 번개 농구 
+                              모임에 참여해주실 농구 용병 3분을 구합니다! (합치면 총 10명) 다들 열심히 하는 편이라 빡겜하실 분 모셔요!! * 대관료 n빵 합니다. (2시간 기준, 
+                              인당 약 4000원) * 뒷풀이 참여 안 하셔도 됩니다.",,
+                  "isBookMark": true,
                   "host":{
-                      "hostId":{{Long}},
-                      "hostName": {{String}},
-                      "likes": {{Integer}},
-                      "dislikes": {{Integer}}
+                      "hostId": 3,
+                      "hostName": "짹짹",
+                      "likes": 53,
+                      "dislikes": 3
                   }
+          }
       }
       ```
   |Field|Type|Description|Example|Required|
@@ -713,15 +720,13 @@
 * request body
   ```
   {
-      "boardId": {{Long}},
-      "userId": {{Long}}
+      "boardId": 1
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |boardId|Long|북마크 글 아이디||O|
-  |userId|Long|유저 아이디||O|
 
 ### Response
 
@@ -815,7 +820,7 @@
 
 * url
 
-  `/v1/board/bookMark/user/{userId}/board/{boardId}`
+  `/v1/board/bookMark/{boardId}`
 
 * method
 
@@ -830,8 +835,7 @@
 * path params
 
   |variable|type|Description|Required|
-  |-----|----------|-----------|--------|	
-  |userId|Long|북마크 해제할 유저 아이디|O|
+  |-----|----------|-----------|--------|
   |boardId|Long|북마크 해제할 글 번호|O|
 
 ### Response
