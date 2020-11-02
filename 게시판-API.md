@@ -131,7 +131,7 @@
 ## Get Board List
 * url
 
-  `/v1/board/retrieve`
+  `/v1/board/retrieve?page=1&size=20`
 
 * method
 
@@ -143,12 +143,17 @@
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|
 
+* query params
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |size|Integer|한 페이지 당 조회 갯 수 (default : 20)||
+  |page|Integer|조회할 페이지 번호 (default : 0)||
+
 * request body
 
   ```
   {
-      "size": 20,
-      "page": 0,
       "sorting": "latest",
       "category": [1, 2, 3],
       "city": [1, 2]
@@ -157,8 +162,6 @@
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |size|Integer|한 페이지 당 조회 갯 수 (default : 20)|20||
-  |offset|Integer|조회할 페이지 번호 (default : 0)|20||
   |sorting|String|조회할 글 정렬 방법(default:"latest")|"latest", "remain", "deadline"||
   |category|List<Long>|운동 종목 필터링(default:전체 조회|[1, 2, 3]||
   |city|List<Long>|모임 지역 조회(default:전체 조회)|[1, 2, 3]||
