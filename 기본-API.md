@@ -14,6 +14,10 @@
   * [Request](#request-4)
   * [Response](#response-4)
 
+## Base URL
+
+`54.91.250.85`
+
 ## Address City List
 ![image](https://user-images.githubusercontent.com/46469385/97825548-56e63680-1d02-11eb-8dd9-a79b5b63b6e4.png)
 
