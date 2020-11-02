@@ -15,6 +15,7 @@
   * [Response](#response-4)
 
 ## Address City List
+![image](https://user-images.githubusercontent.com/46469385/97825548-56e63680-1d02-11eb-8dd9-a79b5b63b6e4.png)
 
 ### Request
 
@@ -85,6 +86,8 @@
 
 
 ## Exercise List
+![image](https://user-images.githubusercontent.com/46469385/97825510-328a5a00-1d02-11eb-8ad0-0f9484cc7f5b.png)
+
 ### Request
 
 * url
@@ -150,6 +153,8 @@
   |error.message|String|에러 메세지||O|
 
 ## User Type Tag List
+![image](https://user-images.githubusercontent.com/46469385/97825585-73826e80-1d02-11eb-99c9-bbc94e1082ee.png)
+
 ### Request
 
 * url
@@ -215,6 +220,8 @@
   |error.message|String|에러 메세지||O|
 
 ## Board Report Type List
+![image](https://user-images.githubusercontent.com/46469385/97825619-90b73d00-1d02-11eb-9ff5-e08b7bea850c.png)
+
 ### Request
 
 * url
@@ -280,6 +287,8 @@
   |error.message|String|에러 메세지||O|
 
 ## User Report Type List
+![image](https://user-images.githubusercontent.com/46469385/97825648-a62c6700-1d02-11eb-821a-b4dab7ce6453.png)
+
 ### Request
 
 * url
