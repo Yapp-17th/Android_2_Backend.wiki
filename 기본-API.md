@@ -316,11 +316,11 @@
           "data": [ 
               {
                   "id": 1,
-                  "name": "빡겜러" 
+                  "name": "중간에 연락이 두절됐어요" 
               },
               {
                   "id": 2,
-                  "name": "즐겜러"
+                  "name": "활동에 참여하지 않았어요"
               },
               ... 
           ]
@@ -336,7 +336,7 @@
   |result.message|String|||O|
   |result.data|list||[{"id": 1,"name": "중간에 연락이 두절됐어요"},{"id": 2,"name": "활동에 참여하지 않았어요"}, ...]|O|
   |result.data.id|Integer|신고 타입 아이디|1|O|
-  |result.data.name|String|신고 타입 이름|"빡겜러"|O|
+  |result.data.name|String|신고 타입 이름|"중간에 연락이 두절됐어요"|O|
 
 * fail response
 
