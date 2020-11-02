@@ -44,7 +44,7 @@
       "city": 2,
       "userTag": 1,
       "recruitNumber": 3,
-      "date": "2013-09-29T18:46:19Z",
+      "date": "2016-11-09T11:44:44.797",
       "place": "플래닛 체육관 1층"
   }
   ```
@@ -57,7 +57,7 @@
   |city|Long|모임 위치||O|
   |userTag|Long|유저 특징||O|
   |recruitNumber|String|모집 인원 수||O|
-  |date|DateTime|마감 시간||O|
+  |date|LocalDateTime|마감 시간||O|
   |place|String|모임 상세 장소||O|
 
 ### Response
@@ -555,7 +555,7 @@
       "city": 1,
       "userTag": 3,
       "recruitNumber": 3,
-      "date": "2013-09-29T18:46:19Z",
+      "date": "2016-11-09T11:44:44.797",
       "place": "플래닛 체육관 2층"
   }
   ```
@@ -568,7 +568,7 @@
   |city|Long|모임 위치||O|
   |userTag|Long|유저 특징||O|
   |recruitNumber|String|모집 인원 수||O|
-  |date|DateTime|마감 시간||O|
+  |date|LocalDateTime|마감 시간||O|
   |place|String|모임 상세 장소||O|
 
 ### Response
