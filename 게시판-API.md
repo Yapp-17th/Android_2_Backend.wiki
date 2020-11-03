@@ -954,11 +954,11 @@
 
 * url
 
-  `/v1/board/hidden/{boardId}`
+  `/v1/board/hidden`
 
 * method
 
-  `PUT`
+  `POST`
 
 * header
 
@@ -966,11 +966,16 @@
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|		
 
-* path params
+* request body
+  ```
+  {
+      "boardId": 1
+  }
+  ```
 
-  |variable|type|Description|Required|
-  |-----|----------|-----------|--------|
-  |boardId|Long|숨김 처리 할 글 번호|O|
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |boardId|Long|게시글 ID||O|
 
 ### Response
 
