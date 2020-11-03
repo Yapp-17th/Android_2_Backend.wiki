@@ -15,6 +15,12 @@
 - [Delete BookMark](#delete-bookmark)
   * [Request](#request-2)
   * [Response](#response-6)
+- [Hide Board](#hide-board)
+  * [Request](#request-3)
+  * [Response](#response-7)
+- [Report Board](#report-board)
+  * [Request](#request-4)
+  * [Response](#response-8)
 
 ## Post Board
 게시판 글 작성
