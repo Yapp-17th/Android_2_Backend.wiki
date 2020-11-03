@@ -163,7 +163,7 @@
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |sorting|String|조회할 글 정렬 방법(default:"latest")|"latest", "remain", "deadline"||
-  |category|List<Long>|운동 종목 필터링(default:전체 조회|[1, 2, 3]||
+  |category|List<Long>|운동 종목 필터링(default:전체 조회)|[1, 2, 3]||
   |city|List<Long>|모임 지역 조회(default:전체 조회)|[1, 2, 3]||
 
 		
