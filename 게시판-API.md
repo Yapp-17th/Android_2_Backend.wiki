@@ -17,6 +17,8 @@
   * [Response](#response-6)
 
 ## Post Board
+게시판 글 작성
+
 ### Request
 
 * url
@@ -129,6 +131,8 @@
 
 
 ## Get Board List
+홈 화면 게시글 리스트 가져오기
+
 * url
 
   `/v1/board/retrieve?page=1&size=20`
@@ -268,6 +272,8 @@
 
 
 ## Get Board Content
+게시글 내부 가져오기
+
 * url
 
   `/v1/board/{boardId}`
@@ -411,6 +417,8 @@
 
 
 ## Delete Board
+게시글 삭제
+
 * url
 
   `/v1/board/{boardId}`
@@ -528,6 +536,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## Edit Board
+게시글 수정
 
 * url
 
@@ -704,6 +713,8 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## Create BookMark
+북마크 생성
+
 ### Request
 
 * url
@@ -819,6 +830,8 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## Delete BookMark
+북마크 해제
+
 ### Request
 
 * url
@@ -869,6 +882,240 @@
       "status": 400,
       "success": false,
       "message": "조회할 글 번호와 유저 아이디가 필요합니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * 삭제된 글일 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "삭제된 글입니다."
+  }
+  ```
+
+  * 글 번호가 올바르지 않은 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "글 번호가 올바르지 않습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+## Hide Board
+게시물 숨김 처리
+
+### Request
+
+* url
+
+  `/v1/board/hidden/{boardId}`
+
+* method
+
+  `PUT`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|		
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |boardId|Long|숨김 처리 할 글 번호|O|
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "게시글이 정상적으로 숨김처리 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|북마크 삭제 성공 메세지||O|
+
+* fail response
+
+  * param이 비어 있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "숨김처리 할 글 번호가 필요합니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * 삭제된 글일 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "삭제된 글입니다."
+  }
+  ```
+
+  * 글 번호가 올바르지 않은 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "글 번호가 올바르지 않습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+
+## Report Board
+게시물 신고 처리
+
+### Request
+
+* url
+
+  `/v1/board/report`
+
+* method
+
+  `POST`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|		
+
+* request body
+  ```
+  {
+      "boardId": 1,
+      "reportType": 2,
+      "content": "그냥"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |boardId|Long|게시글 ID||O|
+  |reportType|Long|신고 이유||O|
+  |content|String|기타 선택 후 신고 이유|||
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "게시글이 정상적으로 신고처리 되었습니다."
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|신고 성공 메세지||O|
+
+* fail response
+
+  * param이 비어 있는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "신고처리 할 글 번호가 필요합니다."
   }
   ```
 
