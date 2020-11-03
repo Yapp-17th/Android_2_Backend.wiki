@@ -54,3 +54,5 @@ insert into tag(id, name, created_at, updated_at) values(1, 'TIGHT_USER', now(),
 insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), null);
 insert into tag(id, name, created_at, updated_at) values(3, 'NOTALK_USER', now(), null);
 ```
+
+## 테스트용 데이터
