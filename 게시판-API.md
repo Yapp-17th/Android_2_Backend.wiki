@@ -25,6 +25,12 @@
 ## Base URL
 `http://54.91.250.85:8081`
 
+## 테스트용 토큰
+|userId|token|
+|------|-----|
+|1|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDQ1NzI4MzUsImlhdCI6MTYwNDQ4NjQzNSwianRpIjoiZTRjNDQ4N2EtMzVjYy00ZmZlLWEyOTMtYWQ0NDFiNjQ1OGFjIiwidXNlcklkIjoiMSJ9.DJCoyQVIQ-B6trPycZnGG6a4dstnnjeCmi2mGPGSsn5dNS7mgRiSftYqgwo28kvhGdW2BbWcc_zYolGj9fSoqg|
+|2|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDQ1NzMwNDcsImlhdCI6MTYwNDQ4NjY0NywianRpIjoiMDIwZWFiMmYtNzlhOC00N2NiLThjZWEtYzNkMWE4ZGQwMWEzIiwidXNlcklkIjoiMiJ9.8GPZElvvmfPwr-tZOTL0x8ux1jP2Hz5w27eUdRKyy8KSMUQZjCaK7kwu34CzCxD7Cnx8kPWxrEflyqfmGScAwA|
+
 ## Post Board
 게시판 글 작성
 
