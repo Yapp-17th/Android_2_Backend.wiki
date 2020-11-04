@@ -11,6 +11,8 @@
   * [Reqeust](#reqeust)
   * [Response](#response-3)
 
+## Base URL
+`http://54.91.250.85:8082`
 
 ## Sign up API
 
