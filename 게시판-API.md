@@ -29,7 +29,7 @@
 
 * url
 
-  `/v1/board/post`
+  `/v1/board`
 
 * method
 
@@ -141,11 +141,11 @@
 
 * url
 
-  `/v1/board/retrieve?page=1&size=20`
+  `/v1/board?page=1&size=20`
 
 * method
 
-  `POST`
+  `GET`
 
 * header
 
@@ -546,7 +546,7 @@
 
 * url
 
-  `/v1/board/{{boardId}}`
+  `/v1/board/{boardId}`
 
 * method
 
@@ -725,7 +725,7 @@
 
 * url
 
-  `/v1/board/bookMark`
+  `/v1/board/bookmark`
 
 * method
 
@@ -842,7 +842,7 @@
 
 * url
 
-  `/v1/board/bookMark/{boardId}`
+  `/v1/board/{boardId}/bookmark`
 
 * method
 
