@@ -22,6 +22,9 @@
   * [Request](#request-4)
   * [Response](#response-8)
 
+## Base URL
+`54.91.250.85:8081`
+
 ## Post Board
 게시판 글 작성
 
