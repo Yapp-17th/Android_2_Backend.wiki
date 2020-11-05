@@ -236,9 +236,11 @@
       |data|List|게시판 정보 리스트||O|
       |data.boardId|Long|게시판 번호|1|O|
       |data.hostId|Long|호스트 번호|1|O|
-      |data.hostName|String|호스트 닉네임|"짹짹"|O|
+      |data.hostName|String|호스트 닉네임|"짹짹sut|O|
       |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
-      |data.groupStatus|String|게시판 state|"모집중"|O|
+      |data.groupStatus||게시판 state|0: 모집중, 1: 모집 완료, 2: 활동완료, 3: 모임취소|O|
+      |data.code|Integer|state code|0|O|
+      |data.name|String|state name|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
       |data.isBookMark|Boolean|북마크 활성화 여부|true/false|O|
@@ -358,7 +360,9 @@
       |data|List|글 정보||O|
       |data.boardId|Long|게시판 번호|1|O|
       |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
-      |data.groupStatus|String|게시판 state|"모집중"|O|
+      |data.groupStatus||게시판 state|0: 모집중, 1: 모집 완료, 2: 활동완료, 3: 모임취소|O|
+      |data.code|Integer|state code|0|O|
+      |data.name|String|state name|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
       |data.recruitNumber|Integer|총 모집 인원|3|O|
@@ -648,7 +652,9 @@
   |data|List|글 정보||O|
   |data.boardId|Long|게시판 번호|1|O|
   |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
-  |data.groupStatus|String|게시판 state|"모집중"|O|
+  |data.groupStatus||게시판 state|0: 모집중, 1: 모집 완료, 2: 활동완료, 3: 모임취소|O|
+  |data.code|Integer|state code|0|O|
+  |data.name|String|state name|"모집중"|O|
   |data.exercise|String|모집 운동 카테고리|"축구"|O|
   |data.city|String|모집 위치|"강남구"|O|
   |data.recruitNumber|Integer|총 모집 인원|3|O|
