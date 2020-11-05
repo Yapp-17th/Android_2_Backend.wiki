@@ -202,7 +202,10 @@
                   "hostId": 3,
                   "hostName": "짹짹",
                   "title": "급하게 농구 용병 3명 구합니다!",
-                  "groupStatus": "모집중",
+                  "groupStatus": {
+                      "code": 0,
+                      "name": "모집 중"
+                  },
                   "exercise": "농구",
                   "city": "은평구",
                   "isBookMark": true
@@ -212,7 +215,10 @@
                   "hostId": 5,
                   "hostName": "퐁퐁달퐁",
                   "title": "같이 중랑천 달리실 분!",
-                  "groupStatus": "모집완료",
+                  "groupStatus": {
+                      "code": 0,
+                      "name": "모집 중"
+                  },
                   "exercise": "달리기",
                   "city": "중랑구",
                   "isBookMark": false
@@ -322,7 +328,10 @@
           "data": {
                   "boardId": 1,
                   "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
-                  "groupStatus": "모집중",
+                  "groupStatus": {
+                      "code": 0,
+                      "name": "모집 중"
+                  },
                   "exercise": "농구",
                   "city": "은평구",
                   "recruitNumber": 3,
@@ -610,7 +619,10 @@
           "data": {
                   "boardId": 1,
                   "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
-                  "groupStatus": "모집중",
+                  "groupStatus": {
+                      "code": 0,
+                      "name": "모집 중"
+                  },
                   "exercise": "농구",
                   "city": "은평구",
                   "recruitNumber": 3,
