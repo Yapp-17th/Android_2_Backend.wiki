@@ -173,6 +173,18 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 }
 ```
 
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200 / 201|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |data.id|Long|채팅방 ID|1|
+  |data.hostId|Long|호스트 ID|1|
+  |data.guestId|Long|게스트 ID|1|
+  |data.boardId|Long|게시글 ID|1|
+  |data.status|String|채팅방 상태|"ACTIVE"|
+  |data.createdAt|Date|채팅방 개설 시간|"2020-10-24T06:35:07.828776"|
+
 ## 채팅방 가져오기
 
 **HTTP Method**
@@ -190,47 +202,29 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 
 **Response Body**
 
-채팅방에 메시지가 존재하지 않을 경우
-
 ```
 {
-    "transactionTime": "2020-10-24T06:33:44.760194",
+    "transactionTime": "2020-11-06T14:10:40.482581",
+    "status": 200,
+    "responseType": "SUCCESS",
     "data": [
         {
             "id": 1,
             "hostId": 1,
             "guestId": 2,
             "boardId": 1,
+            "opponentNickname": "tester",
             "status": "ACTIVE",
-            "createdAt": "2020-10-24T06:31:50",
-            "lastMessage": null,
-            "unreadMessages": 0
-        }
-    ]
-}
-```
-
-채팅방에 메시지가 존재할 경우
-```
-{
-    "transactionTime": "2020-10-24T06:35:07.828776",
-    "data": [
-        {
-            "id": 1,
-            "hostId": 1,
-            "guestId": 2,
-            "boardId": 1,
-            "status": "ACTIVE",
-            "createdAt": "2020-10-24T06:31:50",
+            "createdAt": "2020-11-06T14:07:55",
             "lastMessage": {
                 "id": 1,
-                "content": "hello",
-                "type": "TALK",
-                "senderId": 2,
-                "senderNickname": "tester-2",
-                "createdAt": "2020-10-24T06:34:56",
-                "hostRead": false,
-                "guestRead": false
+                "content": "운동과 함께 건강한 삶을 시작하는 운동플래닛 이용규칙! 알고 계신가요?\n\n운동플래닛은!\n\n1. 매너로 시작해, 매너로 끝납니다.\n\n욕설, 비방 등 상대방을 상처 주는 말을 하면 신고를 받을 수 있어요! 신고 횟수가 누적되면 해당글 삭제 및 계정정지를 당할 수 있습니다.\n\n\n2. 데이팅 앱이 아닙니다.\n\n온라인 채팅, 오프라인 운동에서 전화번호 , 이름, 메신저 ID 등 개인정보를 묻지 말아 주세요!\n\n3. 운동 후 평가로 더 안전해져요.\n\n운동 후 ‘좋아요’, ‘싫어요’, ‘신고하기’ 리뷰를 통해 호스트와 게스트에 대해 알려주세요! 여러분의 소중한 리뷰가 더욱 안전하고 ‘좋아요’ 가득한 운동플래닛을 만듭니다!,",
+                "type": "BOT_MESSAGE",
+                "isHostRead": false,
+                "isGuestRead": false,
+                "senderId": -1,
+                "senderNickname": "explanet-bot",
+                "createdAt": "2020-11-06T14:07:56"
             },
             "unreadMessages": 1
         }
@@ -241,10 +235,14 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |data|List|채팅방 목록|[{...}]|
   |data.id|Long|채팅방 ID|1|
   |data.hostId|Long|호스트 ID|1|
   |data.guestId|Long|게스트 ID|1|
   |data.boardId|Long|게시글 ID|1|
+  |data.opponentNickname|String|상대방 닉네임|"tester"|
   |data.status|String|채팅방 상태|"ACTIVE"|
   |data.createdAt|Date|채팅방 개설 시간|"2020-10-24T06:35:07.828776"|
   |data.unreadMessages|Long|안읽은 메시지 개수|1|
@@ -255,8 +253,8 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
   |data.lastMessage.senderId|Long|채팅방의 마지막 메시지의 전송자 ID|1|
   |data.lastMessage.senderNickname|String|채팅방의 마지막 메시지의 전송자 닉네임|"tester"|
   |data.lastMessage.createdAt|Date|채팅방의 마지막 메시지의 전송 시간|"2020-10-24T06:35:07.828776"|
-  |data.lastMessage.hostRead|boolean|채팅방의 마지막 메시지의 호스트 읽음 유무|false/true|
-  |data.lastMessage.guestRead|boolean|채팅방의 마지막 메시지의 게스트 읽음 유무|false/true|
+  |data.lastMessage.isHostRead|boolean|채팅방의 마지막 메시지의 호스트 읽음 유무|false/true|
+  |data.lastMessage.isGuestRead|boolean|채팅방의 마지막 메시지의 게스트 읽음 유무|false/true|
 
 ## 채팅방의 모든 메시지 가져오기
 
@@ -275,32 +273,24 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
 
 **Response Body**
 
-채팅 메시지가 존재하지 않을 경우
-
 ```
 {
-    "transactionTime": "2020-10-24T06:32:16.959663",
-    "firstUnreadMessageId": -1,
-    "data": []
-}
-```
-
-채팅 메시지가 존재할 경우
-
-```
-{
-    "transactionTime": "2020-10-24T06:35:44.859027",
+    "transactionTime": "2020-11-06T14:14:02.202104",
+    "status": 200,
+    "responseType": "SUCCESS",
     "firstUnreadMessageId": 1,
+    "boardTitle": "yapp-17th",
+    "isApplied": false,
     "data": [
         {
             "id": 1,
-            "content": "hello",
-            "type": "TALK",
-            "senderId": 2,
-            "senderNickname": "tester-2",
-            "createdAt": "2020-10-24T06:34:56",
-            "hostRead": true,
-            "guestRead": false
+            "content": "운동과 함께 건강한 삶을 시작하는 운동플래닛 이용규칙! 알고 계신가요?\n\n운동플래닛은!\n\n1. 매너로 시작해, 매너로 끝납니다.\n\n욕설, 비방 등 상대방을 상처 주는 말을 하면 신고를 받을 수 있어요! 신고 횟수가 누적되면 해당글 삭제 및 계정정지를 당할 수 있습니다.\n\n\n2. 데이팅 앱이 아닙니다.\n\n온라인 채팅, 오프라인 운동에서 전화번호 , 이름, 메신저 ID 등 개인정보를 묻지 말아 주세요!\n\n3. 운동 후 평가로 더 안전해져요.\n\n운동 후 ‘좋아요’, ‘싫어요’, ‘신고하기’ 리뷰를 통해 호스트와 게스트에 대해 알려주세요! 여러분의 소중한 리뷰가 더욱 안전하고 ‘좋아요’ 가득한 운동플래닛을 만듭니다!,",
+            "type": "BOT_MESSAGE",
+            "isHostRead": false,
+            "isGuestRead": true,
+            "senderId": -1,
+            "senderNickname": "explanet-bot",
+            "createdAt": "2020-11-06T14:07:56"
         }
     ]
 }
@@ -309,7 +299,11 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
   |firstUnreadMessageId|Long|안읽은 첫 메시지의 ID|1|
+  |boardTitle|String|게시글 제목|"yapp-17th"|
+  |isApplied|Boolean|게스트 승인 상태|true/false|
   |data|List|채팅방 메시지 리스트|[{...}]|
   |data.id|Long|메시지 ID|1|
   |data.content|String|메시지 내용|"hello"|
@@ -317,5 +311,89 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
   |data.senderId|Long|메시지 전송자 ID|1|
   |data.senderNickname|String|메시지 전송자 닉네임|"tester"|
   |data.createdAt|Date|메시지 전송 시간|"2020-10-24T06:35:07.828776"|
-  |data.hostRead|boolean|메시지의 호스트 읽음 유무|false/true|
-  |data.guestRead|boolean|메시지의 게스트 읽음 유무|false/true|
+  |data.isHostRead|boolean|메시지의 호스트 읽음 유무|false/true|
+  |data.isGuestRead|boolean|메시지의 게스트 읽음 유무|false/true|
+
+## 게시글 신청하기
+
+**HTTP Method**
+- ```POST```
+
+**Path**
+```
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boardId}/apply
+```
+
+**Request Header**
+- ```Authorization```: ```Bearer {jwt token}```
+
+**Request Body**
+```
+{
+    "chatRoomId": 1
+}
+```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|-----|
+  |chatRoomId|Long|채팅방 ID|1|O|
+
+**ResponseBody**
+```
+{
+    "transactionTime": "2020-11-06T10:17:20.692338",
+    "status": 200,
+    "responseType": "SUCCESS",
+    "message": "성공적으로 API를 호출했습니다"
+}
+```
+
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+
+## 신청한 사용자 승인하기
+
+**HTTP Method**
+- ```POST```
+
+**Path**
+```
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boardId}/approve
+```
+
+**Request Header**
+- ```Authorization```: ```Bearer {jwt token}```
+
+**Request Body**
+```
+{
+    "chatRoomId": 1,
+    "guestId": 2
+}
+```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|-----|
+  |chatRoomId|Long|채팅방 ID|1|O|
+  |guestId|Long|게스트 ID|1|O|
+
+**ResponseBody**
+```
+{
+    "transactionTime": "2020-11-06T10:17:20.692338",
+    "status": 200,
+    "responseType": "SUCCESS",
+    "message": "성공적으로 API를 호출했습니다"
+}
+```
+
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
