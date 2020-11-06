@@ -4,12 +4,9 @@
 - [Login API](#login-api)
   * [Request](#request-1)
   * [Response](#response-1)
-- [Logout API](#logout-api)
-  * [Request](#request-2)
-  * [Response](#response-2)
 - [Sign out API](#sign-out-api)
   * [Reqeust](#reqeust)
-  * [Response](#response-3)
+  * [Response](#response-2)
 
 ## Base URL
 `http://54.82.105.93:8080`
@@ -195,52 +192,6 @@
   ```
 
   * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
-
-  |Field|Type|Description|Example|Required|
-  |-----|----|-----------|-------|--------|
-  |status|integer|HTTP STATUS CODE|500|O|
-  |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
-
-
-## Logout API
-### Request
-
-* url
-
-  `/v1/user/logout`
-
-* method
-
-* 
-
-```json
-{
-
-}
-```
-
-  |Field|Type|Description|Example|Required|
-  |-----|----|-----------|-------|--------|
-  |userName|String|카카오톡에서 받아오는 유저 이름||O|
-  |email|String|카카오톡에서 받아오는 유저 이메일||O|
-  |accessToken|String|로그인 토큰||O|
-
-### Response
-
-* success response
-
-* fail response
-
-  * 서버 내부 오류 
 
   ```
   {
