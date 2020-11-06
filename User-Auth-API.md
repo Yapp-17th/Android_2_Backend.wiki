@@ -12,7 +12,7 @@
   * [Response](#response-3)
 
 ## Base URL
-`http://54.91.250.85:8082`
+`http://54.82.105.93:8080`
 
 ## Sign up API
 
