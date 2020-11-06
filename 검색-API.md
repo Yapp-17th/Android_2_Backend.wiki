@@ -1,5 +1,11 @@
 ## Base URL
-`http://54.91.250.85:8081`
+`http://35.173.244.190:8080`
+
+## 테스트용 토큰
+|userId|token|
+|------|-----|
+|1|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDQ3NTQ2MjAsImlhdCI6MTYwNDY2ODIyMCwianRpIjoiNjAxZjhlZjUtMDlkZC00M2E4LWIxNDEtMmVkYzIzMzhmOWFiIiwidXNlcklkIjoiMSJ9.iGcz5rOzHLIOKaRFwic5gPSQkVGo894UE1cqJDOfd1KFs0h30Om7osRQ94wJaqIK0KZ8bP8zsTK2dE4QGcoHWw|
+
 
 ## Post Board
 게시판 글 작성
@@ -8,11 +14,11 @@
 
 * url
 
-  `/v1/board/post`
+  `/v1/board/search`
 
 * method
 
-  `POST`
+  `GET`
 
 * header
 
@@ -20,22 +26,8 @@
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|		
 
-* request body
-  ```
-  {
-      "title": "급하게 농구 용병 3명 구합니다! 빡겜러 환영",
-      "content": "안녕하세요! 농구팀 ‘슬램덩크’ 입니다. 농구 좋아하는 친구들끼리 모여서하는 팀인데, 모든 인원이 다 모이는 게 쉽지가 않아서 13일에 열리는 번개 농구모임에 참여해주실 
-                  농구 용병 3분을 구합니다! (합치면 총 10명) 다들 열심히 하는 편이라 빡겜하실 분 모셔요!! * 대관료 n빵 합니다. (2시간 기준, 인당 약 4000원) * 뒷풀이 참여 안 
-                  하셔도 됩니다.",
-      "category": 1,
-      "city": 2,
-      "userTag": 1,
-      "recruitNumber": 3,
-      "date": "2016-11-09T11:44:44.797",
-      "place": "플래닛 체육관 1층"
-  }
-  ```
-
+* request param
+ 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |title|String|글 제목||O|
