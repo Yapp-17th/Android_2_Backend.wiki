@@ -48,7 +48,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|		
+  |Authorization|Bearer {token}|Bearer type access token|O|		
 
 * request body
   ```
@@ -160,7 +160,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|
+  |Authorization|Bearer {token}|Bearer type access token|O|
 
 * query params
 
@@ -296,7 +296,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|
+  |Authorization|Bearer {token}|Bearer type access token|O|
 
 * path params
 
@@ -446,7 +446,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|
+  |Authorization|Bearer {token}|Bearer type access token|O|
 
 * path params
 
@@ -565,7 +565,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|	
+  |Authorization|Bearer {token}|Bearer type access token|O|
 
 * path params
 
@@ -749,7 +749,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|		
+  |Authorization|Bearer {token}|Bearer type access token|O|		
 
 * request body
   ```
@@ -866,7 +866,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|		
+  |Authorization|Bearer {token}|Bearer type access token|O|	
 
 * path params
 
@@ -978,7 +978,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|		
+  |Authorization|Bearer {token}|Bearer type access token|O|	
 
 * request body
   ```
@@ -1096,7 +1096,7 @@
 
   |method|parameter|Description|Required|
   |-----|----------|-----------|--------|
-  |Authorization|{{token}}|access token|O|		
+  |Authorization|Bearer {token}|Bearer type access token|O|	
 
 * request body
   ```
