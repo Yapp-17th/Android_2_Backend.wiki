@@ -23,7 +23,7 @@
   * [Response](#response-8)
 
 ## Base URL
-`http://54.91.250.85:8081`
+`http://35.173.244.190:8081`
 
 ## 테스트용 토큰
 |userId|token|
