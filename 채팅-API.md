@@ -85,8 +85,8 @@ ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/ws/chat
   "id": 1,
   "content": "hello",
   "type": "TALK",
-  "hostRead": false,
-  "guestRead": false,
+  "isHostRead": false,
+  "isGuestRead": false,
   "senderId" 1,
   "senderNickname": "tester",
   "createdAt": "2020-10-31T23:12:00.041295"
@@ -98,8 +98,8 @@ ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/ws/chat
   |id|Long|Message ID|1|
   |content|String|Message Content|"hello"|
   |type|String|Message Type|"TALK"|
-  |hostRead|boolean|채팅방 호스트의 채팅 읽음 유무|true/false|
-  |guestRead|boolean|채팅방 게스트의 채팅 읽음 유무|true/false|
+  |isHostRead|boolean|채팅방 호스트의 채팅 읽음 유무|true/false|
+  |isGuestRead|boolean|채팅방 게스트의 채팅 읽음 유무|true/false|
   |senderId|Long|Sender ID|1|
   |senderNickname|String|Sender Nickname|"tester"|
   |createdAt|Date|메시지가 보내진 시간|"2020-10-31T23:12:00.041295"|
