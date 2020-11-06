@@ -304,15 +304,13 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
         },
         {
             "id": 3,
-            "content": "Hi my name is tester 2",
+            "content": "tester2 \n\n👍🏻 0\t👎🏻 0\n\n기본소개\n\nHi my name is tester 2",
             "type": "PROFILE",
             "isHostRead": false,
             "isGuestRead": true,
             "senderId": 2,
             "senderNickname": "tester2",
-            "likes": 0,
-            "dislikes": 0,
-            "createdAt": "2020-11-06T14:21:46"
+            "createdAt": "2020-11-06T15:30:27"
         },
         {
             "id": 4,
@@ -352,8 +350,6 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
   |data.type|String|메시지 타입|"TALK", "BOT_MESSAGE", "PROFILE"|
   |data.senderId|Long|메시지 전송자 ID|1|
   |data.senderNickname|String|메시지 전송자 닉네임|"tester"|
-  |data.likes|Long|신청인 좋아요 수|1|
-  |data.dislikes|Long|신청인 싫어요 수|1|
   |data.createdAt|Date|메시지 전송 시간|"2020-10-24T06:35:07.828776"|
   |data.isHostRead|boolean|메시지의 호스트 읽음 유무|false/true|
   |data.isGuestRead|boolean|메시지의 게스트 읽음 유무|false/true|
