@@ -139,15 +139,17 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 
 ```
 {
-    "transactionTime": "2020-11-01T14:50:57.470802",
+    "transactionTime": "2020-11-05T23:32:01.693688",
     "status": 201,
+    "responseType": "SUCCESS",
     "data": {
         "id": 1,
         "hostId": 1,
         "guestId": 2,
         "boardId": 1,
         "status": "ACTIVE",
-        "createdAt": "2020-11-01T14:50:57.364951"
+        "createdAt": "2020-11-05T23:32:01.619388",
+        "unreadMessages": 0
     }
 }
 ```
@@ -156,15 +158,17 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 
 ```
 {
-    "transactionTime": "2020-11-01T14:51:59.391506",
+    "transactionTime": "2020-11-05T23:32:47.338092",
     "status": 200,
+    "responseType": "CHATROOM_ALREADY_CREATED",
     "data": {
         "id": 1,
         "hostId": 1,
         "guestId": 2,
         "boardId": 1,
         "status": "ACTIVE",
-        "createdAt": "2020-11-01T14:50:57"
+        "createdAt": "2020-11-05T23:32:02",
+        "unreadMessages": 0
     }
 }
 ```
