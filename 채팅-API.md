@@ -285,12 +285,12 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
 
 ```
 {
-    "transactionTime": "2020-11-06T14:25:48.294369",
+    "transactionTime": "2020-11-07T17:15:09.337779",
     "status": 200,
     "responseType": "SUCCESS",
-    "firstUnreadMessageId": 2,
+    "firstUnreadMessageId": 4,
     "boardTitle": "yapp-17th",
-    "isApplied": true,
+    "appliedStatus": "APPROVED",
     "data": [
         {
             "id": 1,
@@ -300,7 +300,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
             "isGuestRead": true,
             "senderId": -1,
             "senderNickname": "explanet-bot",
-            "createdAt": "2020-11-06T14:07:56"
+            "createdAt": "2020-11-07T17:14:35"
         },
         {
             "id": 2,
@@ -310,7 +310,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
             "isGuestRead": true,
             "senderId": -1,
             "senderNickname": "explanet-bot",
-            "createdAt": "2020-11-06T14:21:46"
+            "createdAt": "2020-11-07T17:14:43"
         },
         {
             "id": 3,
@@ -320,27 +320,17 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
             "isGuestRead": true,
             "senderId": 2,
             "senderNickname": "tester2",
-            "createdAt": "2020-11-06T15:30:27"
+            "createdAt": "2020-11-07T17:14:43"
         },
         {
             "id": 4,
-            "content": "'tester1'님이 신청을 승인하셨습니다. 운동플래닛에서 건강하고 안전한 운동을 즐기세요!",
+            "content": "'tester1'님이 신청을 승인하셨습니다. 운동플래닛에서 건강하고 안전한 운동을 즐기세요!,",
             "type": "BOT_MESSAGE",
             "isHostRead": false,
             "isGuestRead": true,
             "senderId": -1,
             "senderNickname": "explanet-bot",
-            "createdAt": "2020-11-06T14:22:02"
-        },
-        {
-            "id": 5,
-            "content": "hello",
-            "type": "TALK",
-            "isHostRead": false,
-            "isGuestRead": true,
-            "senderId": 2,
-            "senderNickname": "tester2",
-            "createdAt": "2020-11-06T14:25:15"
+            "createdAt": "2020-11-07T17:15:04"
         }
     ]
 }
@@ -353,7 +343,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
   |responseType|String|응답 타입|"SUCCESS"|
   |firstUnreadMessageId|Long|안읽은 첫 메시지의 ID|1|
   |boardTitle|String|게시글 제목|"yapp-17th"|
-  |isApplied|Boolean|게스트 승인 상태|true/false|
+  |appliedStatus|String|게스트 승인 상태|PENDING, APPLIED, APPROVED|
   |data|List|채팅방 메시지 리스트|[{...}]|
   |data.id|Long|메시지 ID|1|
   |data.content|String|메시지 내용|"hello"|
