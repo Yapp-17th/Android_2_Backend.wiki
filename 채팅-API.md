@@ -447,3 +447,37 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boa
   |status|Integer|응답 상태코드|200|
   |responseType|String|응답 타입|"SUCCESS"|
   |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+
+## 채팅 메시지 읽음 처리
+
+**HTTP Method**
+- ```PUT```
+
+**Path**
+```
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/{chatRoomId}/message/{messageId}
+```
+
+**Request Header**
+- ```Authorization```: ```Bearer {jwt token}```
+
+**Response Body**
+
+```
+{
+    "transactionTime": "2020-11-07T16:10:57.010781",
+    "status": 200,
+    "responseType": "SUCCESS",
+    "message": "성공적으로 API를 호출했습니다",
+    "data": {
+        "id": 5,
+        "content": "hello",
+        "type": "TALK",
+        "isHostRead": true,
+        "isGuestRead": false,
+        "senderId": 2,
+        "senderNickname": "tester2",
+        "createdAt": "2020-11-07T16:09:34"
+    }
+}
+```
