@@ -87,6 +87,64 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
+## Edit My Profile
+
+### Request
+
+* url
+
+  `/v1/user/my-profile`
+
+* method
+
+  `PUT`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Content-Type|application/json|||	
+
+* request body
+  ```
+  {
+      "userName": {{String}},
+      "email": {{String}},
+      "nickName": {{String}},
+      "address": {{Long}},
+      "category": [],
+      "intro": {{Long}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |userName|String|카카오톡에서 받아오는 유저 이름||O|
+  |email|String|카카오톡에서 받아오는 유저 이메일||O|
+  |nickName|String|유저 닉네임(중복X)||O|
+  |address|Long|위치||O|
+  |category|List<Long>|관심 종목||O|
+  |intro|String|자기소개||O|
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "회원 정보 수정이 완료되었습니다!"
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|회원가입 성공 메세지||O|
+
 ## View History
 채팅이나 게시글을 통해 마이페이지 조회할 경우
 
