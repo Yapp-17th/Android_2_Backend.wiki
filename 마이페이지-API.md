@@ -583,6 +583,18 @@ my-history의 활동 완료 탭에서 평가하기 탭
       }
       ```
 
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|게시판 조회 성공 메세지||O|
+      |data|List|유저 신청 리스트||O|
+      |data.userId|Long|유저 번호|1|O|
+      |data.userName|String|유저 닉네임|"짹짹"|O|
+      |data.isHost|Boolean|호스트 여부|항상 false|O|
+      |data.isLike|Boolean|좋아요 여부||O|
+      |data.isDisLike|Boolean|싫어요 여부||O|
+
 * fail response
 
   |Field|Type|Description|Example|Required|
