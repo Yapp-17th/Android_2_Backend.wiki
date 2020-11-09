@@ -579,14 +579,8 @@ my-history의 활동 완료 탭에서 평가하기 탭
                 "isDisLike": false
               }
           ]
-      }
-      ```
-
-
-
-
-
-
+    }
+    ```
 
       |Field|Type|Description|Example|Required|
       |-----|----|-----------|-------|--------|
