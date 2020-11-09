@@ -682,16 +682,16 @@ my-history의 활동 완료 탭에서 평가하기 탭
 * request body
   ```
   {
-      "userId": {{Long}},
-      "reportType": {{Integer}},
-      "content": {{String}}
+      "userId": 1,
+      "reportType": 7,
+      "content": "그냥"
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |userId|Long|신고된 유저 번호||O|
-  |reportType|String|신고 타입(기타일 경우 content 필수)||O|
+  |reportType|Long|신고 타입(기타일 경우 content 필수)||O|
   |content|String|신고 내용|||
 
 ### Response
