@@ -1,20 +1,22 @@
-- [Edit Profile](#edit-profile)
+- [View My-Profile](#view-my-profile)
   * [Request](#request)
   * [Response](#response)
-- [View My History](#view-my-history)
+- [View History](#view-history)
   * [Response](#response-1)
-- [View Others History](#view-others-history)
+- [View My History](#view-my-history)
   * [Response](#response-2)
-- [View BookMarks](#view-bookmarks)
+- [View Others History](#view-others-history)
   * [Response](#response-3)
-- [View Evaluate List](#view-evaluate-list)
+- [View My BookMarks](#view-my-bookmarks)
   * [Response](#response-4)
-- [Evaluate Like/DisLike](#evaluate-like-dislike)
+- [View Apply List](#view-apply-list)
   * [Response](#response-5)
-- [Evaluate Report](#evaluate-report)
+- [View Evaluate List](#view-evaluate-list)
   * [Response](#response-6)
-
-
+- [Evaluate Like/DisLike](#evaluate-like-dislike)
+  * [Response](#response-7)
+- [Evaluate Report](#evaluate-report)
+  * [Response](#response-8)
 
 ## View My-Profile
 바텀 네비게이션으로 마이페이지 들어올 때
