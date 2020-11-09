@@ -112,7 +112,7 @@
 
 * url
 
-  `/v1/user/profile/{userId}`
+  `/v1/user/{userId}/profile/`
 
 * method
 
@@ -212,12 +212,14 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
+## View My History
+내 프로필에서 히스토리 누를 경우
 
+![image](https://user-images.githubusercontent.com/46469385/98494621-c5863f80-2280-11eb-83e8-778b87b615ef.png)
 
-## View Others History
 * url
 
-  `/v1/user/profile/others-history/{userId}`
+  `/v1/user/my-profile/history?type=continue`
 
 * method
 
@@ -229,11 +231,11 @@
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|
 
-* path params
+* query params
 
   |variable|type|Description|Required|
   |-----|----------|-----------|--------|
-  |userId|Long|히스토리 조회 유저 아이디|O|		
+  |type|String|히스토리 타입(default: "continue"), 종류: "continue", "complete"||		
 
 ### Response
 
@@ -244,25 +246,38 @@
       {
           "status": 200,
           "success": true,
-          "message": "히스토리 조회 성공"
+          "message": "히스토리 조회 성공",
+          "type": "continue",
           "data": [
               {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}}
+                  "isHost": true,
+                  "userName": "짹짹",
+                  "isContinue": true,
+                  "leftTime": "D-Day",
+                  "boardInfo": {
+                      "boardId": 1,
+                      "title": "급구!! 농구 반코 용병 1명 구합니다",
+                      "groupStatus": "진행중",
+                      "exercise": "농구",
+                      "city": "은평구",
+                      "recruitNumber": 3,
+                      "recruitedNumber": 2
+                  }
               },
               {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}}
+                  "isHost": false,
+                  "userName": "짹짹",
+                  "isContinue": true,
+                  "leftTime": "D-2",
+                  "boardInfo": {
+                      "boardId": 1,
+                      "title": "같이 공원 한 바퀴 뛰어요!",
+                      "groupStatus": "참여중",
+                      "exercise": "러닝",
+                      "city": "마포구",
+                      "recruitNumber": 15,
+                      "recruitedNumber": 12
+                  }
               },
               ...
           ]
@@ -274,14 +289,20 @@
       |status|integer|HTTP STATUS CODE|200|O|
       |success|boolean|성공 여부|true|O|
       |message|String|게시판 조회 성공 메세지||O|
-      |data|List|게시판 정보 리스트||O|
-      |data.boardId|Long|게시판 번호|1|O|
-      |data.hostId|Long|호스트 번호|1|O|
-      |data.hostName|String|호스트 닉네임|"짹짹"|O|
-      |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
-      |data.groupStatus|String|게시판 state|"모집중"|O|
-      |data.exercise|String|모집 운동 카테고리|"축구"|O|
-      |data.city|String|모집 위치|"강남구"|O|
+      |type|String|히스토리 타입|"continue", "complete"|O|
+      |data|List|히스토리 정보 리스트||O|
+      |data.isHost|Boolean|호스트 여부|true|O|
+      |data.userName|String|내 닉네임|"짹짹"|O|
+      |data.isContinue|Boolean|진행중 여부|true|O|
+      |data.time|String|날짜/남은 시간, 진행중 여부가 true일 경우는 남은 시간, false일 경우는 모임이 진행된 날짜 표시|"D-Day"|O|
+      |data.boardInfo||히스토리 게시판 정보||O|
+      |data.boardInfo.boardId|Long|히스토리 게시판 번호|1|O|
+      |data.boardInfo.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
+      |data.boardInfo.groupStatus|String|게시판 state|"참여중"|O|
+      |data.boardInfo.exercise|String|모집 운동 카테고리|"축구"|O|
+      |data.boardInfo.city|String|모집 위치|"강남구"|O|
+      |data.boardInfo.recruitNumber|Integer|모집 총 인원|5|O|
+      |data.boardInfo.recruitedNumber|Integer|승인 인원|3|O|
 
 * fail response
 
@@ -331,10 +352,11 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## View BookMarks
+
+## View Others History
 * url
 
-  `/v1/user/profile/bookMark/{userId}`
+  `/v1/user/{userId}/profile/history`
 
 * method
 
@@ -350,7 +372,138 @@
 
   |variable|type|Description|Required|
   |-----|----------|-----------|--------|
-  |userId|Long|북마크 조회 유저 아이디|O|		
+  |userId|Long|히스토리 조회 유저 아이디|O|		
+
+
+### Response
+
+* success response
+
+  * body
+      ```
+      {
+          "status": 200,
+          "success": true,
+          "message": "히스토리 조회 성공",
+          "type": "complete",
+          "data": [
+              {
+                  "isHost": true,
+                  "userName": "짹짹",
+                  "isContinue": false,
+                  "time": "10/6",
+                  "boardInfo": {
+                      "boardId": 1,
+                      "title": "급구!! 농구 반코 용병 1명 구합니다",
+                      "groupStatus": "활동종료",
+                      "exercise": "농구",
+                      "city": "은평구",
+                      "recruitNumber": 3,
+                      "recruitedNumber": 2
+                  }
+              },
+              {
+                  "isHost": false,
+                  "userName": "짹짹",
+                  "isContinue": false,
+                  "leftTime": "11/12",
+                  "boardInfo": {
+                      "boardId": 1,
+                      "title": "같이 공원 한 바퀴 뛰어요!",
+                      "groupStatus": "활동종료",
+                      "exercise": "러닝",
+                      "city": "마포구",
+                      "recruitNumber": 15,
+                      "recruitedNumber": 12
+                  }
+              },
+              ...
+          ]
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|게시판 조회 성공 메세지||O|
+      |type|String|히스토리 타입|항상 "complete"|O|
+      |data|List|히스토리 정보 리스트||O|
+      |data.isHost|Boolean|호스트 여부|true|O|
+      |data.userName|String|상대방 닉네임|"짹짹"|O|
+      |data.isContinue|Boolean|진행중 여부|항상 false|O|
+      |data.leftTime|String|모임 진행 날짜|"10/11"||
+      |data.boardInfo||히스토리 게시판 정보||O|
+      |data.boardInfo.boardId|Long|히스토리 게시판 번호|1|O|
+      |data.boardInfo.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
+      |data.boardInfo.groupStatus|String|게시판 state|항상 "참여 완료"|O|
+      |data.boardInfo.exercise|String|모집 운동 카테고리|"축구"|O|
+      |data.boardInfo.city|String|모집 위치|"강남구"|O|
+      |data.boardInfo.recruitNumber|Integer|모집 총 인원|5|O|
+      |data.boardInfo.recruitedNumber|Integer|승인 인원|3|O|
+* fail response
+
+  * path param이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "유저 아이디가 없습니다."
+  }
+  ```
+
+  * access token이 없는 경우
+
+  ```
+  {
+      "status": 400,
+      "success": false,
+      "message": "토큰이 없습니다."
+  }
+  ```
+
+  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
+
+  ```
+  {
+      "status": 401,
+      "success": false,
+      "message": "access token refresh가 필요합니다."
+  }
+  ```
+
+  * 서버 내부 오류
+
+  ```
+  {
+      "status": 500,
+      "success": false,
+      "message": "서버 내부 오류"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+## View My BookMarks
+* url
+
+  `/v1/user/my-profile/bookmark`
+
+* method
+
+  `GET`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
 
 ### Response
 
@@ -364,22 +517,36 @@
           "message": "북마크 조회 성공"
           "data": [
               {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}}
+                  "boardId": 1,
+                  "hostId": 3,
+                  "hostName": "짹짹",
+                  "title": "급하게 농구 용병 3명 구합니다!",
+                  "groupStatus": {
+                      "code": 0,
+                      "name": "모집 중"
+                  },
+                  "exercise": "농구",
+                  "city": "은평구",
+                  "isBookMark": true,
+                  "recruitNumber": 2,
+                  "recruitedNumber": 2,
+                  "time": "D-Day"
               },
               {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}}
+                  "boardId": 2,
+                  "hostId": 5,
+                  "hostName": "퐁퐁달퐁",
+                  "title": "같이 공원 산책하실분 구해요!",
+                  "groupStatus": {
+                      "code": 0,
+                      "name": "모집 중"
+                  },
+                  "exercise": "러닝",
+                  "city": "강남구",
+                  "isBookMark": true,
+                  "recruitNumber": 15,
+                  "recruitedNumber": 12,
+                  "time": "9/30"
               },
               ...
           ]
@@ -391,7 +558,7 @@
       |status|integer|HTTP STATUS CODE|200|O|
       |success|boolean|성공 여부|true|O|
       |message|String|게시판 조회 성공 메세지||O|
-      |data|List|게시판 정보 리스트||O|
+      |data|List|북마크 정보 리스트||O|
       |data.boardId|Long|게시판 번호|1|O|
       |data.hostId|Long|호스트 번호|1|O|
       |data.hostName|String|호스트 닉네임|"짹짹"|O|
