@@ -14,16 +14,20 @@
 - [Evaluate Report](#evaluate-report)
   * [Response](#response-6)
 
-## Edit Profile
+
+
+## View My-Profile
+바텀 네비게이션으로 마이페이지 들어올 때
+
 ### Request
 
 * url
 
-  `/v1/user/profile`
+  `/v1/user/my-profile`
 
 * method
 
-  `PUT`
+  `GET`
 
 * header
 
@@ -31,30 +35,13 @@
   |-----|----------|-----------|--------|
   |Authorization|{{token}}|access token|O|		
 
-* request body
-  ```
-  {
-      "nickName": {{String}},
-      "address": {{Long}},
-      "category": [],
-      "intro": {{Long}}
-  }
-  ```
-
-  |Field|Type|Description|Example|Required|
-  |-----|----|-----------|-------|--------|
-  |nickName|String|유저 닉네임(중복X)|||
-  |address|Long|위치|||
-  |category|List<Long>|관심 종목|||
-  |intro|String|자기소개|||
-
 ### Response
 
 * success response
 
     ```
     {
-      "status": 200,
+      "isMine": true,
       "success": true,
       "message": "회원 정보 수정 완료"
     }
@@ -105,6 +92,7 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## View My History
+
 * url
 
   `/v1/user/profile/my-history/{userId}?filter="continue"`
