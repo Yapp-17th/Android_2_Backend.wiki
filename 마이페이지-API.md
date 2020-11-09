@@ -41,9 +41,18 @@
 
     ```
     {
-      "isMine": true,
+      "status": 200,
       "success": true,
-      "message": "회원 정보 수정 완료"
+      "message": "회원 프로필 조회 완료",
+      "data": {
+          "isMine": true,
+          "userName": "짹짹",
+          "like": 53,
+          "dislike": 3,
+          "info": "안녕하세요! 독서와 운동을 좋아하는 짹짹입니다.같이 모여서 운동하면서 건강과 재미 둘 다 잡아봐요!",
+          "category": ["달리기", "축구", "배드민턴"],
+          "city": "노원구"
+      }
     }
     ```
 
@@ -51,7 +60,14 @@
     |-----|----|-----------|-------|--------|
     |status|integer|HTTP STATUS CODE|200|O|
     |success|boolean|성공 여부|true|O|
-    |message|String|회원 정보 수정 성공 메세지||O|
+    |data||회원 프로필 데이터||O|
+    |data.isMine|Boolean|내 프로필인지 여부|true|O|
+    |data.userName|String|회원 닉네임|"짹짹"|O|
+    |data.like|Long|회원 좋아요 수|53|O|
+    |data.dislike|Long|회원 싫어요 수|3|O|
+    |data.info|String|회원 소개||O|
+    |data.category|String List|회원 관심 운동 종목|["달리기", "축구", "배드민턴"]|O|
+    |data.city|String|회원 주소|노원구|O|
 
 * fail response
 
@@ -91,11 +107,12 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## View My History
+## View History
+채팅이나 게시글을 통해 마이페이지 조회할 경우
 
 * url
 
-  `/v1/user/profile/my-history/{userId}?filter="continue"`
+  `/v1/user/profile/{userId}`
 
 * method
 
@@ -113,59 +130,39 @@
   |-----|----------|-----------|--------|
   |userId|Long|히스토리 조회 유저 아이디|O|	
 
-* query params
-
-  |variable|type|Description|Required|
-  |-----|----------|-----------|--------|
-  |filter|String|히스토리 조회 방법(default:"continue"), 종류: "continue", "complete"||	
-
 ### Response
 
 * success response
 
-  * body
-      ```
-      {
-          "status": 200,
-          "success": true,
-          "message": "히스토리 조회 성공"
-          "data": [
-              {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}}
-              },
-              {
-                  "boardId": {{Long}},
-                  "hostId": {{Long}},
-                  "hostName": {{String}},
-                  "title": {{String}},
-                  "groupStatus": {{String}},
-                  "exercise": {{String}},
-                  "city": {{String}}
-              },
-              ...
-          ]
+    ```
+    {
+      "status": 200,
+      "success": true,
+      "message": "회원 프로필 조회 완료",
+      "data": {
+          "isMine": true,
+          "userName": "짹짹",
+          "like": 53,
+          "dislike": 3,
+          "info": "안녕하세요! 독서와 운동을 좋아하는 짹짹입니다.같이 모여서 운동하면서 건강과 재미 둘 다 잡아봐요!",
+          "category": ["달리기", "축구", "배드민턴"],
+          "city": "노원구"
       }
-      ```
+    }
+    ```
 
-      |Field|Type|Description|Example|Required|
-      |-----|----|-----------|-------|--------|
-      |status|integer|HTTP STATUS CODE|200|O|
-      |success|boolean|성공 여부|true|O|
-      |message|String|게시판 조회 성공 메세지||O|
-      |data|List|게시판 정보 리스트||O|
-      |data.boardId|Long|게시판 번호|1|O|
-      |data.hostId|Long|호스트 번호|1|O|
-      |data.hostName|String|호스트 닉네임|"짹짹"|O|
-      |data.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
-      |data.groupStatus|String|게시판 state|"모집중"|O|
-      |data.exercise|String|모집 운동 카테고리|"축구"|O|
-      |data.city|String|모집 위치|"강남구"|O|
+    |Field|Type|Description|Example|Required|
+    |-----|----|-----------|-------|--------|
+    |status|integer|HTTP STATUS CODE|200|O|
+    |success|boolean|성공 여부|true|O|
+    |data||회원 프로필 데이터||O|
+    |data.isMine|Boolean|내 프로필인지 여부|true, false|O|
+    |data.userName|String|회원 닉네임|"짹짹"|O|
+    |data.like|Long|회원 좋아요 수|53|O|
+    |data.dislike|Long|회원 싫어요 수|3|O|
+    |data.info|String|회원 소개||O|
+    |data.category|String List|회원 관심 운동 종목|["달리기", "축구", "배드민턴"]|O|
+    |data.city|String|회원 주소|노원구|O|
 
 * fail response
 
@@ -214,6 +211,8 @@
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
+
+
 
 ## View Others History
 * url
