@@ -19,7 +19,7 @@
 
 * url
 
-  `/v1/user/profile/{userId}`
+  `/v1/user/profile`
 
 * method
 
