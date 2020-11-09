@@ -82,6 +82,8 @@
 ## View History
 채팅이나 게시글을 통해 마이페이지 조회할 경우
 
+### Request
+
 * url
 
   `/v1/user/{userId}/profile`
@@ -148,6 +150,8 @@
 내 프로필에서 히스토리 누를 경우
 
 ![image](https://user-images.githubusercontent.com/46469385/98494621-c5863f80-2280-11eb-83e8-778b87b615ef.png)
+
+### Request
 
 * url
 
@@ -246,6 +250,9 @@
 
 
 ## View Others History
+
+### Request
+
 * url
 
   `/v1/user/{userId}/profile/history`
@@ -342,6 +349,9 @@
   |message|String|서버 내부 오류 실패 메세지||O|
 
 ## View My BookMarks
+
+### Request
+
 * url
 
   `/v1/user/my-profile/bookmark`
@@ -434,6 +444,8 @@
 ## View Apply List
 my-history의 진행중 탭에서 본인이 host일 경우 더보기 탭 
 
+### Request
+
 * url
 
   `/v1/user/my-profile/history/{boardId}/applied`
@@ -512,6 +524,8 @@ my-history의 진행중 탭에서 본인이 host일 경우 더보기 탭
 
 my-history의 활동 완료 탭에서 평가하기 탭
 
+### Request
+
 * url
 
   `/v1/user/my-profile/history/{boardId}/evaluate`
@@ -583,6 +597,8 @@ my-history의 활동 완료 탭에서 평가하기 탭
 
 ## Evaluate Like/DisLike
 
+### Request
+
 * url
 
   `/v1/user/my-profile/history/{boardId}/evaluate/{userId}?isLike=true`
@@ -640,9 +656,11 @@ my-history의 활동 완료 탭에서 평가하기 탭
 
 ## Evaluate Report
 
+### Request
+
 * url
 
-  `/v1/user/profile/report`
+  `/v1/user/my-profile/history/evaluate/report`
 
 * method
 
@@ -657,8 +675,7 @@ my-history의 활동 완료 탭에서 평가하기 탭
 * request body
   ```
   {
-      "reporterId": {{Long}},
-      "reportedId": {{Long}},
+      "userId": {{Long}},
       "reportType": {{Integer}},
       "content": {{String}}
   }
@@ -666,8 +683,7 @@ my-history의 활동 완료 탭에서 평가하기 탭
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |reporterId|Long|신고자 유저 번호||O|
-  |reportedId|Long|신고된 유저 번호||O|
+  |userId|Long|신고된 유저 번호||O|
   |reportType|String|신고 타입(기타일 경우 content 필수)||O|
   |content|String|신고 내용|||
 
