@@ -71,36 +71,6 @@
 
 * fail response
 
-  * request body 값이 모두 비어있는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * 닉네임 중복일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "중복된 닉네임입니다"
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
-
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
@@ -112,7 +82,7 @@
 
 * url
 
-  `/v1/user/{userId}/profile/`
+  `/v1/user/{userId}/profile`
 
 * method
 
@@ -165,46 +135,6 @@
     |data.city|String|회원 주소|노원구|O|
 
 * fail response
-
-  * path param이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "유저 아이디가 없습니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
@@ -306,46 +236,6 @@
 
 * fail response
 
-  * path param이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "유저 아이디가 없습니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
-
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
@@ -443,46 +333,6 @@
       |data.boardInfo.recruitedNumber|Integer|승인 인원|3|O|
 * fail response
 
-  * path param이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "유저 아이디가 없습니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
-
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
@@ -530,7 +380,7 @@
                   "isBookMark": true,
                   "recruitNumber": 2,
                   "recruitedNumber": 2,
-                  "time": "D-Day"
+                  "time": "D-Day",
               },
               {
                   "boardId": 2,
@@ -566,48 +416,12 @@
       |data.groupStatus|String|게시판 state|"모집중"|O|
       |data.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.city|String|모집 위치|"강남구"|O|
+      |data.isBookMark|Boolean|북마크 여부|true|O|
+      |data.recruitNumber|Integer|총 모집 인원 수|3|O|
+      |data.recruitedNumber|Integer|참여 인원 수|3|O|
+      |data.time|String|시간|"10/11"|O|
 
 * fail response
-
-  * path param이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "유저 아이디가 없습니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
@@ -615,10 +429,12 @@
   |success|boolean|성공 여부|false|O|
   |message|String|서버 내부 오류 실패 메세지||O|
 
-## View Evaluate List
+## View Apply List
+my-history의 진행중 탭에서 본인이 host일 경우 더보기 탭 
+
 * url
 
-  `/v1/user/profile/evaluate/{boardId}`
+  `/v1/user/my-profile/history/{boardId}/applied`
 
 * method
 
@@ -640,22 +456,103 @@
 
 * success response
 
-  * body
-      ```
-      {
-          "status": 200,
-          "success": true,
-          "message": "평가 리스트 조회 성공"
-          "data": [
-              {
-                  "userId": {{Long}},
-                  "userName": {{String}},
-                  "isHost": {{Boolean}}
+    ```
+    {
+        "status": 200,
+        "success": true,
+        "message": "신청자 리스트 조회 성공"
+        "data": [
+            {
+                "userId": 1,
+                "userName": "짹짹",
+                "isHost": false,
+                "status": {
+                    code: 0,
+                    name: "신청중"
+                }
+            },
+            {
+                "userId": 2,
+                "userName": "퐁퐁달퐁",
+                "isHost": false,
+                "status": {
+                    code: 0,
+                    name: "신청중"
+                }
               },
-              {
-                  "userId": {{Long}},
-                  "userName": {{String}},
-                  "isHost": {{Boolean}}
+              ...
+          ]
+      }
+      ```
+
+      |Field|Type|Description|Example|Required|
+      |-----|----|-----------|-------|--------|
+      |status|integer|HTTP STATUS CODE|200|O|
+      |success|boolean|성공 여부|true|O|
+      |message|String|게시판 조회 성공 메세지||O|
+      |data|List|유저 신청 리스트||O|
+      |data.userId|Long|유저 번호|1|O|
+      |data.userName|String|유저 닉네임|"짹짹"|O|
+      |data.isHost|Boolean|호스트 여부|항상 false|O|
+      |data.status||유저 신청 상황||O|
+      |data.status.code|Integer||0, 1, 2|O|
+      |data.status.code|Integer||"pending", "참여대기중", "참여"|O|
+
+* fail response
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
+
+## View Evaluate List
+
+my-history의 활동 완료 탭에서 평가하기 탭
+
+* url
+
+  `/v1/user/my-profile/history/{boardId}/evaluate`
+
+* method
+
+  `GET`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
+* path params
+
+  |variable|type|Description|Required|
+  |-----|----------|-----------|--------|
+  |boardId|Long|글 번호|O|		
+
+### Response
+
+* success response
+
+    ```
+    {
+        "status": 200,
+        "success": true,
+        "message": "평가 리스트 조회 성공"
+        "data": [
+            {
+                "userId": 1,
+                "userName": "짹짹",
+                "isHost": true,
+                "isLike": false,
+                "isDisLike": false
+            },
+            {
+                "userId": 2,
+                "userName": "퐁퐁달퐁",
+                "isHost": false,
+                "isLike": false,
+                "isDisLike": false
               },
               ...
           ]
@@ -671,12 +568,22 @@
       |data.userId|Long|유저 번호|1|O|
       |data.userName|String|유저 닉네임|"짹짹"|O|
       |data.isHost|Boolean|호스트 여부|true|O|
+      |data.isLike|Boolean|좋아요 눌렀는지|true, false|O|
+      |data.isDisLike|Boolean|싫어요 눌렀는지|true, false|O|
+
+* fail response
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |message|String|서버 내부 오류 실패 메세지||O|
 
 ## Evaluate Like/DisLike
 
 * url
 
-  `/v1/user/profile/evaluate/{userId}?isLike=true`
+  `/v1/user/my-profile/history/{boardId}/evaluate/{userId}?isLike=true`
 
 * method
 
@@ -692,6 +599,7 @@
 
   |variable|type|Description|Required|
   |-----|----------|-----------|--------|
+  |boardId|Long|평가할 게시판 번호|O|	
   |userId|Long|평가할 유저 번호|O|	
 
 * query params
@@ -720,46 +628,6 @@
       |message|String|평가 저장 성공 메세지||O|
 
 * fail response
-
-  * params 값이 비어있는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
@@ -821,46 +689,6 @@
       |message|String|평가 저장 성공 메세지||O|
 
 * fail response
-
-  * params 값이 비어있는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
-  }
-  ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
