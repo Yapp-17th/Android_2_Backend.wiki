@@ -395,6 +395,14 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boa
   |responseType|String|응답 타입|"SUCCESS"|
   |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
 
+**실시간 버튼 업데이트용 웹소켓 메시지**
+
+```
+{
+  "realTimeUpdateType": APPLIED
+}
+```
+
 ## 신청한 사용자 승인하기
 
 **HTTP Method**
@@ -437,6 +445,65 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boa
   |status|Integer|응답 상태코드|200|
   |responseType|String|응답 타입|"SUCCESS"|
   |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+
+**실시간 버튼 업데이트용 웹소켓 메시지**
+
+```
+{
+  "realTimeUpdateType": APPROVED
+}
+```
+
+## 승인된 신청자 취소
+
+**HTTP Method**
+- ```DELETE```
+
+**Path**
+```
+http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boardId}/approve
+```
+
+**Request Header**
+- ```Authorization```: ```Bearer {jwt token}```
+
+**Request Body**
+```
+{
+    "chatRoomId": 1,
+    "guestId": 2
+}
+```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|-----|
+  |chatRoomId|Long|채팅방 ID|1|O|
+  |guestId|Long|게스트 ID|1|O|
+
+**ResponseBody**
+```
+{
+    "transactionTime": "2020-11-06T10:17:20.692338",
+    "status": 200,
+    "responseType": "SUCCESS",
+    "message": "성공적으로 API를 호출했습니다"
+}
+```
+
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+
+**실시간 버튼 업데이트용 웹소켓 메시지**
+
+```
+{
+  "realTimeUpdateType": DISAPPROVED
+}
+```
 
 ## 채팅 메시지 읽음 처리
 
