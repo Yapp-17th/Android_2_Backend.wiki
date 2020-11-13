@@ -29,6 +29,9 @@
   * [Request](#request-9)
   * [Response](#response-9)
 
+## Base URL
+`54.152.162.26:8080`
+
 ## View My-Profile
 바텀 네비게이션으로 마이페이지 들어올 때
 
