@@ -100,43 +100,12 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -144,8 +113,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Get Board List
 홈 화면 게시글 리스트 가져오기
@@ -236,43 +215,12 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -280,8 +228,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Get Board Content
 게시글 내부 가져오기
@@ -366,63 +324,12 @@
 
 * fail response
 
-  * 글 번호 param이 없는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "조회할 글 번호가 필요합니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -430,8 +337,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Delete Board
 게시글 삭제
@@ -476,73 +393,12 @@
 
 * fail response
 
-  * 글 번호 param이 없는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "삭제할 글 번호가 필요합니다."
-  }
-  ```
-
-  * 글 호스트 아이디와 사용자 아이디가 다른 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "본인의 글이 아닙니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -550,7 +406,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Edit Board
 게시글 수정
@@ -658,73 +525,12 @@
 
 * fail response
 
-  * 글 번호 param이 없는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "수정할 글 번호가 필요합니다."
-  }
-  ```
-
-  * 글 호스트 아이디와 사용자 아이디가 다른 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "본인의 글이 아닙니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -732,7 +538,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Create BookMark
 북마크 생성
@@ -785,63 +602,12 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -849,7 +615,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Delete BookMark
 북마크 해제
@@ -897,63 +674,12 @@
 
 * fail response
 
-  * param이 비어 있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "조회할 글 번호와 유저 아이디가 필요합니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -961,7 +687,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Hide Board
 게시물 숨김 처리
@@ -1014,63 +751,12 @@
 
 * fail response
 
-  * param이 비어 있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "숨김처리 할 글 번호가 필요합니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -1078,8 +764,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Report Board
 게시물 신고 처리
@@ -1136,63 +832,12 @@
 
 * fail response
 
-  * param이 비어 있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "신고처리 할 글 번호가 필요합니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 글일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 글입니다."
-  }
-  ```
-
-  * 글 번호가 올바르지 않은 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "글 번호가 올바르지 않습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -1200,4 +845,15 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
