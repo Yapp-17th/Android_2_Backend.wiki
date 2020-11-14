@@ -51,7 +51,7 @@
   |accessToken|String|로그인 토큰||O|
   |nickName|String|유저 닉네임(중복X)||O|
   |address|Long|위치||O|
-  |category|List<Long>|관심 종목||O|
+  |category|Long List|관심 종목||O|
   |intro|String|자기소개||O|
 
 ### Response
@@ -99,7 +99,13 @@
 
   |status|success|message|상황|
   |------|-------|-------|---|
-  |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|로그인|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Login API
 ### Request
@@ -176,9 +182,7 @@
   |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|로그인 시 해당 정보를 가진 사용자가 없을 경우|
   |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 로그인을 시도했을 경우|
   |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 로그인을 시도했을 경우|
-  |400|false|"INVALID_REQUEST_BODY"|"정확한 값을 Request Body에 담아서 요청하시기 바랍니다"|로그인 시 요청 request body가 올바르지 않은 경우|
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|  
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Sign out API
@@ -218,63 +222,12 @@
 
 * fail response
 
-  * 글 번호 param이 없는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "삭제할 사용자 번호가 필요합니다."
-  }
-  ```
-
-  * 삭제 하고자 하는 사용자 아이디와 토큰의 아이디가 다른 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "본인의 아이디가 아닙니다."
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * 삭제된 사용자일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "삭제된 사용자입니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -282,4 +235,15 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|탈퇴 시 해당 정보를 가진 사용자가 없을 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 탈퇴를 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 탈퇴를 시도했을 경우|
+  |400|false|"INVALID_REQUEST_BODY"|"정확한 값을 Request Body에 담아서 요청하시기 바랍니다"|로그인 시 요청 request body가 올바르지 않은 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|  
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
