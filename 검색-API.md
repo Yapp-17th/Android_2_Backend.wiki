@@ -7,14 +7,14 @@
 |1|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDU0MjQ4MDUsImlhdCI6MTYwNTMzODQwNSwianRpIjoiOWZlNzk2ZTktY2NiOS00MWI0LTk5NDQtMGZlMzZkM2Q3ZjA0IiwidXNlcklkIjoiMSJ9.gGNrfa_ZmeWggdD9nsmcYeqzr3Zfg57_Ix5xd4MarwzeNLv9J9UdvNJiRwVnSbBgmwRejR9pM3Dg0VtuqmdwmQ|
 |2|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDU0MjQ5MTIsImlhdCI6MTYwNTMzODUxMiwianRpIjoiZjFmMmM5YjAtNTQxMC00NzkwLTgwYTYtMDQxMDFlMmY5ZTdhIiwidXNlcklkIjoiMiJ9.Wa61TFQD2n8wZ8l2RcW2Yl-2ItrsWTKzlASPaYwirbgm-ypmwwuuR-LBN7byuBKc54AW7cOLJMo5c5aBsXoYQQ|
 
-## Post Board
-게시판 글 작성
+## Search Board
+게시판 키워드 검색
 
 ### Request
 
 * url
 
-  `/v1/board/search`
+  `/v1/board/search?keyword=농구,3명`
 
 * method
 
@@ -30,14 +30,9 @@
  
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |title|String|글 제목||O|
-  |content|String|글 내용||O|
-  |category|Long|모집 운동 타입||O|
-  |city|Long|모임 위치||O|
-  |userTag|Long|유저 특징||O|
-  |recruitNumber|String|모집 인원 수||O|
-  |date|LocalDateTime|마감 시간||O|
-  |place|String|모임 상세 장소||O|
+  |size|Integer|한 페이지 당 조회 갯 수 (default : 20)|||
+  |page|Integer|조회할 페이지 번호 (default : 0)|||
+  |keyword|String List|키워드||O|
 
 ### Response
 
@@ -100,43 +95,12 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * access token이 없는 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "토큰이 없습니다."
-  }
-  ```
-
-  * access token이 만료 되었을 경우/유효하지 않은 토큰인 경우
-
-  ```
-  {
-      "status": 401,
-      "success": false,
-      "message": "access token refresh가 필요합니다."
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -144,5 +108,13 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
+  |status|success|ResponseType|message|상황|
+  |------|-------|------------|-------|---|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 검색 요청을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 검색 요청을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|검색을 요청하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|GET이 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
