@@ -97,8 +97,8 @@
   |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
   |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
-  |status|success|message|상황|
-  |------|-------|-------|---|
+  |status|success|ResponseType|message|상황|
+  |------|-------|------------|-------|---|
   |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
   |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
   |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
@@ -177,8 +177,8 @@
   |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
   |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
-  |status|success|message|상황|
-  |------|-------|-------|---|
+  |status|success|ResponseType|message|상황|
+  |------|-------|------------|-------|---|
   |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|로그인 시 해당 정보를 가진 사용자가 없을 경우|
   |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 로그인을 시도했을 경우|
   |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 로그인을 시도했을 경우|
@@ -238,8 +238,8 @@
   |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
   |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
 
-  |status|success|message|상황|
-  |------|-------|-------|---|
+  |status|success|ResponseType|message|상황|
+  |------|-------|------------|-------|---|
   |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|탈퇴 시 해당 정보를 가진 사용자가 없을 경우|
   |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 탈퇴를 시도했을 경우|
   |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 탈퇴를 시도했을 경우|
