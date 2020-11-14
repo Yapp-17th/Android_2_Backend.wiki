@@ -32,6 +32,12 @@
 ## Base URL
 `54.152.162.26:8080`
 
+## 테스트용 토큰
+|userId|token|
+|------|-----|
+|1|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDU0MjA2NTYsImlhdCI6MTYwNTMzNDI1NiwianRpIjoiNWFhM2Y5Y2QtN2FhZi00ZWFkLTliMTktMjRiMjZiMDIwOGVlIiwidXNlcklkIjoiMSJ9.Co22OFLVU5EAO4R-QSSL7Q5kvr_fkJU0Hf3n4WvPma1SPFJL7TE-OOvpJb55ddFy6mUKM-BE95XSI-VvmlgjAg|
+|3|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDU0MjA3MjcsImlhdCI6MTYwNTMzNDMyNywianRpIjoiZmE5YmY1ZGItYjIxNi00ZWRjLWJkY2ItZGUxOTFkMTdkYmRlIiwidXNlcklkIjoiMyJ9.AQhslgQpCY3jW5EuwAPdQQueSdlB4IeROb2FlADZU9vCxUBuauCs_k70ZGWHuwBcsS-5FO5FtqJPrpqL8FUMbg|
+
 ## View My-Profile
 바텀 네비게이션으로 마이페이지 들어올 때
 
