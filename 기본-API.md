@@ -77,7 +77,7 @@
       "error":{
           "type": "city",
           "status": 500,
-          "message": "거주 지역 리스트 조회 실패, 서버 내부 오류"
+          "message": "서버 내부 오류"
       }
   }
   ```
@@ -145,7 +145,7 @@
       "error": {
           "type": "exercise",
           "status": 500,
-          "message": "운동 목록 리스트 조회 실패, 서버 내부 오류"
+          "message": "서버 내부 오류"
       }
   }
   ```
@@ -212,7 +212,7 @@
       "error": {
           "type": "userTag",
           "status": 500,
-          "message": "유저 태그 리스트 조회 실패, 서버 내부 오류"
+          "message": "서버 내부 오류"
       }
   }
   ```
@@ -279,7 +279,7 @@
       "error": {
           "type": "boardReportType",
           "status": 500,
-          "message": "게시판 신고 타입 리스트 조회 실패, 서버 내부 오류"
+          "message": "서버 내부 오류"
       }
   }
   ```
@@ -346,7 +346,7 @@
       "error": {
           "type": "userReportType",
           "status": 500,
-          "message": "사용자 신고 타입 리스트 조회 실패, 서버 내부 오류"
+          "message": "서버 내부 오류"
       }
   }
   ```
