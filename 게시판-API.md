@@ -84,17 +84,19 @@
   * body
       ```
       {
-          "status": 200,
-          "success": true,
-          "message": "글이 정상적으로 업로드 되었습니다."
+        "status": 200,
+        "responseType": "BOARD_POST_SUCCESS",
+        "message": "글이 정상적으로 업로드 되었습니다",
+        "success": true
       }
       ```
 
       |Field|Type|Description|Example|Required|
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
+      |responseType|String|Response Type|"BOARD_POST_SUCCESS"|O|
       |success|boolean|성공 여부|true|O|
-      |message|String|글 쓰기 성공 메세지||O|
+      |message|String|"글이 정상적으로 업로드 되었습니다"||O|
 
 * fail response
 
