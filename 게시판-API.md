@@ -235,12 +235,10 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 리스트 요청을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 리스트 요청을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시판 리스트를 요청하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|GET이 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Get Board Content
@@ -344,12 +342,11 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 내용 요청을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 내용 요청을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시판 내용을 요청하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|요청한 게시글이 지워졌거나, 없는 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|GET이 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Delete Board
@@ -413,12 +410,11 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 삭제를 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 삭제를 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시판 삭제를 요청하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|삭제를 요청한 게시글이 지워졌거나, 없는 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|DELETE가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Edit Board
@@ -545,12 +541,14 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 수정을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 수정을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시판 수정을 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"CATEGORY_NOT_FOUND"|"카테고리를 찾을 수 없습니다"|운동 카테고리 선택이 올바르지 않은 경우|
+  |400|false|"TAG_NOT_FOUND"|"사용자 유형을 찾을 수 없습니다"|사용자 유형 카테고리 선택이 올바르지 않은 경우|
+  |400|false|"ADDRESS_NOT_FOUND"|"주소를 찾을 수 없습니다"|주소 카테고리 선택이 올바르지 않은 경우|
+  |400|false|"BOARD_TIME_INVALID"|"모임 시간이 올바르지 않습니다."|선택한 모임 시간이 현재를 기준으로 과거인 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|PUT이 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Create BookMark
@@ -590,15 +588,17 @@
   * body
       ```
       {
-          "status": 200,
-          "success": true,
-          "message": "북마크가 정상적으로 추가 되었습니다."
+        "status": 200,
+        "responseType": "BOOKMARK_POST_SUCCESS",
+        "message": "북마크가 정상적으로 추가 되었습니다",
+        "success": true
       }
       ```
 
       |Field|Type|Description|Example|Required|
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
+      |responseType|String|메세지|"BOOKMARK_POST_SUCCESS"|O|
       |success|boolean|성공 여부|true|O|
       |message|String|북마크 추가 성공 메세지||O|
 
@@ -622,11 +622,10 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 북마크 요청을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 북마크 요청을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|북마크 요청을 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|삭제된, 또는 없는 게시글을 북마크 요청한 경우|
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
@@ -662,15 +661,17 @@
   * body
       ```
       {
-          "status": 200,
-          "success": true,
-          "message": "북마크가 정상적으로 삭제 되었습니다."
+        "status": 200,
+        "responseType": "BOOKMARK_DELETE_SUCCESS",
+        "message": "북마크가 정상적으로 삭제 되었습니다",
+        "success": true
       }
       ```
 
       |Field|Type|Description|Example|Required|
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
+      |responseType|String|메세지|"BOOKMARK_DELETE_SUCCESS"|O|
       |success|boolean|성공 여부|true|O|
       |message|String|북마크 삭제 성공 메세지||O|
 
@@ -694,12 +695,11 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 북마크 해제를 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 북마크 해제를 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|북마크 해제를 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|삭제된, 또는 없는 게시글을 북마크 해제한 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|DELETE가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Hide Board
@@ -739,15 +739,17 @@
   * body
       ```
       {
-          "status": 200,
-          "success": true,
-          "message": "게시글이 정상적으로 숨김처리 되었습니다."
+        "status": 200,
+        "responseType": "HIDDEN_SUCCESS",
+        "message": "게시물이 피드에서 숨김처리 되었습니다.",
+        "success": true
       }
       ```
 
       |Field|Type|Description|Example|Required|
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
+      |responseType|String|메세지|"HIDDEN_SUCCESS"|O|
       |success|boolean|성공 여부|true|O|
       |message|String|북마크 삭제 성공 메세지||O|
 
@@ -771,11 +773,10 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시글 숨김을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시글 숨김을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시글 숨김을 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|삭제된, 또는 없는 게시글을 숨김한 경우|
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
@@ -820,9 +821,10 @@
   * body
       ```
       {
-          "status": 200,
-          "success": true,
-          "message": "게시글이 정상적으로 신고처리 되었습니다."
+        "status": 200,
+        "responseType": "REPORT_SUCCESS",
+        "message": "신고가 정상적으로 접수되었습니다.",
+        "success": true
       }
       ```
 
@@ -830,6 +832,7 @@
       |-----|----|-----------|-------|--------|
       |status|integer|HTTP STATUS CODE|200|O|
       |success|boolean|성공 여부|true|O|
+      |responseType|String|메세지||O|
       |message|String|신고 성공 메세지||O|
 
 * fail response
@@ -852,10 +855,9 @@
 
   |status|success|ResponseType|message|상황|
   |------|-------|------------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시글 신고를 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시글 신고를 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시글 신고를 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|삭제된, 또는 없는 게시글을 신고한 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우, request body가 올바르지 않은 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
