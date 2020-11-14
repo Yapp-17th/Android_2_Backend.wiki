@@ -81,43 +81,12 @@
 
 * fail response
 
-  * request body 값이 비어있는 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "필요한 값이 없습니다"
-  }
-  ```
-
-  * 이미 가입 된 사용자일 경우
-
-  ```
-  {
-      "status": 400,
-      "success": false,
-      "message": "이미 가입한 사용자입니다"
-  }
-  ```
-
-  * 닉네임 중복일 경우
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "중복된 닉네임입니다"
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -125,7 +94,12 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|로그인|
 
 ## Login API
 ### Request
@@ -181,23 +155,12 @@
 
 * fail response
 
-  * 회원 가입이 필요한 경우
-
   ```
   {
-      "status": 400,
-      "success": false,
-      "message": "회원 가입이 필요합니다"
-  }
-  ```
-
-  * 서버 내부 오류
-
-  ```
-  {
-      "status": 500,
-      "success": false,
-      "message": "서버 내부 오류"
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
   }
   ```
 
@@ -205,7 +168,18 @@
   |-----|----|-----------|-------|--------|
   |status|integer|HTTP STATUS CODE|500|O|
   |success|boolean|성공 여부|false|O|
-  |message|String|서버 내부 오류 실패 메세지||O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|message|상황|
+  |------|-------|-------|---|
+  |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|로그인 시 해당 정보를 가진 사용자가 없을 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 로그인을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 로그인을 시도했을 경우|
+  |400|false|"INVALID_REQUEST_BODY"|"정확한 값을 Request Body에 담아서 요청하시기 바랍니다"|로그인 시 요청 request body가 올바르지 않은 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|  
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 ## Sign out API
 ### Reqeust
