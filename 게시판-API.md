@@ -118,11 +118,13 @@
 
   |status|success|message|상황|
   |------|-------|-------|---|
-  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 이메일이 있습니다."|이미 같은 이메일을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 accessToken를 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"동일한 닉네임이 있습니다."|이미 같은 닉네임을 가지고 있는 사용자가 회원 가입을 시도했을 경우|
-  |400|false|"SIGN_UP_DUPLICATE"|"이미 가입한 유저입니다."|이미 같은 카카오 oauthId를 사용자가 회원 가입을 시도했을 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 작성을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 작성을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|게시판 작성을 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"CATEGORY_NOT_FOUND"|"카테고리를 찾을 수 없습니다"|운동 카테고리 선택이 올바르지 않은 경우|
+  |400|false|"TAG_NOT_FOUND"|"사용자 유형을 찾을 수 없습니다"|사용자 유형 카테고리 선택이 올바르지 않은 경우|
+  |400|false|"ADDRESS_NOT_FOUND"|"주소를 찾을 수 없습니다"|주소 카테고리 선택이 올바르지 않은 경우|
+  |400|false|"BOARD_TIME_INVALID"|"모임 시간이 올바르지 않습니다."|선택한 모임 시간이 현재를 기준으로 과거인 경우|
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
