@@ -1,41 +1,3 @@
-## Run Docker Containers
-
-**ZooKeeper**
-
-```
-docker run -d --name zookeeper -p 2181:2181 wurstmeister/zookeeper
-```
-
-**Kafka Broker**
-
-```
-docker run -d \
-  --name kafka \
-  -p 9092:9092 \
-  -e KAFKA_ADVERTISED_HOST_NAME={your-ip-address} \
-  -e KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181 \
-  -v /var/run/docker.sock:/var/run/docker.sock \
-  wurstmeister/kafka
-```
-
-**MySQL**
-
-```
-docker run -d \
--e MYSQL_ROOT_PASSWORD=password \
--e MYSQL_DATABASE=explanet_dev \
--e MYSQL_USER=tester \
--e MYSQL_PASSWORD=password \
---name mysql \
-mysql:5.7
-```
-
-**Chatting API Server**
-
-```
-docker run -d --name chatting-api -p 8080:8080 dnjscksdn98/yapp-17-chatting-api:1.0.0-beta
-```
-
 ## 테스트용 JWT
 
 ```
@@ -48,15 +10,15 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 
 ## WebSocket Connection
 
-**Path**
+**Endpoint**
 
 ```
-ws://54.180.29.231/api/chatting-service/ws/chat
+ws://54.180.29.231:8080/ws/chat/websocket
 ```
 
-## Subscribe Topic Path
+## Subscribe Topic Endpoint
 
-**Path**
+**Endpoint**
 
 ```
 /sub/chat/room/{chatRoomId}
@@ -64,7 +26,7 @@ ws://54.180.29.231/api/chatting-service/ws/chat
 
 ## 메시지 전송하기 - WebSocket
 
-**Path**
+**Endpoint**
 
 ```
 /pub/v1/chat/message
@@ -119,7 +81,7 @@ ws://54.180.29.231/api/chatting-service/ws/chat
 **HTTP Method**
   - ```POST```
 
-**Path**
+**Endpoint**
 
 ```
 http://54.180.29.231/api/chatting-service/v1/chat/room
@@ -200,7 +162,7 @@ http://54.180.29.231/api/chatting-service/v1/chat/room
 **HTTP Method**
   - ```GET```
 
-**Path**
+**Endpoint**
 
 ```
 http://54.180.29.231/api/chatting-service/v1/chat/room
@@ -271,7 +233,7 @@ http://54.180.29.231/api/chatting-service/v1/chat/room
 **HTTP Method**
   - ```GET```
 
-**Path**
+**Endpoint**
 
 ```
 http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message
@@ -359,7 +321,7 @@ http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message
 **HTTP Method**
 - ```POST```
 
-**Path**
+**Endpoint**
 ```
 http://54.180.29.231/api/chatting-service/v1/board/{boardId}/apply
 ```
@@ -408,7 +370,7 @@ http://54.180.29.231/api/chatting-service/v1/board/{boardId}/apply
 **HTTP Method**
 - ```POST```
 
-**Path**
+**Endpoint**
 ```
 http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 ```
@@ -459,7 +421,7 @@ http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 **HTTP Method**
 - ```DELETE```
 
-**Path**
+**Endpoint**
 ```
 http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 ```
@@ -510,7 +472,7 @@ http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 **HTTP Method**
 - ```PUT```
 
-**Path**
+**Endpoint**
 ```
 http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
 ```
