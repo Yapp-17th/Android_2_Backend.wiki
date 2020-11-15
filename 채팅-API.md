@@ -51,7 +51,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 **Path**
 
 ```
-ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/ws/chat
+ws://54.180.29.231/api/chatting-service/ws/chat
 ```
 
 ## Subscribe Topic Path
@@ -122,7 +122,7 @@ ws://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/ws/chat
 **Path**
 
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
+http://54.180.29.231/api/chatting-service/v1/chat/room
 ```
 
 **Request Header**
@@ -203,7 +203,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 **Path**
 
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
+http://54.180.29.231/api/chatting-service/v1/chat/room
 ```
 
 **Request Header**
@@ -274,7 +274,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room
 **Path**
 
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/{chatRoomId}/message
+http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message
 ```
 
 **Request Header**
@@ -361,7 +361,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/
 
 **Path**
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boardId}/apply
+http://54.180.29.231/api/chatting-service/v1/board/{boardId}/apply
 ```
 
 **Request Header**
@@ -410,7 +410,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boa
 
 **Path**
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boardId}/approve
+http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 ```
 
 **Request Header**
@@ -461,7 +461,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boa
 
 **Path**
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boardId}/approve
+http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 ```
 
 **Request Header**
@@ -512,7 +512,7 @@ http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/board/{boa
 
 **Path**
 ```
-http://ec2-54-180-29-231.ap-northeast-2.compute.amazonaws.com:8080/v1/chat/room/{chatRoomId}/message/{messageId}
+http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
 ```
 
 **Request Header**
