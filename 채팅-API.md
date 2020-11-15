@@ -18,10 +18,16 @@ ws://54.180.29.231:8080/ws/chat/websocket
 
 ## Subscribe Topic Endpoint
 
-**Endpoint**
+**채팅방 안 - Endpoint**
 
 ```
 /sub/chat/room/{chatRoomId}
+```
+
+**채팅방 목록 - Endpoint**
+
+```
+/sub/user/{userId}/chat/room
 ```
 
 ## 메시지 전송하기 - WebSocket
@@ -59,6 +65,7 @@ ws://54.180.29.231:8080/ws/chat/websocket
   "type": "TALK",
   "isHostRead": false,
   "isGuestRead": false,
+  "chatRoomId": 1,
   "senderId" 1,
   "senderNickname": "tester",
   "createdAt": "2020-10-31T23:12:00.041295"
@@ -72,8 +79,9 @@ ws://54.180.29.231:8080/ws/chat/websocket
   |type|String|Message Type|"TALK"|
   |isHostRead|boolean|채팅방 호스트의 채팅 읽음 유무|true/false|
   |isGuestRead|boolean|채팅방 게스트의 채팅 읽음 유무|true/false|
-  |senderId|Long|Sender ID|1|
-  |senderNickname|String|Sender Nickname|"tester"|
+  |chatRoomId|Long|채팅방 아이디|1|
+  |senderId|Long|전송자 아이디|1|
+  |senderNickname|String|전송자 닉네임|"tester"|
   |createdAt|Date|메시지가 보내진 시간|"2020-10-31T23:12:00.041295"|
 
 ## 채팅방 생성하기
