@@ -9,7 +9,7 @@
   * [Response](#response-2)
 
 ## Base URL
-`http://54.82.105.93:8080`
+`http://13.124.197.125/api/login-service/`
 
 ## Sign up API
 
