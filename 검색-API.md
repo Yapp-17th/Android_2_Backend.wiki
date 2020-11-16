@@ -1,5 +1,5 @@
 ## Base URL
-`http://35.173.244.190:8080`
+`http://13.124.197.125/api/board-service/`
 
 ## 테스트용 토큰
 |userId|token|
