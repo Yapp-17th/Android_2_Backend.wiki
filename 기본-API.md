@@ -16,7 +16,7 @@
 
 ## Base URL
 
-`http://18.215.230.51:8080`
+`http://13.124.197.125/api/base-service/`
 
 ## Address City List
 ![image](https://user-images.githubusercontent.com/46469385/97825548-56e63680-1d02-11eb-8dd9-a79b5b63b6e4.png)
@@ -25,7 +25,7 @@
 
 * url
 
-  `http://13.124.197.125/api/base-service/v1/address/city`
+  `/v1/address/city`
 
 * method
 
@@ -96,7 +96,7 @@
 
 * url
 
-  `http://13.124.197.125/api/base-service/v1/exercise`
+  `/v1/exercise`
 
 * method
 
@@ -163,7 +163,7 @@
 
 * url
 
-  `http://13.124.197.125/api/base-service/v1/user/tag`
+  `/v1/user/tag`
 
 * method
 
@@ -230,7 +230,7 @@
 
 * url
 
-  `http://13.124.197.125/api/base-service/v1/board/report/type`
+  `/v1/board/report/type`
 
 * method
 
@@ -297,7 +297,7 @@
 
 * url
 
-  `http://13.124.197.125/api/base-service/v1/user/report/type`
+  `/v1/user/report/type`
 
 * method
 
