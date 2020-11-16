@@ -13,7 +13,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 **Endpoint**
 
 ```
-ws://54.180.29.231:8080/ws/chat/websocket
+ws://13.124.197.125:8080/ws/chat/websocket
 ```
 
 ## Subscribe Topic Endpoint
@@ -92,7 +92,7 @@ ws://54.180.29.231:8080/ws/chat/websocket
 **Endpoint**
 
 ```
-http://54.180.29.231/api/chatting-service/v1/chat/room
+http://13.124.197.125/api/chatting-service/v1/chat/room
 ```
 
 **Request Header**
@@ -173,7 +173,7 @@ http://54.180.29.231/api/chatting-service/v1/chat/room
 **Endpoint**
 
 ```
-http://54.180.29.231/api/chatting-service/v1/chat/room
+http://13.124.197.125/api/chatting-service/v1/chat/room
 ```
 
 **Request Header**
@@ -244,7 +244,7 @@ http://54.180.29.231/api/chatting-service/v1/chat/room
 **Endpoint**
 
 ```
-http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message
+http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}/message
 ```
 
 **Request Header**
@@ -331,7 +331,7 @@ http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message
 
 **Endpoint**
 ```
-http://54.180.29.231/api/chatting-service/v1/board/{boardId}/apply
+http://13.124.197.125/api/chatting-service/v1/board/{boardId}/apply
 ```
 
 **Request Header**
@@ -380,7 +380,7 @@ http://54.180.29.231/api/chatting-service/v1/board/{boardId}/apply
 
 **Endpoint**
 ```
-http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
+http://13.124.197.125/api/chatting-service/v1/board/{boardId}/approve
 ```
 
 **Request Header**
@@ -431,7 +431,7 @@ http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 
 **Endpoint**
 ```
-http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
+http://13.124.197.125/api/chatting-service/v1/board/{boardId}/approve
 ```
 
 **Request Header**
@@ -482,7 +482,7 @@ http://54.180.29.231/api/chatting-service/v1/board/{boardId}/approve
 
 **Endpoint**
 ```
-http://54.180.29.231/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
+http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
 ```
 
 **Request Header**
