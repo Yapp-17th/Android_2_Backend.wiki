@@ -25,7 +25,7 @@
 
 * url
 
-  `/v1/address/city`
+  `http://13.124.197.125/api/base-service/v1/address/city`
 
 * method
 
@@ -96,7 +96,7 @@
 
 * url
 
-  `/v1/exercise`
+  `http://13.124.197.125/api/base-service/v1/exercise`
 
 * method
 
@@ -163,7 +163,7 @@
 
 * url
 
-  `/v1/user/tag`
+  `http://13.124.197.125/api/base-service/v1/user/tag`
 
 * method
 
@@ -230,7 +230,7 @@
 
 * url
 
-  `/v1/board/report/type`
+  `http://13.124.197.125/api/base-service/v1/board/report/type`
 
 * method
 
@@ -297,7 +297,7 @@
 
 * url
 
-  `/v1/user/report/type`
+  `http://13.124.197.125/api/base-service/v1/user/report/type`
 
 * method
 
