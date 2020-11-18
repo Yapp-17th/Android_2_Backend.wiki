@@ -56,6 +56,40 @@ insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), n
 
 ## 테스트용 데이터
 
+### User
+
+|id|accessToken|status|address|category|boardId|reportId|hiddenBoard|
+|--|-----------|------|-------|--------|-------|--------|-----------|
+|1 |accessToken1|ACTIVE|1     |[ 1 ]   |[ 1 ]  |1~9     |[ 12 ]     |
+|2|accessToken2|ACTIVE|1|[ 1,2 ]|[ 2, 3 ]||[ 11, 10 ]|
+|3|accessToken3|ACTIVE|1|[ 1,2 ]|[ 4, 5, 6 ]|| [ 9 ]|
+|4|accessToken4|ACTIVE|1|[ 3,4,5 ]|[ 7, 8, 9, 10 ]|| [ 8, 7 ]|
+|5|accessToken5|ACTIVE|1|[ 4,5,6 ]|[ 11, 12, 13, 14 ]|| [ 6 ]|
+|6|accessToken6|SUSPENDED|1|[ 1,2 ]|[ 15, 16 ]|| [ 5 ]|
+|7|accessToken7|INACTIVE|1|[ 3,4 ]|[ 17 ]|| [ 4 ]|
+
+### Board
+
+|id|userId|status|recruit_count|applied user Id|accepted user Id|
+|--|------|------|-------------|---------------|----------------|
+|1|1|3|2|[2, 3, 4]|[2, 3]|
+|2|2|0|2|[1, 3, 4, 5]|[]|
+|3|2|1|2|[1, 2]|[1, 2]|
+|4|3|2|2|[]|[]|
+|5|3|1|2|[]|[]|
+|6|3|0|2|[]|[]|
+|7|4|3|2|[]|[]|
+|8|4|2|2|[]|[]|
+|9|4|1|3|[]|[]|
+|10|4|0|3|[]|[]|
+|11|5|3|3|[]|[]|
+|12|5|2|3|[]|[]|
+|13|5|1|3|[]|[]|
+|14|5|0|3|[]|[]|
+|15|6|0|3|[]|[]|
+|16|6|0|3|[]|[]|
+|17|7|0|3|[]|[]|
+
 * user
 ```sql
 insert into user(id, access_token, oauth_id, username, nickname, email, intro, status, address_id, created_at, updated_at) values(1, "accessToken1", "oauthId1", "박소연", "소연", "soyeon@gmail.com", "안녕하세요1", "ACTIVE", 1, now(), now());
@@ -67,4 +101,26 @@ insert into user(id, access_token, oauth_id, username, nickname, email, intro, s
 insert into user(id, access_token, oauth_id, username, nickname, email, intro, status, address_id, created_at, updated_at) values(7, "accessToken7", "oauthId7", "박다영", "DAUN11", "dayoung@gmail.com", "안녕하세요7", "INACTIVE", 2, now(), now());
 ```
 
-* 
+* user_exercise
+```sql
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (1, 1, 1, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (2, 1, 2, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (3, 2, 2, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (4, 1, 3, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (5, 2, 3, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (6, 3, 4, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (7, 4, 4, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (8, 5, 4, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (9, 4, 5, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (10, 5, 5, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (11, 6, 5, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (12, 1, 6, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (13, 2, 6, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (14, 3, 7, now(), now());
+insert into user_exercise(id, category_id, user_id, created_at, updated_at) values (15, 4, 7, now(), now());
+```
+
+* board
+```sql
+
+```
