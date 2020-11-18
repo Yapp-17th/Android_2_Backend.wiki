@@ -140,3 +140,27 @@ insert into board (id, title, content, place, recruit_count, starts_at, status, 
 insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (16, "제목16", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
 insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (17, "제목17", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
 ```
+
+* applied_user
+
+```sql
+```
+
+* hidden_board
+
+```sql
+```
+
+* report
+
+```sql
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (1, null, 1, 1, 2, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (2, null, 2, 1, 3, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (3, null, 2, 1, 3, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (4, null, 3, 1, 4, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (5, null, 3, 1, 4, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (6, null, 4, 1, 4, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (7, null, 4, 1, 5, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (8, null, 4, 1, 6, now(), now());
+insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (9, "테스트", 5, 1, 7, now(), now());
+```
