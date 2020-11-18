@@ -55,3 +55,9 @@ insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), n
 ```
 
 ## 테스트용 데이터
+
+* user
+```sql
+insert into user(id, access_token, username, nickname, email, intro, status, created_at, updated_at) values(1, "accessToken1", "박소연", "소연", "soyeon@gmail.com", "안녕하세요", now(), now());
+
+```
