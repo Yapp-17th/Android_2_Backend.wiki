@@ -58,15 +58,15 @@ insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), n
 
 ### User
 
-|id|accessToken|status|address|category|boardId|reportId|hiddenBoard|
-|--|-----------|------|-------|--------|-------|--------|-----------|
-|1 |accessToken1|ACTIVE|1     |[ 1 ]   |[ 1 ]  |1~9     |[ 12 ]     |
-|2|accessToken2|ACTIVE|1|[ 1,2 ]|[ 2, 3 ]||[ 11, 10 ]|
-|3|accessToken3|ACTIVE|1|[ 1,2 ]|[ 4, 5, 6 ]|| [ 9 ]|
-|4|accessToken4|ACTIVE|1|[ 3,4,5 ]|[ 7, 8, 9, 10 ]|| [ 8, 7 ]|
-|5|accessToken5|ACTIVE|1|[ 4,5,6 ]|[ 11, 12, 13, 14 ]|| [ 6 ]|
-|6|accessToken6|SUSPENDED|1|[ 1,2 ]|[ 15, 16 ]|| [ 5 ]|
-|7|accessToken7|INACTIVE|1|[ 3,4 ]|[ 17 ]|| [ 4 ]|
+|id|accessToken|status|address|category|boardId|reportId|hiddenBoard|bookMark|
+|--|-----------|------|-------|--------|-------|--------|-----------||
+|1 |accessToken1|ACTIVE|1     |[ 1 ]   |[ 1 ]  |1~9     |[ 12 ]     ||
+|2|accessToken2|ACTIVE|1|[ 1,2 ]|[ 2, 3 ]||[ 11, 10 ]||
+|3|accessToken3|ACTIVE|1|[ 1,2 ]|[ 4, 5, 6 ]|| [ 9 ]||
+|4|accessToken4|ACTIVE|1|[ 3,4,5 ]|[ 7, 8, 9, 10 ]|| [ 8, 7 ]||
+|5|accessToken5|ACTIVE|1|[ 4,5,6 ]|[ 11, 12, 13, 14 ]|| [ 6 ]||
+|6|accessToken6|SUSPENDED|1|[ 1,2 ]|[ 15, 16 ]|| [ 5 ]||
+|7|accessToken7|INACTIVE|1|[ 3,4 ]|[ 17 ]|| [ 4 ]||
 
 ### Board
 
@@ -147,6 +147,11 @@ insert into board (id, title, content, place, recruit_count, starts_at, status, 
 ```
 
 * hidden_board
+
+```sql
+```
+
+* bookmark
 
 ```sql
 ```
