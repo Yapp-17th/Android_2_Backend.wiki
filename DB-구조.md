@@ -59,7 +59,7 @@ insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), n
 ### User
 
 |id|accessToken|status|address|category|boardId|reportId|hiddenBoard|bookMark|
-|--|-----------|------|-------|--------|-------|--------|-----------||
+|--|-----------|------|-------|--------|-------|--------|-----------|-|
 |1 |accessToken1|ACTIVE|1     |[ 1 ]   |[ 1 ]  |1~9     |[ 12 ]     ||
 |2|accessToken2|ACTIVE|1|[ 1,2 ]|[ 2, 3 ]||[ 11, 10 ]||
 |3|accessToken3|ACTIVE|1|[ 1,2 ]|[ 4, 5, 6 ]|| [ 9 ]||
