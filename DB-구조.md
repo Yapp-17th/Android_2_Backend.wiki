@@ -190,6 +190,15 @@ insert into applied_user(id, board_id, user_id, status) values(39, 17, 3, 'APPRO
 * hidden_board
 
 ```sql
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(1, 1, 12, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(2, 2, 11, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(3, 2, 10, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(4, 3, 9, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(5, 4, 8, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(6, 4, 7, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(7, 5, 6, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(8, 6, 5, now(), now());
+insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(9, 7, 4, now(), now());
 ```
 
 * bookmark
