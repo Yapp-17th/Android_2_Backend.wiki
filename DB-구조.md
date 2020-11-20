@@ -252,7 +252,7 @@ insert into chat_room(id, board_id, guest_id, host_id) values(11, 4, 2, 3, 'ACTI
 insert into chat_room(id, board_id, guest_id, host_id) values(12, 5, 1, 3, 'ACTIVE', now(), now());
 insert into chat_room(id, board_id, guest_id, host_id) values(13, 5, 2, 3, 'ACTIVE', now(), now());
 insert into chat_room(id, board_id, guest_id, host_id) values(14, 5, 4, 3, 'ACTIVE', now(), now());
-insert into chat_room(id, board_id, guest_id, host_id) values(15, 7, 1, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(15, 7, 1, 4, 'INACTIVE', now(), now());
 insert into chat_room(id, board_id, guest_id, host_id) values(16, 9, 1, 4, 'ACTIVE', now(), now());
 insert into chat_room(id, board_id, guest_id, host_id) values(17, 9, 2, 4, 'ACTIVE', now(), now());
 insert into chat_room(id, board_id, guest_id, host_id) values(18, 9, 3, 4, 'ACTIVE', now(), now());
