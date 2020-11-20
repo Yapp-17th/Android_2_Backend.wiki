@@ -204,6 +204,21 @@ insert into hidden_board(id, user_id, board_id, created_at, updated_at) values(9
 * bookmark
 
 ```sql
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(1, 1, 1, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(2, 1, 2, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(3, 1, 3, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(4, 2, 3, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(5, 2, 4, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(6, 2, 5, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(7, 3, 3, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(8, 3, 4, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(9, 4, 1, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(10, 4, 3, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(11, 4, 5, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(12, 5, 2, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(13, 5, 4, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(14, 6, 1, now(), now());
+insert into book_mark(id, user_id, board_id, created_at, updated_at) values(15, 6, 3, now(), now());
 ```
 
 * report
