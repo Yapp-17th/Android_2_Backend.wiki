@@ -121,24 +121,25 @@ insert into user_exercise(id, category_id, user_id, created_at, updated_at) valu
 ```
 
 * board
+
 ```sql
 insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (1, "제목1", "내용1", "위치1", 2, "2019-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (2, "제목2", "내용2", "위치2", 2, "2020-10-19 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (3, "제목3", "농구", "위치3", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (4, "제목4", "농구", "위치4", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (5, "제목5", "축구", "위치5", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (6, "제목6", "축구 3명", "위치6", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (7, "제목7", "축구 13명", "위치7", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (8, "제목8", "야구", "위치8", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (9, "제목9", "야구", "위치9", 2, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (10, "제목10", "테스트", "위치10", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (11, "제목11", "테스트", "위치11", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (12, "제목12", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (13, "제목13", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (14, "제목14", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (15, "제목15", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (16, "제목16", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
-insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (17, "제목17", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 2, 1, 1, 1, 1, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (2, "제목2", "내용2", "위치2", 2, "2019-10-19 18:02:17", 2, 1, 1, 1, 2, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (3, "제목3", "농구", "위치3", 2, "2019-10-18 18:02:17", 2, 2, 2, 1, 2, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (4, "제목4", "농구", "위치4", 2, "2021-10-18 18:02:17", 0, 2, 2, 1, 3, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (5, "제목5", "축구", "위치5", 2, "2021-10-18 18:02:17", 0, 3, 3, 1, 3, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (6, "제목6", "축구 3명", "위치6", 2, "2021-10-18 18:02:17", 0, 3, 1, 1, 3, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (7, "제목7", "축구 13명", "위치7", 2, "2020-10-18 18:02:17", 3, 4, 1, 1, 4, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (8, "제목8", "야구", "위치8", 2, "2019-10-18 18:02:17", 3, 1, 4, 2, 4, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (9, "제목9", "야구", "위치9", 3, "2021-10-18 18:02:17", 1, 1, 4, 2, 4, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (10, "제목10", "테스트", "위치10", 3, "2021-10-18 18:02:17", 1, 5, 2, 1, 4, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (11, "제목11", "테스트", "위치11", 3, "2021-10-18 18:02:17", 0, 6, 3, 1, 5, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (12, "제목12", "테스트2", "위치12", 3, "2021-10-18 18:02:17", 1, 6, 1, 2, 5, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (13, "제목13", "테스트2", "위치12", 3, "2019-10-18 18:02:17", 2, 7, 1, 1, 5, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (14, "제목14", "테스트2", "위치12", 3, "2019-10-18 18:02:17", 2, 7, 2, 2, 5, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (15, "제목15", "테스트2", "위치12", 3, "2021-10-18 18:02:17", 0, 8, 2, 1, 6, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (16, "제목16", "테스트2", "위치12", 3, "2020-10-18 18:02:17", 3, 8, 1, 2, 6, now(), now());
+insert into board (id, title, content, place, recruit_count, starts_at, status, address_id, category_id, tag_id, user_id, created_at, updated_at) values (17, "제목17", "테스트2", "위치12", 3, "2021-10-18 18:02:17", 0, 9, 1, 1, 7, now(), now());
 ```
 
 * applied_user
