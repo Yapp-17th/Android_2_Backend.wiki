@@ -234,3 +234,47 @@ insert into report(id, content, type, reported_id, reporter_id, created_at, upda
 insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (8, null, 4, 1, 6, now(), now());
 insert into report(id, content, type, reported_id, reporter_id, created_at, updated_at) values (9, "테스트", 5, 1, 7, now(), now());
 ```
+
+* chat_room
+
+```sql
+insert into chat_room(id, board_id, guest_id, host_id) values(1, 1, 2, 1, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(2, 1, 3, 1, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(3, 1, 4, 1, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(4, 2, 1, 2, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(5, 2, 3, 2, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(6, 2, 4, 2, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(7, 2, 5, 2, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(8, 3, 1, 2, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(9, 3, 2, 2, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(10, 4, 1, 3, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(11, 4, 2, 3, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(12, 5, 1, 3, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(13, 5, 2, 3, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(14, 5, 4, 3, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(15, 7, 1, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(16, 9, 1, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(17, 9, 2, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(18, 9, 3, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(19, 10, 1, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(20, 10, 2, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(21, 10, 3, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(22, 10, 5, 4, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(23, 11, 2, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(24, 11, 3, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(25, 11, 4, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(26, 12, 2, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(27, 12, 3, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(28, 12, 4, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(29, 13, 3, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(30, 13, 4, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(31, 13, 6, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(32, 14, 1, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(33, 14, 2, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(34, 14, 3, 5, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(35, 15, 1, 6, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(36, 15, 2, 6, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(37, 17, 1, 7, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(38, 17, 2, 7, 'ACTIVE', now(), now());
+insert into chat_room(id, board_id, guest_id, host_id) values(39, 17, 3, 7, 'ACTIVE', now(), now());
+```
