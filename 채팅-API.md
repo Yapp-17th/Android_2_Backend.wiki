@@ -165,6 +165,45 @@ http://13.124.197.125/api/chatting-service/v1/chat/room
   |data.status|String|채팅방 상태|"ACTIVE"|
   |data.createdAt|Date|채팅방 개설 시간|"2020-10-24T06:35:07.828776"|
 
+## 채팅방 나가기
+
+**HTTP Method**
+- ```DELETE```
+
+**Endpoint**
+
+```
+http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}
+```
+
+**Request Header**
+- ```Authorization```: ```Bearer {jwt token}```
+
+**ResponseBody**
+```
+{
+    "transactionTime": "2020-11-06T10:17:20.692338",
+    "status": 200,
+    "responseType": "SUCCESS",
+    "message": "성공적으로 API를 호출했습니다"
+}
+```
+
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+
+**실시간 웹소켓 메시지**
+
+```
+{
+  "realTimeUpdateType": "USER_EXITED"
+}
+```
+
 ## 채팅방 가져오기
 
 **HTTP Method**
