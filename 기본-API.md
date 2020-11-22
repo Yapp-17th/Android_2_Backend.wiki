@@ -37,23 +37,20 @@
 
   ```
   {
-      "result": {
-          "type": "city",
-          "status": 200,
-          "message": "거주 지역 리스트 조회 성공",
-          "data": [
-              {
-                  "id": 1,
-                  "name": "강남구" 
-              },
-              {
-                  "id": 2,
-                  "name": "강동구"
-              },
-              ...   
-          ]
-      },
-      "error": null
+    "type": "city",
+    "status": 200,
+    "message": "SUCCESS",
+    "data": [
+        {
+            "id": 1,
+            "name": "종로구"
+        },
+        {
+            "id": 2,
+            "name": "중구"
+        },
+        ...
+    ]
   }
   ```
 
