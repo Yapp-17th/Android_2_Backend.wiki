@@ -663,28 +663,21 @@ my-history의 진행중 탭에서 본인이 host일 경우 더보기 탭
     {
         "status": 200,
         "success": true,
-        "message": "신청자 리스트 조회 성공"
+        "message": "신청자 리스트 조회 성공",
         "data": [
             {
-                "userId": 1,
-                "userName": "짹짹",
+                "hostId": 1,
+                "guestId": 3,
+                "guestName": "해민",
                 "isHost": false,
-                "status": {
-                    code: 0,
-                    name: "신청중"
-                }
+                "applyStatus": {
+                    "code": 2,
+                    "name": "참여중"
+                },
+                "chattingRoomId": 2
             },
-            {
-                "userId": 2,
-                "userName": "퐁퐁달퐁",
-                "isHost": false,
-                "status": {
-                    code: 0,
-                    name: "신청중"
-                }
-              },
-              ...
-          ]
+            ...
+        ]
     }
     ```
 
@@ -694,12 +687,14 @@ my-history의 진행중 탭에서 본인이 host일 경우 더보기 탭
     |success|boolean|성공 여부|true|O|
     |message|String|게시판 조회 성공 메세지||O|
     |data|List|유저 신청 리스트||O|
-    |data.userId|Long|유저 번호|1|O|
-    |data.userName|String|유저 닉네임|"짹짹"|O|
+    |data.hostId|Long|호스트 번호|1|O|
+    |data.guestId|Long|게스트 번호|2|O|
+    |data.guestName|String|유저 닉네임|"짹짹"|O|
     |data.isHost|Boolean|호스트 여부|항상 false|O|
-    |data.status||유저 신청 상황||O|
-    |data.status.code|Integer||0, 1, 2|O|
-    |data.status.code|Integer||"pending", "참여대기중", "참여"|O|
+    |data.applyStatus||유저 신청 상황||O|
+    |data.applyStatus.code|Integer||0, 1, 2|O|
+    |data.applyStatus.name|String||"pending", "참여대기중", "참여"|O|
+    |data.chattingRoomId|Long|채팅방 아이디||O|
 
 * fail response
 
