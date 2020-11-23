@@ -63,18 +63,21 @@
 
     ```
     {
-      "status": 200,
-      "success": true,
-      "message": "회원 프로필 조회 완료",
-      "data": {
-          "isMine": true,
-          "userName": "짹짹",
-          "like": 53,
-          "dislike": 3,
-          "info": "안녕하세요! 독서와 운동을 좋아하는 짹짹입니다.같이 모여서 운동하면서 건강과 재미 둘 다 잡아봐요!",
-          "category": ["달리기", "축구", "배드민턴"],
-          "city": "노원구"
-      }
+        "status": 200,
+        "success": true,
+        "message": "회원 프로필 조회 완료",
+        "data": {
+            "userId": 1,
+            "isMine": true,
+            "userName": "소연",
+            "like": 0,
+            "dislike": 0,
+            "intro": "안녕하세요1",
+            "category": [
+                "축구"
+            ],
+            "city": "종로구"
+        }
     }
     ```
 
@@ -82,12 +85,14 @@
     |-----|----|-----------|-------|--------|
     |status|integer|HTTP STATUS CODE|200|O|
     |success|boolean|성공 여부|true|O|
+    |message|String|성공 여부|true|O|
     |data||회원 프로필 데이터||O|
+    |data.userId|Boolean|내 아이디|1|O|
     |data.isMine|Boolean|내 프로필인지 여부|true|O|
     |data.userName|String|회원 닉네임|"짹짹"|O|
     |data.like|Long|회원 좋아요 수|53|O|
     |data.dislike|Long|회원 싫어요 수|3|O|
-    |data.info|String|회원 소개||O|
+    |data.intro|String|회원 소개||O|
     |data.category|String List|회원 관심 운동 종목|["달리기", "축구", "배드민턴"]|O|
     |data.city|String|회원 주소|노원구|O|
 
@@ -113,7 +118,7 @@
   |------|-------|------------|-------|---|
   |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 마이페이지를 요청을 시도했을 경우|
   |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 마이페이지를 요청을 시도했을 경우|
-  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|마이페이지를 요청을 시도하는 사용자가 데이터베이스에 없을 경우|
+  |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|마이페이지를 요청을 시도하는 사용자가 데이터베이스에 없을 경우|
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|GET이 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
