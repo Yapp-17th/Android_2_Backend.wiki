@@ -337,33 +337,41 @@
           "type": "continue",
           "data": [
               {
-                  "isHost": true,
-                  "userName": "짹짹",
-                  "isContinue": true,
-                  "leftTime": "D-Day",
+                  "isHost": false,
+                  "userName": "소연",
+                  "isContinue": false,
+                  "leftTime": "[D-329]",
                   "boardInfo": {
-                      "boardId": 1,
-                      "title": "급구!! 농구 반코 용병 1명 구합니다",
-                      "groupStatus": "진행중",
+                      "boardId": 4,
+                      "hostId": 3,
+                      "hostName": "해민",
+                      "title": "제목4",
+                      "groupStatus": "모집 중",
                       "exercise": "농구",
-                      "city": "은평구",
-                      "recruitNumber": 3,
-                      "recruitedNumber": 2
+                      "city": "중구",
+                      "isBookMark": true,
+                      "recruitNumber": 2,
+                      "recruitedNumber": 0,
+                      "time": "[D-329]"
                   }
               },
               {
                   "isHost": false,
-                  "userName": "짹짹",
-                  "isContinue": true,
-                  "leftTime": "D-2",
+                  "userName": "소연",
+                  "isContinue": false,
+                  "leftTime": "[D-329]",
                   "boardInfo": {
-                      "boardId": 1,
-                      "title": "같이 공원 한 바퀴 뛰어요!",
-                      "groupStatus": "참여중",
-                      "exercise": "러닝",
-                      "city": "마포구",
-                      "recruitNumber": 15,
-                      "recruitedNumber": 12
+                      "boardId": 5,
+                      "hostId": 3,
+                      "hostName": "해민",
+                      "title": "제목5",
+                      "groupStatus": "모집 중",
+                      "exercise": "테니스",
+                      "city": "용산구",
+                      "isBookMark": true,
+                      "recruitNumber": 2,
+                      "recruitedNumber": 1,
+                      "time": "[D-329]"
                   }
               },
               ...
