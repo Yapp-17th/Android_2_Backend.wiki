@@ -241,13 +241,17 @@
       "success": true,
       "message": "회원 프로필 조회 완료",
       "data": {
-          "isMine": true,
-          "userName": "짹짹",
-          "like": 53,
-          "dislike": 3,
-          "info": "안녕하세요! 독서와 운동을 좋아하는 짹짹입니다.같이 모여서 운동하면서 건강과 재미 둘 다 잡아봐요!",
-          "category": ["달리기", "축구", "배드민턴"],
-          "city": "노원구"
+        "userId": 2,
+        "isMine": false,
+        "userName": "민호",
+        "like": 0,
+        "dislike": 0,
+        "intro": "안녕하세요2",
+        "category": [
+            "농구",
+            "축구"
+        ],
+        "city": "종로구"
       }
     }
     ```
@@ -256,12 +260,14 @@
     |-----|----|-----------|-------|--------|
     |status|integer|HTTP STATUS CODE|200|O|
     |success|boolean|성공 여부|true|O|
+    |message|String|성공 메세지||O|
     |data||회원 프로필 데이터||O|
+    |data.userId|Long|회원 아이디||O|
     |data.isMine|Boolean|내 프로필인지 여부|true, false|O|
     |data.userName|String|회원 닉네임|"짹짹"|O|
     |data.like|Long|회원 좋아요 수|53|O|
     |data.dislike|Long|회원 싫어요 수|3|O|
-    |data.info|String|회원 소개||O|
+    |data.intro|String|회원 소개||O|
     |data.category|String List|회원 관심 운동 종목|["달리기", "축구", "배드민턴"]|O|
     |data.city|String|회원 주소|노원구|O|
 
