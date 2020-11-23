@@ -145,46 +145,45 @@ insert into board (id, title, content, place, recruit_count, starts_at, status, 
 * applied_user
 
 ```sql
-insert into applied_user(id, board_id, user_id, status) values(1, 1, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(2, 1, 3, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(3, 1, 4, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(4, 2, 1, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(5, 2, 3, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(6, 2, 4, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(7, 2, 5, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(8, 3, 1, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(9, 3, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(10, 4, 1, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(11, 4, 2, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(12, 5, 1, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(13, 5, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(14, 5, 4, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(15, 7, 1, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(16, 9, 1, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(17, 9, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(18, 9, 3, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(19, 10, 1, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(20, 10, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(21, 10, 3, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(22, 10, 5, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(23, 11, 2, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(24, 11, 3, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(25, 11, 4, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(26, 12, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(27, 12, 3, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(28, 12, 4, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(29, 13, 3, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(30, 13, 4, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(31, 13, 6, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(32, 14, 1, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(33, 14, 2, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(34, 14, 3, 'APPROVED');
-insert into applied_user(id, board_id, user_id, status) values(35, 15, 1, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(36, 15, 2, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(37, 17, 1, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(38, 17, 2, 'APPLIED');
-insert into applied_user(id, board_id, user_id, status) values(39, 17, 3, 'APPROVED');
-
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(1, 1, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(2, 1, 3, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(3, 1, 4, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(4, 2, 1, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(5, 2, 3, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(6, 2, 4, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(7, 2, 5, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(8, 3, 1, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(9, 3, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(10, 4, 1, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(11, 4, 2, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(12, 5, 1, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(13, 5, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(14, 5, 4, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(15, 7, 1, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(16, 9, 1, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(17, 9, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(18, 9, 3, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(19, 10, 1, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(20, 10, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(21, 10, 3, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(22, 10, 5, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(23, 11, 2, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(24, 11, 3, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(25, 11, 4, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(26, 12, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(27, 12, 3, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(28, 12, 4, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(29, 13, 3, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(30, 13, 4, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(31, 13, 6, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(32, 14, 1, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(33, 14, 2, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(34, 14, 3, 'APPROVED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(35, 15, 1, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(36, 15, 2, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(37, 17, 1, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(38, 17, 2, 'APPLIED', now(), now());
+insert into applied_user(id, board_id, user_id, status, created_at, updated_at) values(39, 17, 3, 'APPROVED', now(), now());
 ```
 
 * hidden_board
