@@ -466,33 +466,22 @@
           "type": "complete",
           "data": [
               {
-                  "isHost": true,
-                  "userName": "짹짹",
-                  "isContinue": false,
-                  "time": "10/6",
-                  "boardInfo": {
-                      "boardId": 1,
-                      "title": "급구!! 농구 반코 용병 1명 구합니다",
-                      "groupStatus": "활동종료",
-                      "exercise": "농구",
-                      "city": "은평구",
-                      "recruitNumber": 3,
-                      "recruitedNumber": 2
-                  }
-              },
-              {
                   "isHost": false,
-                  "userName": "짹짹",
-                  "isContinue": false,
-                  "leftTime": "11/12",
+                  "userName": "민호",
+                  "isContinue": true,
+                  "leftTime": "[9/19]",
                   "boardInfo": {
                       "boardId": 1,
-                      "title": "같이 공원 한 바퀴 뛰어요!",
-                      "groupStatus": "활동종료",
-                      "exercise": "러닝",
-                      "city": "마포구",
-                      "recruitNumber": 15,
-                      "recruitedNumber": 12
+                      "hostId": 1,
+                      "hostName": "소연",
+                      "title": "제목1",
+                      "groupStatus": "활동 종료",
+                      "exercise": "축구",
+                      "city": "종로구",
+                      "isBookMark": true,
+                      "recruitNumber": 2,
+                      "recruitedNumber": 2,
+                      "time": "[9/19]"
                   }
               },
               ...
@@ -513,12 +502,15 @@
       |data.leftTime|String|모임 진행 날짜|"10/11"||
       |data.boardInfo||히스토리 게시판 정보||O|
       |data.boardInfo.boardId|Long|히스토리 게시판 번호|1|O|
+      |data.boardInfo.hostId|Long|히스토리 게시판 번호|1|O|
+      |data.boardInfo.hostName|String|히스토리 게시판 번호|1|O|
       |data.boardInfo.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
       |data.boardInfo.groupStatus|String|게시판 state|항상 "참여 완료"|O|
       |data.boardInfo.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.boardInfo.city|String|모집 위치|"강남구"|O|
       |data.boardInfo.recruitNumber|Integer|모집 총 인원|5|O|
       |data.boardInfo.recruitedNumber|Integer|승인 인원|3|O|
+      |data.boardInfo.time|String|모임 진행 날짜 --> 이것도 중복...||O|
 
 * fail response
 
@@ -574,39 +566,20 @@
       {
           "status": 200,
           "success": true,
-          "message": "북마크 조회 성공"
+          "message": "북마크 조회 성공",
           "data": [
               {
-                  "boardId": 1,
-                  "hostId": 3,
-                  "hostName": "짹짹",
-                  "title": "급하게 농구 용병 3명 구합니다!",
-                  "groupStatus": {
-                      "code": 0,
-                      "name": "모집 중"
-                  },
+                  "boardId": 3,
+                  "hostId": 2,
+                  "hostName": "민호",
+                  "title": "제목3",
+                  "groupStatus": "활동 종료",
                   "exercise": "농구",
-                  "city": "은평구",
+                  "city": "중구",
                   "isBookMark": true,
                   "recruitNumber": 2,
                   "recruitedNumber": 2,
-                  "time": "D-Day",
-              },
-              {
-                  "boardId": 2,
-                  "hostId": 5,
-                  "hostName": "퐁퐁달퐁",
-                  "title": "같이 공원 산책하실분 구해요!",
-                  "groupStatus": {
-                      "code": 0,
-                      "name": "모집 중"
-                  },
-                  "exercise": "러닝",
-                  "city": "강남구",
-                  "isBookMark": true,
-                  "recruitNumber": 15,
-                  "recruitedNumber": 12,
-                  "time": "9/30"
+                  "time": "[9/19]"
               },
               ...
           ]
