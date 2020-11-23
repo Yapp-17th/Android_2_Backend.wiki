@@ -389,15 +389,18 @@
       |data.isHost|Boolean|호스트 여부|true|O|
       |data.userName|String|내 닉네임|"짹짹"|O|
       |data.isContinue|Boolean|진행중 여부|true|O|
-      |data.time|String|날짜/남은 시간, 진행중 여부가 true일 경우는 남은 시간, false일 경우는 모임이 진행된 날짜 표시|"D-Day"|O|
+      |data.leftTime|String|날짜/남은 시간, 진행중 여부가 true일 경우는 남은 시간, false일 경우는 모임이 진행된 날짜 표시|"D-Day"|O|
       |data.boardInfo||히스토리 게시판 정보||O|
       |data.boardInfo.boardId|Long|히스토리 게시판 번호|1|O|
+      |data.boardInfo.hostId|Long|히스토리 게시판 번호|1|O|
+      |data.boardInfo.hostName|Long|히스토리 게시판 번호|1|O|
       |data.boardInfo.title|String|게시판 제목|"같이 중랑천 달리실 분!"|O|
       |data.boardInfo.groupStatus|String|게시판 state|"참여중"|O|
       |data.boardInfo.exercise|String|모집 운동 카테고리|"축구"|O|
       |data.boardInfo.city|String|모집 위치|"강남구"|O|
       |data.boardInfo.recruitNumber|Integer|모집 총 인원|5|O|
       |data.boardInfo.recruitedNumber|Integer|승인 인원|3|O|
+      |data.boardInfo.time|String|날짜/남은 시간 --> 중복이라 나중에 고치겠습니다,,,|3|O|
 
 * fail response
 
