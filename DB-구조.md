@@ -277,3 +277,57 @@ insert into chat_room(id, board_id, guest_id, host_id, status, created_at, updat
 insert into chat_room(id, board_id, guest_id, host_id, status, created_at, updated_at, guest_exited, host_exited) values(38, 17, 2, 7, 'ACTIVE', now(), now(), false, false);
 insert into chat_room(id, board_id, guest_id, host_id, status, created_at, updated_at, guest_exited, host_exited) values(39, 17, 3, 7, 'ACTIVE', now(), now(), false, false);
 ```
+
+* evaluation
+
+```sql
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(1, 1, 1, 2, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(2, 1, 1, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(3, 1, 2, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(4, 1, 2, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(5, 1, 3, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(6, 1, 3, 2, false, false, now(), now());
+
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(7, 2, 1, 2, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(8, 2, 1, 4, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(9, 2, 2, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(10, 2, 2, 4, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(11, 2, 4, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(12, 2, 4, 2, false, false, now(), now());
+
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(13, 3, 1, 2, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(14, 3, 1, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(15, 3, 2, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(16, 3, 2, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(17, 3, 3, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(18, 3, 3, 2, false, false, now(), now());
+
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(19, 7, 1, 4, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(20, 7, 4, 1, false, false, now(), now());
+
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(21, 13, 3, 4, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(22, 13, 3, 5, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(23, 13, 3, 6, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(24, 13, 4, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(25, 13, 4, 5, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(26, 13, 4, 6, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(27, 13, 5, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(28, 13, 5, 4, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(29, 13, 5, 6, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(30, 13, 6, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(31, 13, 6, 4, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(32, 13, 6, 5, false, false, now(), now());
+
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(33, 14, 1, 2, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(34, 14, 1, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(35, 14, 1, 5, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(36, 14, 2, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(37, 14, 2, 3, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(38, 14, 2, 5, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(39, 14, 3, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(40, 14, 3, 2, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(41, 14, 3, 5, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(42, 14, 5, 1, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(43, 14, 5, 2, false, false, now(), now());
+insert into evaluation(id, board_id, evaluate_id, evaluated_id, is_like, is_dislike, created_at, updated_at) values(44, 14, 5, 3, false, false, now(), now());
+```
