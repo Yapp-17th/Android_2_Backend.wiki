@@ -13,7 +13,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 **Endpoint**
 
 ```
-ws://13.124.197.125:8080/ws/chat/websocket
+ws://52.78.52.254:8080/ws/chat/websocket
 ```
 
 ## Subscribe Topic Endpoint
@@ -92,7 +92,7 @@ ws://13.124.197.125:8080/ws/chat/websocket
 **Endpoint**
 
 ```
-http://13.124.197.125/api/chatting-service/v1/chat/room
+http://52.78.52.254/api/chatting-service/v1/chat/room
 ```
 
 **Request Header**
@@ -173,7 +173,7 @@ http://13.124.197.125/api/chatting-service/v1/chat/room
 **Endpoint**
 
 ```
-http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}
+http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 ```
 
 **Request Header**
@@ -212,7 +212,7 @@ http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}
 **Endpoint**
 
 ```
-http://13.124.197.125/api/chatting-service/v1/chat/room
+http://52.78.52.254/api/chatting-service/v1/chat/room
 ```
 
 **Request Header**
@@ -283,7 +283,7 @@ http://13.124.197.125/api/chatting-service/v1/chat/room
 **Endpoint**
 
 ```
-http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}/message
+http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message
 ```
 
 **Request Header**
@@ -370,7 +370,7 @@ http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}/message
 
 **Endpoint**
 ```
-http://13.124.197.125/api/chatting-service/v1/board/{boardId}/apply
+http://52.78.52.254/api/chatting-service/v1/board/{boardId}/apply
 ```
 
 **Request Header**
@@ -419,7 +419,7 @@ http://13.124.197.125/api/chatting-service/v1/board/{boardId}/apply
 
 **Endpoint**
 ```
-http://13.124.197.125/api/chatting-service/v1/board/{boardId}/approve
+http://52.78.52.254/api/chatting-service/v1/board/{boardId}/approve
 ```
 
 **Request Header**
@@ -470,7 +470,7 @@ http://13.124.197.125/api/chatting-service/v1/board/{boardId}/approve
 
 **Endpoint**
 ```
-http://13.124.197.125/api/chatting-service/v1/board/{boardId}/approve
+http://52.78.52.254/api/chatting-service/v1/board/{boardId}/approve
 ```
 
 **Request Header**
@@ -521,7 +521,7 @@ http://13.124.197.125/api/chatting-service/v1/board/{boardId}/approve
 
 **Endpoint**
 ```
-http://13.124.197.125/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
+http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
 ```
 
 **Request Header**
