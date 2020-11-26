@@ -23,7 +23,7 @@
   * [Response](#response-8)
 
 ## Base URL
-`http://13.124.197.125/api/board-service/`
+`http://52.78.52.254/api/board-service/`
 
 ## 테스트용 토큰
 |userId|token|
