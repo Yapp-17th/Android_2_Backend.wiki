@@ -30,7 +30,7 @@
   * [Response](#response-9)
 
 ## Base URL
-`http://13.124.197.125/api/mypage-service/`
+`http://52.78.52.254/api/mypage-service/`
 
 ## 테스트용 토큰
 |userId|token|
