@@ -16,7 +16,7 @@
 
 ## Base URL
 
-`http://13.124.197.125/api/base-service/`
+`http://52.78.52.254/api/base-service/`
 
 ## Address City List
 ![image](https://user-images.githubusercontent.com/46469385/97825548-56e63680-1d02-11eb-8dd9-a79b5b63b6e4.png)
