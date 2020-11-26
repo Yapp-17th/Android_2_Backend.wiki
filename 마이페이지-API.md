@@ -764,14 +764,14 @@ my-history의 활동 완료 탭에서 평가하기 탭
                 "userName": "짹짹",
                 "isHost": true,
                 "isLike": false,
-                "isDisLike": false
+                "isDislike": false
             },
             {
                 "userId": 2,
                 "userName": "퐁퐁달퐁",
                 "isHost": false,
                 "isLike": false,
-                "isDisLike": false
+                "isDislike": false
               }
           ]
     }
@@ -787,7 +787,7 @@ my-history의 활동 완료 탭에서 평가하기 탭
     |data.userName|String|유저 닉네임|"짹짹"|O|
     |data.isHost|Boolean|호스트 여부|항상 false|O|
     |data.isLike|Boolean|좋아요 여부||O|
-    |data.isDisLike|Boolean|싫어요 여부||O|
+    |data.isDislike|Boolean|싫어요 여부||O|
 
 * fail response
 
