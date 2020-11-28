@@ -28,3 +28,12 @@
     * [Signout](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API#sign-out-api)
 
 </details>
+
+<details close>
+<summary>검색 API</summary>
+
+  * [Base URL](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%80%EC%83%89-API#base-url)
+  * API
+    * [Search Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%80%EC%83%89-API#search-board)
+
+</details>
