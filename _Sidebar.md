@@ -1,7 +1,7 @@
 * [테스트용 JWT](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-jwt)
 
 <details close>
-<summary>Chatting Service</summary>
+<summary>채팅 API</summary>
 
   * [Websocket Connection](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#websocket-connection)
   * [Subscribe Topic Endpoint](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#subscribe-topic-endpoint)
@@ -19,7 +19,7 @@
 </details>
 
 <details close>
-<summary>Login Service</summary>
+<summary>User Auth API</summary>
 
   * [Base URL](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API#base-url)
   * API
