@@ -17,3 +17,14 @@
     * [채팅 메시지 읽음 처리하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9D%BD%EC%9D%8C-%EC%B2%98%EB%A6%AC)
 
 </details>
+
+<details close>
+<summary>Login Service</summary>
+
+  * [Base URL](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API#base-url)
+  * API
+    * [Signup](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API#sign-up-api)
+    * [Login](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API#login-api)
+    * [Signout](https://github.com/Yapp-17th/Android_2_Backend/wiki/User-Auth-API#sign-out-api)
+
+</details>
