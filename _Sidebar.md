@@ -37,3 +37,20 @@
     * [Search Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%80%EC%83%89-API#search-board)
 
 </details>
+
+<details close>
+<summary>게시판 API</summary>
+
+  * [Base URL](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#base-url)
+  * API
+    * [Post Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#post-board)
+    * [Get Board List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#get-board-list)
+    * [Get Board Content](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#get-board-content)
+    * [Delete Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#delete-board)
+    * [Edit Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#edit-board)
+    * [Create Bookmark](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#create-bookmark)
+    * [Delete Bookmark](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#delete-bookmark)
+    * [Hide Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#hide-board)
+    * [Report Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#report-board)
+
+</details>
