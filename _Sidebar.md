@@ -67,3 +67,21 @@
     * [User Report Type List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#user-report-type-list)
 
 </details>
+
+<details close>
+<summary>마이페이지 API</summary>
+
+  * [Base URL](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#base-url)
+  * API
+    * [View My-Profile](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-my-profile)
+    * [Edit My-Profile](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#edit-my-profile)
+    * [View Profile](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-profile)
+    * [View My History](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-my-history)
+    * [View Others History](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-others-history)
+    * [View My Bookmarks](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-my-bookmarks)
+    * [View Apply List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-apply-list)
+    * [View Evaluate List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#view-evaluate-list)
+    * [Evaluate Like/Dislike](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#evaluate-likedislike)
+    * [Evaluate Report](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-API#evaluate-report)
+
+</details>
