@@ -54,3 +54,16 @@
     * [Report Board](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-API#report-board)
 
 </details>
+
+<details close>
+<summary>기본 API</summary>
+
+  * [Base URL](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#base-url)
+  * API
+    * [Address City List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#address-city-list)
+    * [Exercise List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#exercise-list)
+    * [User Type Tag List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#user-type-tag-list)
+    * [Board Report Type List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#board-report-type-list)
+    * [User Report Type List](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EA%B8%B0%EB%B3%B8-API#user-report-type-list)
+
+</details>
