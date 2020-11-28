@@ -1,13 +1,19 @@
 * [테스트용 JWT](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-jwt)
-* [Websocket Connection](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#websocket-connection)
-* [Subscribe Topic Endpoint](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#subscribe-topic-endpoint)
-* API
-  * [메시지 전송하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A0%84%EC%86%A1%ED%95%98%EA%B8%B0---websocket)
-  * [채팅방 생성하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
-  * [채팅방 나가기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%82%98%EA%B0%80%EA%B8%B0)
-  * [채팅방 목록 가져오기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
-  * [채팅방의 모든 메시지 가져오기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9%EC%9D%98-%EB%AA%A8%EB%93%A0-%EB%A9%94%EC%8B%9C%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
-  * [게시글 신청하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%8B%A0%EC%B2%AD%ED%95%98%EA%B8%B0)
-  * [신청한 사용자 승인하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%8B%A0%EC%B2%AD%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%B9%EC%9D%B8%ED%95%98%EA%B8%B0)
-  * [승인된 신청자 취소하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%8A%B9%EC%9D%B8%EB%90%9C-%EC%8B%A0%EC%B2%AD%EC%9E%90-%EC%B7%A8%EC%86%8C)
-  * [채팅 메시지 읽음 처리하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9D%BD%EC%9D%8C-%EC%B2%98%EB%A6%AC)
+
+<details close>
+<summary>Chatting Service</summary>
+
+  * [Websocket Connection](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#websocket-connection)
+  * [Subscribe Topic Endpoint](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#subscribe-topic-endpoint)
+  * API
+    * [메시지 전송하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A0%84%EC%86%A1%ED%95%98%EA%B8%B0---websocket)
+    * [채팅방 생성하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
+    * [채팅방 나가기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%82%98%EA%B0%80%EA%B8%B0)
+    * [채팅방 목록 가져오기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+    * [채팅방의 모든 메시지 가져오기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85%EB%B0%A9%EC%9D%98-%EB%AA%A8%EB%93%A0-%EB%A9%94%EC%8B%9C%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+    * [게시글 신청하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%8B%A0%EC%B2%AD%ED%95%98%EA%B8%B0)
+    * [신청한 사용자 승인하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%8B%A0%EC%B2%AD%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%B9%EC%9D%B8%ED%95%98%EA%B8%B0)
+    * [승인된 신청자 취소하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%8A%B9%EC%9D%B8%EB%90%9C-%EC%8B%A0%EC%B2%AD%EC%9E%90-%EC%B7%A8%EC%86%8C)
+    * [채팅 메시지 읽음 처리하기](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%EC%B1%84%ED%8C%85-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9D%BD%EC%9D%8C-%EC%B2%98%EB%A6%AC)
+
+</details>
