@@ -826,15 +826,14 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```PUT```
 
 **Endpoint**
-```
-http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}
-```
+- ```http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
 
 **Response Body**
 
+✅ success response
 ```
 {
     "transactionTime": "2020-11-07T16:10:57.010781",
@@ -853,3 +852,49 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message/{mess
     }
 }
 ```
+
+<details close>
+<summary>data description</summary>
+
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
+  |status|Integer|응답 상태코드|200|
+  |responseType|String|응답 타입|"SUCCESS"|
+  |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+  |data|Object|업데이트된 메시지 객체||
+
+</details>
+
+🚫 error response
+
+```
+  {
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
+  }
+```
+
+<details close>
+<summary>data description</summary>
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |responseType|String|오류 실패 타입|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|responseType|message|상황|
+  |------|-------|------------|-------|---|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 작성을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 작성을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|요청을 보낸 사용자가 없는 경우|
+  |400|false|"CHATROOM_NOT_FOUND"|"채팅방을 찾을 수 없습니다"|해당 chatRoomId를 가진 채팅방이 없는 경우|
+  |400|false|"MESSAGE_NOT_FOUND"|"메시지를 찾을 수 없습니다"|해당 messageId를 가진 메시지가 없는 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
+
+</details>
