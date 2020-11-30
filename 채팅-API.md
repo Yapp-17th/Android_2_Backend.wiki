@@ -814,9 +814,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
   |400|false|"CANNOT_DISAPPROVE"|"거절을 할 수 없는 게시글입니다"|해당 게시글이 완료 혹은 취소가 된 경우 OR 호스트 혹은 게스트가 방을 나간 경우|
   |400|false|"WRONG_CHATROOM_HOST"|"이 사용자는 채팅방의 호스트가 아닙니다"|승인을 요청하는 사용자가 해당 채팅방의 호스트가 아닌 경우|
   |400|false|"WRONG_CHATROOM_GUEST"|"이 사용자는 채팅방의 게스트가 아닙니다"|승인을 받으려는 사용자가 해당 채팅방의 게스트가 아닌 경우|
-  |400|false|"GUEST_APPLY_NOT_FOUND"|"게스트가 아직 신청하지 않았습니다"|게스트가 아직 신청을 하지 않은 경우|
-  |400|false|"ALREADY_APPROVED"|"이 사용자는 이미 승인받은 상태입니다"|게스트가 이미 승은을 받은 경우|
-  |400|false|"NO_SPACE_TO_APPLY"|"더 이상 승인을 해줄 자리가 없습니다"|자리가 꽉 차서 더이상 승인을 해주지 못하는 경우|
+  |400|false|"IS_NOT_APPROVED"|"이 사용자는 승인 상태가 아닙니다"|승인되지 않은 사용자인경우|
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
