@@ -671,7 +671,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
   |responseType|String|응답 타입|"SUCCESS"|
   |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
 
-<details>
+</details>
 
 - 실시간 버튼 업데이트용 웹소켓 메시지
 
