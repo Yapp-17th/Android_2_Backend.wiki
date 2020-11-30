@@ -115,6 +115,8 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
 
 **Response Body**
 
+- success response
+
 성공적으로 채팅방 생성한 경우
 
 ```
@@ -165,6 +167,34 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
   |data.status|String|채팅방 상태|"ACTIVE"|
   |data.createdAt|Date|채팅방 개설 시간|"2020-10-24T06:35:07.828776"|
 
+- error response
+
+```
+  {
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |responseType|String|오류 실패 타입|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|responseType|message|상황|
+  |------|-------|------------|-------|---|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 작성을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 작성을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|채팅방 개설을 시도하는 사용자가 데이터베이스에 없을 경우 / 해당 hostId를 가진 사용자가 없는 경우|
+  |400|false|"BOARD_NOT_FOUND"|"게시글을 찾을 수 없습니다"|해당 boardId를 가진 게시글이 없는 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
+
+
 ## 채팅방 나가기
 
 **HTTP Method**
@@ -180,6 +210,9 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 - ```Authorization```: ```Bearer {jwt token}```
 
 **ResponseBody**
+
+- success response
+
 ```
 {
     "transactionTime": "2020-11-06T10:17:20.692338",
@@ -196,30 +229,70 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
   |responseType|String|응답 타입|"SUCCESS"|
   |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
 
-**실시간 웹소켓 메시지**
+- 실시간 웹소켓 메시지
 
 ```
 {
+  // 나머지 값들은 모두 null
   "realTimeUpdateType": "USER_EXITED"
 }
 ```
 
-## 채팅방 가져오기
+- error response
+
+```
+  {
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |responseType|String|오류 실패 타입|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|responseType|message|상황|
+  |------|-------|------------|-------|---|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 작성을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 작성을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|채팅방 나가기를 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"CHATROOM_NOT_FOUND"|"채팅방을 찾을 수 없습니다"|해당 chatRoomId를 가진 채팅방이 없는 경우|
+  |400|false|"ALREADY_EXITED"|"이 사용자는 이미 이 채팅방을 나갔습니다"|해당 채팅방을 이미 나간 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
+
+## 채팅방 목록 가져오기
 
 **HTTP Method**
-  - ```GET```
+- ```GET```
 
 **Endpoint**
-
-```
-http://52.78.52.254/api/chatting-service/v1/chat/room
-```
+- ```http://52.78.52.254/api/chatting-service/v1/chat/room```
 
 **Request Header**
-
-  - ```Authorization```: ```Bearer {jwt token}```
+- ```Authorization```: ```Bearer {jwt token}```
 
 **Response Body**
+
+- success response
+
+채팅방이 없는 경우
+
+```
+{
+    "transactionTime": "2020-11-22T23:31:45.041932",
+    "status": 200,
+    "responseType": "SUCCESS",
+    "data": []
+}
+```
+
+채팅방이 있는 경우
 
 ```
 {
@@ -274,6 +347,33 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
   |data.lastMessage.createdAt|Date|채팅방의 마지막 메시지의 전송 시간|"2020-10-24T06:35:07.828776"|
   |data.lastMessage.isHostRead|boolean|채팅방의 마지막 메시지의 호스트 읽음 유무|false/true|
   |data.lastMessage.isGuestRead|boolean|채팅방의 마지막 메시지의 게스트 읽음 유무|false/true|
+
+- error response
+
+```
+  {
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |responseType|String|오류 실패 타입|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|responseType|message|상황|
+  |------|-------|------------|-------|---|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 작성을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 작성을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|채팅방 목록 조회를 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
+
 
 ## 채팅방의 모든 메시지 가져오기
 
