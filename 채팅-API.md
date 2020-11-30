@@ -12,33 +12,23 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 
 **Endpoint**
 
-```
-ws://52.78.52.254:8080/ws/chat/websocket
-```
+- ```ws://52.78.52.254:8080/ws/chat/websocket```
 
 ## Subscribe Topic Endpoint
 
 **채팅방 안 - Endpoint**
-
-```
-/sub/chat/room/{chatRoomId}
-```
+- ```/sub/chat/room/{chatRoomId}```
 
 **채팅방 목록 - Endpoint**
+- ```/sub/user/{userId}/chat/room```
 
-```
-/sub/user/{userId}/chat/room
-```
-
-## 메시지 전송하기 - WebSocket
+## 메시지 전송하기
 
 **Endpoint**
 
-```
-/pub/v1/chat/message
-```
+- ```/pub/v1/chat/message```
 
-**Request**
+**Request Body**
 
 ```
 {
@@ -49,6 +39,9 @@ ws://52.78.52.254:8080/ws/chat/websocket
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
   |content|String|Message Content|"hello"|O|
@@ -56,7 +49,11 @@ ws://52.78.52.254:8080/ws/chat/websocket
   |senderId|Long|Sender ID|1|O|
   |chatRoomId|Long|Chat Room ID|1|O|
 
-**Response**
+</details>
+
+**Response Body**
+
+✅ success response
 
 ```
 {
@@ -72,6 +69,9 @@ ws://52.78.52.254:8080/ws/chat/websocket
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |id|Long|Message ID|1|
@@ -84,23 +84,20 @@ ws://52.78.52.254:8080/ws/chat/websocket
   |senderNickname|String|전송자 닉네임|"tester"|
   |createdAt|Date|메시지가 보내진 시간|"2020-10-31T23:12:00.041295"|
 
+</details>
+
 ## 채팅방 생성하기
 
 **HTTP Method**
-  - ```POST```
+- ```POST```
 
 **Endpoint**
-
-```
-http://52.78.52.254/api/chatting-service/v1/chat/room
-```
+- ```http://52.78.52.254/api/chatting-service/v1/chat/room```
 
 **Request Header**
-
 - ```Authorization```: ```Bearer {jwt token}```
 
 **Request Body**
-
 ```
 {
   "hostId": 1,
@@ -108,16 +105,21 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |hostId|Long|게시글 호스트의 ID|1|
   |boardId|Long|게시글 ID|1|
 
+</summary>
+
 **Response Body**
 
-- success response
+✅ success response
 
-성공적으로 채팅방 생성한 경우
+- 성공적으로 채팅방 생성한 경우
 
 ```
 {
@@ -136,7 +138,7 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
 }
 ```
 
-이미 채팅방이 존재할 경우
+- 이미 채팅방이 존재할 경우
 
 ```
 {
@@ -155,6 +157,9 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
@@ -167,16 +172,21 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
   |data.status|String|채팅방 상태|"ACTIVE"|
   |data.createdAt|Date|채팅방 개설 시간|"2020-10-24T06:35:07.828776"|
 
-- error response
+</details>
+
+🚫 error response
 
 ```
-  {
-      "status":{{Integer}},
-      "success": {{Boolean}},
-      "responseType": {{String}},
-      "message": {{String}}
-  }
-  ```
+{
+    "status":{{Integer}},
+    "success": {{Boolean}},
+    "responseType": {{String}},
+    "message": {{String}}
+}
+```
+
+<details close>
+<summary>data description</summary>
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
@@ -194,6 +204,7 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
+</details>
 
 ## 채팅방 나가기
 
@@ -201,17 +212,14 @@ http://52.78.52.254/api/chatting-service/v1/chat/room
 - ```DELETE```
 
 **Endpoint**
-
-```
-http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
-```
+- ```http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
 
 **ResponseBody**
 
-- success response
+✅ success response
 
 ```
 {
@@ -222,12 +230,17 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
   |status|Integer|응답 상태코드|200|
   |responseType|String|응답 타입|"SUCCESS"|
   |message|String|응답 메시지|"성공적으로 API를 호출했습니다"|
+
+</details>
 
 - 실시간 웹소켓 메시지
 
@@ -238,7 +251,7 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 }
 ```
 
-- error response
+🚫 error response
 
 ```
   {
@@ -247,7 +260,10 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
       "responseType": {{String}},
       "message": {{String}}
   }
-  ```
+```
+
+<details close>
+<summary>data description</summary>
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
@@ -266,6 +282,8 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
+</details>
+
 ## 채팅방 목록 가져오기
 
 **HTTP Method**
@@ -279,9 +297,9 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 
 **Response Body**
 
-- success response
+✅ success response
 
-채팅방이 없는 경우
+- 채팅방이 없는 경우
 
 ```
 {
@@ -292,7 +310,7 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 }
 ```
 
-채팅방이 있는 경우
+- 채팅방이 있는 경우
 
 ```
 {
@@ -324,6 +342,9 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
@@ -348,7 +369,9 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
   |data.lastMessage.isHostRead|boolean|채팅방의 마지막 메시지의 호스트 읽음 유무|false/true|
   |data.lastMessage.isGuestRead|boolean|채팅방의 마지막 메시지의 게스트 읽음 유무|false/true|
 
-- error response
+</details>
+
+🚫 error response
 
 ```
   {
@@ -357,7 +380,10 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
       "responseType": {{String}},
       "message": {{String}}
   }
-  ```
+```
+
+<details close>
+<summary>data description</summary>
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
@@ -374,23 +400,22 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
+</details>
 
 ## 채팅방의 모든 메시지 가져오기
 
 **HTTP Method**
-  - ```GET```
+- ```GET```
 
 **Endpoint**
-
-```
-http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message
-```
+- ```http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message```
 
 **Request Header**
-
-  - ```Authorization```: ```Bearer {jwt token}```
+- ```Authorization```: ```Bearer {jwt token}```
 
 **Response Body**
+
+✅ success response
 
 ```
 {
@@ -445,6 +470,9 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message
 }
 ```
 
+<details close>
+<summary>data description</summary>
+
   |Field|Type|Description|Example
   |-----|----|-----------|-------|
   |transactionTime|Date|서버 요청 시간|"2020-10-24T06:35:07.828776"|
@@ -462,6 +490,40 @@ http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message
   |data.createdAt|Date|메시지 전송 시간|"2020-10-24T06:35:07.828776"|
   |data.isHostRead|boolean|메시지의 호스트 읽음 유무|false/true|
   |data.isGuestRead|boolean|메시지의 게스트 읽음 유무|false/true|
+
+</details>
+
+🚫 error response
+
+```
+  {
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
+  }
+```
+
+<details close>
+<summary>data description</summary>
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |responseType|String|오류 실패 타입|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|responseType|message|상황|
+  |------|-------|------------|-------|---|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 게시판 작성을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 게시판 작성을 시도했을 경우|
+  |400|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|채팅방 메시지 조회를 시도하는 사용자가 데이터베이스에 없을 경우|
+  |400|false|"CHATROOM_NOT_FOUND"|"채팅방을 찾을 수 없습니다"|해당 chatRoomId를 가진 채팅방이 없는 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
+
+</details>
 
 ## 게시글 신청하기
 
