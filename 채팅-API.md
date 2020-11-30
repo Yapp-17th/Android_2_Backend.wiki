@@ -113,7 +113,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
   |hostId|Long|게시글 호스트의 ID|1|
   |boardId|Long|게시글 ID|1|
 
-</summary>
+</details>
 
 **Response Body**
 
