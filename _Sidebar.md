@@ -1,4 +1,4 @@
-* [테스트용 JWT](https://github.com/Yapp-17th/Android_2_Backend/wiki/%EC%B1%84%ED%8C%85-API#%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-jwt)
+* [테스트용 JWT](https://github.com/Yapp-17th/Android_2_Backend/wiki#%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-jwt)
 
 <details close>
 <summary>채팅 API</summary>
