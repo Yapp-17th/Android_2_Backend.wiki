@@ -1,18 +1,8 @@
-## 테스트용 JWT
-
-```
-id: 1 사용자 jwt
-eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIxIiwiaWF0IjoxNjA0NjY3MzA5LCJleHAiOjE2MzYyMDMzMTEsImF1ZCI6IiIsInN1YiI6InRlc3RlcjFAZ21haWwuY29tIiwidXNlcklkIjoiMSJ9.Bmbhc-I1r-L-dW5vUzvB9jRsPPKtcqYXutAyWKqkPrc
-
-id: 2 사용자 jwt
-eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA5LCJleHAiOjE2MzYyMDMzMTEsImF1ZCI6IiIsInN1YiI6InRlc3RlcjJAZ21haWwuY29tIiwidXNlcklkIjoiMiJ9.iMoSPe9k5Uj6w8qa4eaOIQqjIzI5Scuts3tBbQ4p79g
-```
-
 ## WebSocket Connection
 
 **Endpoint**
 
-- ```ws://52.78.52.254:8080/ws/chat/websocket```
+- ```ws://101.101.219.23:8080/ws/chat/websocket```
 
 ## Subscribe Topic Endpoint
 
@@ -92,7 +82,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```POST```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/chat/room```
+- ```http://101.101.219.23/api/chatting-service/v1/chat/room```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -212,7 +202,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```DELETE```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}```
+- ```http://101.101.219.23/api/chatting-service/v1/chat/room/{chatRoomId}```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -290,7 +280,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```GET```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/chat/room```
+- ```http://101.101.219.23/api/chatting-service/v1/chat/room```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -408,7 +398,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```GET```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message```
+- ```http://101.101.219.23/api/chatting-service/v1/chat/room/{chatRoomId}/message```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -531,7 +521,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```POST```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/board/{boardId}/apply```
+- ```http://101.101.219.23/api/chatting-service/v1/board/{boardId}/apply```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -626,7 +616,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```POST```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/board/{boardId}/approve```
+- ```http://101.101.219.23/api/chatting-service/v1/board/{boardId}/approve```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -727,7 +717,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```DELETE```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/board/{boardId}/approve```
+- ```http://101.101.219.23/api/chatting-service/v1/board/{boardId}/approve```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
@@ -826,7 +816,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0ZXIyIiwiaWF0IjoxNjA0NjY3MzA
 - ```PUT```
 
 **Endpoint**
-- ```http://52.78.52.254/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}```
+- ```http://101.101.219.23/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}```
 
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
