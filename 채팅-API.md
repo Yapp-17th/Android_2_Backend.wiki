@@ -113,17 +113,31 @@
 
 ```
 {
-    "transactionTime": "2020-11-05T23:32:01.693688",
+    "transactionTime": "2020-12-03T23:09:57.574623",
     "status": 201,
     "responseType": "SUCCESS",
     "data": {
-        "id": 1,
+        "id": 9,
         "hostId": 1,
         "guestId": 2,
-        "boardId": 1,
+        "boardId": 18,
+        "opponentNickname": "",
         "status": "ACTIVE",
-        "createdAt": "2020-11-05T23:32:01.619388",
-        "unreadMessages": 0
+        "createdAt": "2020-12-03T23:09:57.477422",
+        "lastMessage": {
+            "id": -1,
+            "content": "",
+            "type": "",
+            "realTimeUpdateType": "",
+            "isHostRead": false,
+            "isGuestRead": false,
+            "messageId": -1,
+            "chatRoomId": -1,
+            "senderId": -1,
+            "senderNickname": "",
+            "createdAt": "2020-12-03T23:09:57.574606"
+        },
+        "unreadMessages": -1
     }
 }
 ```
@@ -132,17 +146,31 @@
 
 ```
 {
-    "transactionTime": "2020-11-05T23:32:47.338092",
+    "transactionTime": "2020-12-03T23:02:14.716689",
     "status": 200,
     "responseType": "CHATROOM_ALREADY_CREATED",
     "data": {
-        "id": 1,
+        "id": 2,
         "hostId": 1,
         "guestId": 2,
         "boardId": 1,
+        "opponentNickname": "",
         "status": "ACTIVE",
-        "createdAt": "2020-11-05T23:32:02",
-        "unreadMessages": 0
+        "createdAt": "2020-12-03T17:38:19.405002",
+        "lastMessage": {
+            "id": -1,
+            "content": "",
+            "type": "",
+            "realTimeUpdateType": "",
+            "isHostRead": false,
+            "isGuestRead": false,
+            "messageId": -1,
+            "chatRoomId": -1,
+            "senderId": -1,
+            "senderNickname": "",
+            "createdAt": "2020-12-03T23:02:14.716672"
+        },
+        "unreadMessages": -1
     }
 }
 ```
@@ -318,12 +346,12 @@
             "createdAt": "2020-11-06T14:07:55",
             "lastMessage": {
                 "id": 1,
-                "content": "운동과 함께 건강한 삶을 시작하는 운동플래닛 이용규칙! 알고 계신가요?\n\n운동플래닛은!\n\n1. 매너로 시작해, 매너로 끝납니다.\n\n욕설, 비방 등 상대방을 상처 주는 말을 하면 신고를 받을 수 있어요! 신고 횟수가 누적되면 해당글 삭제 및 계정정지를 당할 수 있습니다.\n\n\n2. 데이팅 앱이 아닙니다.\n\n온라인 채팅, 오프라인 운동에서 전화번호 , 이름, 메신저 ID 등 개인정보를 묻지 말아 주세요!\n\n3. 운동 후 평가로 더 안전해져요.\n\n운동 후 ‘좋아요’, ‘싫어요’, ‘신고하기’ 리뷰를 통해 호스트와 게스트에 대해 알려주세요! 여러분의 소중한 리뷰가 더욱 안전하고 ‘좋아요’ 가득한 운동플래닛을 만듭니다!,",
+                "content": "반갑습니다. 안전하고 쾌적한 활동을 위해 운동플래닛 이용규칙을 꼭 읽어주세요!",
                 "type": "BOT_MESSAGE",
                 "isHostRead": false,
                 "isGuestRead": false,
                 "senderId": -9,
-                "senderNickname": "explanet-bot",
+                "senderNickname": "운동 플래닛 챗봇",
                 "createdAt": "2020-11-06T14:07:56"
             },
             "unreadMessages": 1
@@ -409,52 +437,38 @@
 
 ```
 {
-    "transactionTime": "2020-11-07T17:15:09.337779",
+    "transactionTime": "2020-12-03T23:18:29.155308",
     "status": 200,
     "responseType": "SUCCESS",
-    "firstUnreadMessageId": 4,
-    "boardTitle": "yapp-17th",
-    "appliedStatus": "APPROVED",
+    "firstUnreadMessageId": 0,
+    "boardTitle": "북한산 등산하실분 급구해여",
+    "appliedStatus": "PENDING",
     "data": [
         {
-            "id": 1,
-            "content": "운동과 함께 건강한 삶을 시작하는 운동플래닛 이용규칙! 알고 계신가요?\n\n운동플래닛은!\n\n1. 매너로 시작해, 매너로 끝납니다.\n\n욕설, 비방 등 상대방을 상처 주는 말을 하면 신고를 받을 수 있어요! 신고 횟수가 누적되면 해당글 삭제 및 계정정지를 당할 수 있습니다.\n\n\n2. 데이팅 앱이 아닙니다.\n\n온라인 채팅, 오프라인 운동에서 전화번호 , 이름, 메신저 ID 등 개인정보를 묻지 말아 주세요!\n\n3. 운동 후 평가로 더 안전해져요.\n\n운동 후 ‘좋아요’, ‘싫어요’, ‘신고하기’ 리뷰를 통해 호스트와 게스트에 대해 알려주세요! 여러분의 소중한 리뷰가 더욱 안전하고 ‘좋아요’ 가득한 운동플래닛을 만듭니다!",
-            "type": "BOT_MESSAGE",
-            "isHostRead": false,
+            "id": 75,
+            "content": "반갑습니다. 안전하고 쾌적한 활동을 위해 운동플래닛 이용규칙을 꼭 읽어주세요!",
+            "type": "BOT_NOTICE",
+            "realTimeUpdateType": "MESSAGE_READ",
+            "isHostRead": true,
             "isGuestRead": true,
+            "messageId": 0,
+            "chatRoomId": 9,
             "senderId": -9,
-            "senderNickname": "explanet-bot",
-            "createdAt": "2020-11-07T17:14:35"
+            "senderNickname": "운동 플래닛 챗봇",
+            "createdAt": "2020-12-03T23:09:59.35186"
         },
         {
-            "id": 2,
-            "content": "'tester2'님이 활동을 신청하셨습니다.",
-            "type": "BOT_MESSAGE",
-            "isHostRead": false,
+            "id": 76,
+            "content": "yyy",
+            "type": "TALK",
+            "realTimeUpdateType": "MESSAGE_READ",
+            "isHostRead": true,
             "isGuestRead": true,
-            "senderId": -9,
-            "senderNickname": "explanet-bot",
-            "createdAt": "2020-11-07T17:14:43"
-        },
-        {
-            "id": 3,
-            "content": "{"senderNickname": "tester2", "like": 0, "dislike": 0, "intro": "안녕하세요 테스터입니다"}",
-            "type": "PROFILE",
-            "isHostRead": false,
-            "isGuestRead": true,
-            "senderId": 2,
-            "senderNickname": "tester2",
-            "createdAt": "2020-11-07T17:14:43"
-        },
-        {
-            "id": 4,
-            "content": "'tester1'님이 신청을 승인하셨습니다. 운동플래닛에서 건강하고 안전한 운동을 즐기세요!",
-            "type": "BOT_MESSAGE",
-            "isHostRead": false,
-            "isGuestRead": true,
-            "senderId": -9,
-            "senderNickname": "explanet-bot",
-            "createdAt": "2020-11-07T17:15:04"
+            "messageId": 1,
+            "chatRoomId": 9,
+            "senderId": 1,
+            "senderNickname": "소연",
+            "createdAt": "2020-12-03T23:15:37.880665"
         }
     ]
 }
@@ -475,6 +489,8 @@
   |data.id|Long|메시지 ID|1|
   |data.content|String|메시지 내용|"hello"|
   |data.type|String|메시지 타입|"TALK", "BOT_MESSAGE", "PROFILE"|
+  |data.messageId|Long|채팅방별 메시지 ID|1(0 부터 시작)|
+  |data.chatRoomId|Long|채팅방 ID|1|
   |data.senderId|Long|메시지 전송자 ID|1|
   |data.senderNickname|String|메시지 전송자 닉네임|"tester"|
   |data.createdAt|Date|메시지 전송 시간|"2020-10-24T06:35:07.828776"|
@@ -571,7 +587,7 @@
 
 ```
 {
-  // 나머지 값들은 모두 null
+  // 나머지 값들은 모두 디폴트값
   "realTimeUpdateType": APPLIED
 }
 ```
@@ -826,19 +842,22 @@
 ✅ success response
 ```
 {
-    "transactionTime": "2020-11-07T16:10:57.010781",
+    "transactionTime": "2020-12-03T23:22:03.174355",
     "status": 200,
     "responseType": "SUCCESS",
     "message": "성공적으로 API를 호출했습니다",
     "data": {
-        "id": 5,
-        "content": "hello",
-        "type": "TALK",
-        "isHostRead": true,
-        "isGuestRead": false,
-        "senderId": 2,
-        "senderNickname": "tester2",
-        "createdAt": "2020-11-07T16:09:34"
+        "id": 1,
+        "content": "반갑습니다. 안전하고 쾌적한 활동을 위해 운동플래닛 이용규칙을 꼭 읽어주세요!",
+        "type": "BOT_NOTICE",
+        "realTimeUpdateType": "MESSAGE_READ",
+        "isHostRead": false,
+        "isGuestRead": true,
+        "messageId": 0,
+        "chatRoomId": 1,
+        "senderId": -9,
+        "senderNickname": "운동 플래닛 챗봇",
+        "createdAt": "2020-12-03T16:25:50.104428"
     }
 }
 ```
