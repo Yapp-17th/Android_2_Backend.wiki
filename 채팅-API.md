@@ -264,8 +264,17 @@
 
 ```
 {
-  // 나머지 값들은 모두 디폴트값
-  "realTimeUpdateType": "USER_EXITED"
+  "id": -1,
+  "content": "",
+  "type": "",
+  "realTimeUpdateType": "USER_EXITED",
+  "isHostRead": false,
+  "isGuestRead": false,
+  "messageId": -1,
+  "chatRoomId": -1,
+  "senderId": -1,
+  "senderNickname": "",
+  "createdAt": "2020-10-24T06:35:07.828776"
 }
 ```
 
@@ -587,8 +596,17 @@
 
 ```
 {
-  // 나머지 값들은 모두 디폴트값
-  "realTimeUpdateType": APPLIED
+  "id": -1,
+  "content": "",
+  "type": "",
+  "realTimeUpdateType": APPLIED,
+  "isHostRead": false,
+  "isGuestRead": false,
+  "messageId": -1,
+  "chatRoomId": -1,
+  "senderId": -1,
+  "senderNickname": "",
+  "createdAt": "2020-10-24T06:35:07.828776"
 }
 ```
 
@@ -683,8 +701,17 @@
 
 ```
 {
-  // 나머지 값들은 모두 디폴트값
-  "realTimeUpdateType": APPROVED
+  "id": -1,
+  "content": "",
+  "type": "",
+  "realTimeUpdateType": APPROVED,
+  "isHostRead": false,
+  "isGuestRead": false,
+  "messageId": -1,
+  "chatRoomId": -1,
+  "senderId": -1,
+  "senderNickname": "",
+  "createdAt": "2020-10-24T06:35:07.828776"
 }
 ```
 
@@ -784,8 +811,17 @@
 
 ```
 {
-  // 나머지 값들은 모두 디폴트값
-  "realTimeUpdateType": DISAPPROVED
+  "id": -1,
+  "content": "",
+  "type": "",
+  "realTimeUpdateType": DISAPPROVED,
+  "isHostRead": false,
+  "isGuestRead": false,
+  "messageId": -1,
+  "chatRoomId": -1,
+  "senderId": -1,
+  "senderNickname": "",
+  "createdAt": "2020-10-24T06:35:07.828776"
 }
 ```
 
