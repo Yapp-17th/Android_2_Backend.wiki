@@ -30,13 +30,7 @@
   * [Response](#response-9)
 
 ## Base URL
-`http://52.78.52.254/api/mypage-service/`
-
-## 테스트용 토큰
-|userId|token|
-|------|-----|
-|1|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDU0MjQ4MDUsImlhdCI6MTYwNTMzODQwNSwianRpIjoiOWZlNzk2ZTktY2NiOS00MWI0LTk5NDQtMGZlMzZkM2Q3ZjA0IiwidXNlcklkIjoiMSJ9.gGNrfa_ZmeWggdD9nsmcYeqzr3Zfg57_Ix5xd4MarwzeNLv9J9UdvNJiRwVnSbBgmwRejR9pM3Dg0VtuqmdwmQ|
-|2|eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE2MDU0MjQ5MTIsImlhdCI6MTYwNTMzODUxMiwianRpIjoiZjFmMmM5YjAtNTQxMC00NzkwLTgwYTYtMDQxMDFlMmY5ZTdhIiwidXNlcklkIjoiMiJ9.Wa61TFQD2n8wZ8l2RcW2Yl-2ItrsWTKzlASPaYwirbgm-ypmwwuuR-LBN7byuBKc54AW7cOLJMo5c5aBsXoYQQ|
+`http://101.101.219.23/api/mypage-service/`
 
 ## View My-Profile
 바텀 네비게이션으로 마이페이지 들어올 때
