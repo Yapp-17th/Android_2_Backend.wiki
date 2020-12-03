@@ -236,7 +236,7 @@
 
 ```
 {
-  // 나머지 값들은 모두 null
+  // 나머지 값들은 모두 디폴트값
   "realTimeUpdateType": "USER_EXITED"
 }
 ```
@@ -322,7 +322,7 @@
                 "type": "BOT_MESSAGE",
                 "isHostRead": false,
                 "isGuestRead": false,
-                "senderId": -1,
+                "senderId": -9,
                 "senderNickname": "explanet-bot",
                 "createdAt": "2020-11-06T14:07:56"
             },
@@ -422,7 +422,7 @@
             "type": "BOT_MESSAGE",
             "isHostRead": false,
             "isGuestRead": true,
-            "senderId": -1,
+            "senderId": -9,
             "senderNickname": "explanet-bot",
             "createdAt": "2020-11-07T17:14:35"
         },
@@ -432,7 +432,7 @@
             "type": "BOT_MESSAGE",
             "isHostRead": false,
             "isGuestRead": true,
-            "senderId": -1,
+            "senderId": -9,
             "senderNickname": "explanet-bot",
             "createdAt": "2020-11-07T17:14:43"
         },
@@ -452,7 +452,7 @@
             "type": "BOT_MESSAGE",
             "isHostRead": false,
             "isGuestRead": true,
-            "senderId": -1,
+            "senderId": -9,
             "senderNickname": "explanet-bot",
             "createdAt": "2020-11-07T17:15:04"
         }
@@ -667,7 +667,7 @@
 
 ```
 {
-  // 나머지 값들은 모두 null
+  // 나머지 값들은 모두 디폴트값
   "realTimeUpdateType": APPROVED
 }
 ```
@@ -768,7 +768,7 @@
 
 ```
 {
-  // 나머지 값들은 모두 null
+  // 나머지 값들은 모두 디폴트값
   "realTimeUpdateType": DISAPPROVED
 }
 ```
