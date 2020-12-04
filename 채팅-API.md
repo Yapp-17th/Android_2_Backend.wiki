@@ -121,7 +121,7 @@
         "hostId": 1,
         "guestId": 2,
         "boardId": 18,
-        "opponentNickname": "",
+        "opponentNickname": "소연",
         "status": "ACTIVE",
         "createdAt": "2020-12-03T23:09:57.477422",
         "lastMessage": {
@@ -154,7 +154,7 @@
         "hostId": 1,
         "guestId": 2,
         "boardId": 1,
-        "opponentNickname": "",
+        "opponentNickname": "소연",
         "status": "ACTIVE",
         "createdAt": "2020-12-03T17:38:19.405002",
         "lastMessage": {
