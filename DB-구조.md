@@ -31,27 +31,27 @@ insert into address(id, city, created_at, updated_at) values(25, 'GANGDONG_GU', 
 
 * category
 ```sql
-insert into category(id, exercise, created_at, updated_at) values(1, 'SOCCER', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(2, 'BASKETBALL', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(3, 'TENNIS', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(4, 'RUNNING', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(5, 'HIKING', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(6, 'BICYCLE', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(7, 'CLIMBING', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(8, 'VOLLYBALL', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(9, 'BASEBALL', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(10, 'FUTSAL', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(11, 'BADMINTON', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(12, 'RUGBY', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(13, 'BOXING', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(14, 'ICE_HOKEY', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(15, 'GOLF', now(), null);
-insert into category(id, exercise, created_at, updated_at) values(16, 'OTHERS', now(), null);
+insert into category(id, exercise, created_at, updated_at) values(1, 'SOCCER', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(2, 'BASKETBALL', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(3, 'TENNIS', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(4, 'RUNNING', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(5, 'HIKING', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(6, 'BICYCLE', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(7, 'CLIMBING', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(8, 'VOLLYBALL', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(9, 'BASEBALL', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(10, 'FUTSAL', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(11, 'BADMINTON', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(12, 'RUGBY', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(13, 'BOXING', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(14, 'ICE_HOKEY', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(15, 'GOLF', now(), now());
+insert into category(id, exercise, created_at, updated_at) values(16, 'OTHERS', now(), now());
 ```
 * tag
 ```sql
-insert into tag(id, name, created_at, updated_at) values(1, 'TIGHT_USER', now(), null);
-insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), null);
+insert into tag(id, name, created_at, updated_at) values(1, 'TIGHT_USER', now(), now());
+insert into tag(id, name, created_at, updated_at) values(2, 'FUN_USER', now(), now());
 ```
 
 ## 테스트용 데이터
