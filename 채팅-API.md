@@ -872,6 +872,10 @@
 **Endpoint**
 - ```http://101.101.219.23/api/chatting-service/v1/chat/room/{chatRoomId}/message/{messageId}```
 
+**Request Param**
+- ```chatRoomId```: 채팅방의 고유 아이디
+- ```messageId```: 메시지의 고유 아이디(messageId가 아니라 id입니다)
+
 **Request Header**
 - ```Authorization```: ```Bearer {jwt token}```
 
