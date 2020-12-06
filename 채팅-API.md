@@ -451,6 +451,8 @@
     "responseType": "SUCCESS",
     "firstUnreadMessageId": 0,
     "boardTitle": "북한산 등산하실분 급구해여",
+    "isHostExited": false,
+    "isGuestExited": false,
     "appliedStatus": "PENDING",
     "data": [
         {
