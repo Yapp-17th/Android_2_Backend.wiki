@@ -953,7 +953,7 @@
 ## 채팅 메시지 읽음 처리 (Bulk Update using WebSocket)
 
 **Endpoint**
-- ```ws://101.101.219.23:8080/v1/chat/message/update/websocket```
+- ```ws://101.101.219.23:8080/pub/v1/chat/message/update```
 
 **Request Body**
 ```
