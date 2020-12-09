@@ -949,3 +949,32 @@
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
 </details>
+
+## 채팅 메시지 읽음 처리 (Bulk Update using WebSocket)
+
+**Endpoint**
+- ```ws://101.101.219.23:8080/v1/chat/message/update/websocket```
+
+**Request Body**
+```
+{
+  "content": "[1,2,3,4,5]",
+  "type": "UPDATE",
+  "senderId": 1,
+  "chatRoomId": 1
+}
+```
+
+> ```content``` 안에는 message_id가 아니라 id입니다.
+
+<details close>
+<summary>data description</summary>
+
+  |Field|Type|Description|Example
+  |-----|----|-----------|-------|
+  |content|String|읽음 처리를 할 메시지들의 ID 리스트|"[1,2,3]"|
+  |type|String|메시지 타입|"UPDATE"|
+  |senderId|Long|전송자 ID|1|
+  |chatRoomId|Long|채팅방 ID|1|
+
+</details>
