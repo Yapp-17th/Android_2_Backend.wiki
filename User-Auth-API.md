@@ -185,6 +185,68 @@
   |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
   |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
 
+## auto Login API
+### Request
+
+* url
+
+  `/user/auto-in`
+
+* method
+
+  `GET`
+
+* header
+
+  |method|parameter|Description|Required|
+  |-----|----------|-----------|--------|
+  |Authorization|{{token}}|access token|O|
+
+### Response
+
+* success response
+
+  ```
+  {
+      "status": 200,
+      "success": true,
+      "message": "로그인 성공"
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|200|O|
+  |success|boolean|성공 여부|true|O|
+  |message|String|회원가입 성공 메세지||O|
+
+* fail response
+
+  ```
+  {
+      "status":{{Integer}},
+      "success": {{Boolean}},
+      "responseType": {{String}},
+      "message": {{String}}
+  }
+  ```
+
+  |Field|Type|Description|Example|Required|
+  |-----|----|-----------|-------|--------|
+  |status|integer|HTTP STATUS CODE|500|O|
+  |success|boolean|성공 여부|false|O|
+  |responseType|String|오류 실패 메세지|"USER_NOT_FOUND"|O|
+  |message|String|오류 실패 메세지|"사용자를 찾을 수 없습니다"|O|
+
+  |status|success|ResponseType|message|상황|
+  |------|-------|------------|-------|---|
+  |404|false|"USER_NOT_FOUND"|"사용자를 찾을 수 없습니다"|로그인 시 해당 정보를 가진 사용자가 없을 경우|
+  |401|false|"INACTIVE_USER_FAIL"|"회원 가입이 필요합니다."|탈퇴한 사용자가 로그인을 시도했을 경우|
+  |403|false|"SUSPENDED_USER_FAIL"|"신고로 정지된 사용자입니다."|정지된 사용자가 로그인을 시도했을 경우|
+  |400|false|"INVALID_METHOD"|"메소드 유형이 잘못 되었습니다."|POST가 아닌 다른 메소드로 요청한 경우|
+  |500|false|"INTERNAL_SERVER_ERROR"|"서버 내부 오류"|서버 내부 오류|
+
+
 ## Sign out API
 ### Reqeust
 
