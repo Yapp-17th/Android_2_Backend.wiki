@@ -112,7 +112,7 @@
 
 * url
 
-  `/user/sign-in`
+  `/v1/user/sign-in`
 
 * method
 
@@ -190,7 +190,7 @@
 
 * url
 
-  `/user/auto-in`
+  `/v1/user/auto-in`
 
 * method
 
